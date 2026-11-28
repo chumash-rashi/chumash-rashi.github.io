@@ -29,7 +29,8 @@ def pwords(x):
     t = re.sub(r'</?mark>', '', x['pasuk_html']).replace('־', '־ ')
     return [w for w in t.split() if w]
 
-QUOTE = re.compile(r'"([^"]+)"')
+# any quote style; a mark inside a word (as in רש"י) neither opens nor closes a quote
+QUOTE = re.compile(r'''(?<![֑-ת])["'״]((?:[^"'״]|(?<=[֑-ת])["'״](?=[א-ת]))+)["'״](?![א-ת])''')
 def quote_fix(s, words):
     sw = [strip(w).replace('־', '') for w in words]
     def rep(mo):

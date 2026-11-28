@@ -4,6 +4,11 @@ Version number is shown in the footer of every page (`APP_VERSION` in each Rashi
 
 Feedback: the footer "Feedback" link opens a pre-filled GitHub issue at https://github.com/yishairasowsky/chumash_rashi/issues (needs a free GitHub account).
 
+## 1.9.1
+- Fix: wrong or garbled vowels in a number of questions and answers (Lech Lecha, Vayera, Vayeshev, Vayishlach).
+- Vayishlach 34:16 and 34:25: rewrote questions whose answers were vague or misleading.
+- New `check_vowels.py` (run before publishing), and a fix to quote matching in `build_parsha_page.py`.
+
 ## 1.9.0
 - Footer now shows how many questions are left ("נותרו N שאלות" / "Questions left: N"). Requested by Zev Weiss.
 
