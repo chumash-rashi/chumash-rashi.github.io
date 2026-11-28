@@ -4,6 +4,9 @@ Version number is shown in the footer of every page (`APP_VERSION` in each Rashi
 
 Feedback: the footer "Feedback" link opens a pre-filled GitHub issue at https://github.com/yishairasowsky/chumash_rashi/issues (needs a free GitHub account).
 
+## 1.9.2
+- Vayishlach 34:25: a wrong answer was really Rashi's second explanation; the two questions are now one.
+
 ## 1.9.1
 - Fix: wrong or garbled vowels in a number of questions and answers (Lech Lecha, Vayera, Vayeshev, Vayishlach).
 - Vayishlach 34:16 and 34:25: rewrote questions whose answers were vague or misleading.
