@@ -4,6 +4,9 @@ Version number is shown in the footer of every page (`APP_VERSION` in each Rashi
 
 Feedback: the footer "Feedback" link opens a pre-filled GitHub issue at https://github.com/yishairasowsky/chumash_rashi/issues (needs a free GitHub account).
 
+## 1.9.3
+- Fix: Back and Next now step through every question on a Rashi that has two. Before, Back skipped to the previous Rashi's last question, so its first question could not be reached again.
+
 ## 1.9.2
 - Vayishlach 34:25: a wrong answer was really Rashi's second explanation; the two questions are now one.
 
