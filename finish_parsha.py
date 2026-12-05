@@ -42,3 +42,5 @@ add=f'''    <a href="Rashi-{Name}.html">
 mk='  </div>\n</div>\n</body>'.replace('\n',nl); assert mk in ix
 io.open('index.html','w',encoding='utf-8',newline='').write(ix.replace(mk,add+mk,1))
 print('ok',len(EN))
+import subprocess
+subprocess.run([sys.executable,'check_marks.py'])

@@ -24,6 +24,7 @@ for ch in range(a[0], b[0] + 1):
         assert len(rs) == len(es), (ch, v)
         src[f'{ch}:{v}'] = {'ch': str(ch), 'v': str(v), 'he': clean(he[ch - 1][v - 1]), 'en': clean(nik[ch - 1][v - 1]),
                             'rashis': [{'he': clean(x), 'en': clean(y)} for x, y in zip(rs, es)]}
+        prev = None
         for n, (x, y) in enumerate(zip(rs, es), 1):
             m = re.match(r'\s*<b>(.*?)</b>', x, re.S)
             dh = clean(m.group(1)) if m else clean(x).split('.')[0]
@@ -36,8 +37,9 @@ for ch in range(a[0], b[0] + 1):
             parts = [p.strip() for p in dh.split(',')]
             if len(parts) > 1 and len(set(parts)) == 1: dh = parts[0]
             pasuk_html = he[ch - 1][v - 1]
+            prev = mark_dh(pasuk_html, dh, prev, f'{ch}:{v}.{n}')
             data.append({'id': f'{ch}:{v}.{n}', 'ch': ch, 'v': v, 'n': n, 'dh': dh,
-                         'pasuk_html': mark_dh(pasuk_html, dh),
+                         'pasuk_html': prev,
                          'pasuk_en': clean(nik[ch - 1][v - 1]), 'rashi_he': clean(x), 'rashi_en': '', 'note': '', 'points': []})
 json.dump(src, open(f'{name}_source.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
 json.dump(data, open(f'_sef/{name}_skeleton.json', 'w', encoding='utf-8'), ensure_ascii=False)

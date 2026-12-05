@@ -4,6 +4,10 @@ Version number is shown in the footer of every page (`APP_VERSION` in each Rashi
 
 Feedback: the footer "Feedback" link opens a pre-filled GitHub issue at https://github.com/yishairasowsky/chumash_rashi/issues (needs a free GitHub account).
 
+## 1.9.4
+- Fix: when a word appears twice in a pasuk, the wrong one could be highlighted (Bereishis 37:18 אתו, 18:25 חלילה לך, 19:17 המלט, and others). Rashis with no highlight or a partly wrong one are fixed too.
+- New `check_marks.py` (run before publishing).
+
 ## 1.9.3
 - Fix: Back and Next now step through every question on a Rashi that has two. Before, Back skipped to the previous Rashi's last question, so its first question could not be reached again.
 
