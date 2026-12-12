@@ -34,7 +34,8 @@ def call(b):
             return out
         except Exception as ex: last = ex; time.sleep(5 * (a + 1))
     print('FAILED', [e['id'] for e in b], last, flush=True); return []
-bs = [todo[i:i + 4] for i in range(0, len(todo), 4)]
+import os; BS = int(os.environ.get("BS", 4))
+bs = [todo[i:i + BS] for i in range(0, len(todo), BS)]
 with ThreadPoolExecutor(6) as pool:
     for n, res in enumerate(pool.map(call, bs), 1):
         for o in res: done[o['id']] = o

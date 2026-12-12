@@ -84,10 +84,13 @@ def mark_dh(pasuk_html, dh, prev_html=None, rashi_id=None):
         before = prev_html[:prev_html.index('<mark>')].replace('<mark>', '').replace('</mark>', '')
         after = len(_tokens(before))
     spans = []
-    for seg in _dh_segments(OVERRIDES.get(rashi_id, dh)):
+    text = OVERRIDES.get(rashi_id, dh)
+    nth = re.search(r'@(\d+)$', text)       # override like "שכלתי@2" = the 2nd occurrence
+    text = text[:nth.start()] if nth else text
+    for seg in _dh_segments(text):
         c = _candidates(tokens, seg)
         if c:
-            r = next((w for w in c if w[0] >= after), c[0])
+            r = c[int(nth.group(1)) - 1] if nth and int(nth.group(1)) <= len(c) else next((w for w in c if w[0] >= after), c[0])
             spans.append((tokens[r[0]][0], tokens[r[1]][1]))
             after = r[1] + 1
     for a, b in sorted(spans, reverse=True):

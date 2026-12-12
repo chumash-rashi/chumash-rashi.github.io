@@ -12,7 +12,7 @@ def vowels(w):  # per letter: set of vowel points only (no dagesh, taamim, meteg
     return out
 def split(s): return [w for w in re.split(r'[\s־]+', re.sub(r'<[^>]+>', '', s)) if letters(w)]
 total = 0
-for f in sorted(glob.glob('Rashi-*.html')):
+for f in sorted(glob.glob('Rashi-*.html') + glob.glob('Mivchan-*.html')):
     data = json.loads(re.search(r'const DATA = (\[.*?\]);\s*\n', open(f, encoding='utf-8').read(), re.S).group(1))
     hits = []
     for x in data:
@@ -34,7 +34,7 @@ print('total', total)
 
 # letters carrying more than one vowel (garbled words)
 stacked = 0
-for f in sorted(glob.glob('Rashi-*.html')):
+for f in sorted(glob.glob('Rashi-*.html') + glob.glob('Mivchan-*.html')):
     data = json.loads(re.search(r'const DATA = (\[.*?\]);\s*\n', open(f, encoding='utf-8').read(), re.S).group(1))
     for x in data:
         for p in x['points']:

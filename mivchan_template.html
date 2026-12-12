@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>מִבְחָן תִּרְגּוּל __HEB__</title>
+<style>
+@font-face{font-family:"Taamey Frank CLM";src:url(fonts/TaameyFrankCLM-Medium.ttf) format("truetype");font-display:swap}
+:root{--bg:#eef1f4;--surface:#fff;--ink:#18202b;--muted:#5d6876;--line:#d8dee6;--accent:#1d3d6e;--mark:#f6e7b4;--good:#1f7a4d;--good-soft:#e1f2e8;--bad:#b23a2e;--bad-soft:#f8e3e0}
+@media (prefers-color-scheme:dark){:root{--bg:#11161d;--surface:#1e2632;--ink:#f0f3f7;--muted:#bcc5d0;--line:#364052;--accent:#8fb0e6;--mark:#5a4a17;--good:#5fc794;--good-soft:#173328;--bad:#ef8a7e;--bad-soft:#3a1f1c;color-scheme:dark}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Frank Ruhl Libre","Times New Roman",serif;font-size:19px;line-height:1.6;padding:12px}
+.wrap{max-width:640px;margin:0 auto}
+h1{font-size:26px;margin:4px 0}
+a{color:var(--accent)}
+.card,details{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin:12px 0}
+button{font:inherit;color:inherit;cursor:pointer;background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:8px 12px}
+.tabs{display:flex;gap:8px;flex-wrap:wrap}
+.tabs button[aria-pressed="true"]{background:var(--accent);color:var(--bg);border-color:var(--accent)}
+.opt{display:block;width:100%;text-align:right;margin-top:8px}
+.opt:disabled{cursor:default;opacity:1}
+.opt.right{background:var(--good-soft);border-color:var(--good)}
+.opt.wrong{background:var(--bad-soft);border-color:var(--bad)}
+.why{border-top:1px solid var(--line);margin-top:10px;padding-top:8px}
+.pasuk{font-family:"Taamey Frank CLM","Frank Ruhl Libre",serif;font-size:22px}
+mark{background:var(--mark);color:inherit}
+.small{font-size:15px;color:var(--muted)}
+#score{font-size:22px;font-weight:700;text-align:center}
+</style>
+</head>
+<body>
+<div class="wrap">
+<p class="small"><a href="index.html">כל הפרשיות</a> · <a href="Rashi-__NAME__.html">שאלות על כל רש״י</a> · v__VERSION__</p>
+<h1>מִבְחָן תִּרְגּוּל: פָּרָשַׁת __HEB__</h1>
+<p class="small">קודם לומדים את הפרשה, ואחר כך עונים בלי להסתכל. כל שאלה 7 נקודות. Practice test: four choices, 7 points each.</p>
+<details>
+<summary>אֵיךְ לַעֲנוֹת (how to answer)</summary>
+<ul>
+<li><b>מָה פֵּירוּשׁ:</b> ענה לפי המילה של רש״י, לא לפי מה שנשמע בפשט. Learn Rashi's own word for it.</li>
+<li><b>מָתַי, מִי, כַּמָּה:</b> שים לב לפרט המדויק ולשם המלא. Watch the exact detail.</li>
+<li><b>לָמָּה, מָה בָּא לְלַמְּדֵנוּ:</b> שאל מה קשה בפסוק, איזו מילה מיותרת. Ask which word is extra.</li>
+<li><b>מִנַּיִן:</b> זכור את הפסוק שממנו רש״י מוכיח. Remember the proof pasuk.</li>
+<li>קרא את כל ארבע התשובות לפני שאתה בוחר. Read all four first.</li>
+</ul>
+</details>
+<div class="tabs" id="tabs"></div>
+<div id="list"></div>
+<div class="card" id="score" aria-live="polite"></div>
+</div>
+<script>
+const DATA = __DATA__;
+const KEY='mivchan-__NAME__-v1';
+const TYPES={perush:'מָה פֵּירוּשׁ',prat:'פְּרָט מְדֻיָּק',lama:'לָמָּה',minayin:'מִנַּיִן',lo:'מָה אֵינוֹ'};
+let st={};
+try{st=JSON.parse(localStorage.getItem(KEY))||{}}catch(e){}
+st.picks=st.picks||{};st.t=st.t||0;st.order=st.order||{};
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(st))}catch(e){}};
+const el=(tag,cls,text)=>{const e=document.createElement(tag);if(cls)e.className=cls;if(text)e.textContent=text;return e};
+function render(){
+  const tabs=document.getElementById('tabs');tabs.textContent='';
+  ['א','ב','ג'].forEach((l,t)=>{const b=el('button','','מִבְחָן '+l);b.setAttribute('aria-pressed',t===st.t);b.onclick=()=>{st.t=t;save();render()};tabs.append(b)});
+  const again=el('button','','לְהַתְחִיל מֵחָדָשׁ');
+  again.onclick=()=>{DATA.forEach((q,i)=>{if(q.test===st.t){delete st.picks[i];delete st.order[i]}});save();render()};
+  tabs.append(again);
+  const list=document.getElementById('list');list.textContent='';
+  let n=0,done=0,right=0,total=0;const missed={};
+  DATA.forEach((q,i)=>{
+    if(q.test!==st.t)return;
+    total++;
+    const p=q.points[0],card=el('div','card'),pick=st.picks[i];
+    card.append(el('div','',(++n)+'. '+p.q));
+    if(!st.order[i])st.order[i]=[0,1,2,3].map(k=>[Math.random(),k]).sort().map(a=>a[1]);
+    st.order[i].forEach(k=>{
+      const b=el('button','opt',p.options[k]);
+      if(pick!==undefined){b.disabled=true;if(k===0)b.classList.add('right');else if(k===pick)b.classList.add('wrong')}
+      b.onclick=()=>{st.picks[i]=k;save();const y=scrollY;render();scrollTo(0,y)};
+      card.append(b);
+    });
+    if(pick!==undefined){
+      done++;if(pick===0)right++;else missed[q.type]=(missed[q.type]||0)+1;
+      const why=el('div','why');
+      const ps=el('div','pasuk');ps.innerHTML=q.pasuk_html;
+      const [ch,v]=q.id.split('.')[0].split(':');
+      why.append(el('div','',q.explain),el('div','small','בראשית '+ch+':'+v),ps,el('div','',q.rashi_he));
+      card.append(why);
+    }
+    list.append(card);
+  });
+  save();
+  let s=right*7+' / '+total*7+'  ('+done+' מתוך '+total+' נענו)';
+  const m=Object.entries(missed).sort((a,b)=>b[1]-a[1]).map(([k,c])=>(TYPES[k]||k)+': '+c);
+  if(m.length)s+=' · טָעִיתָ: '+m.join(', ');
+  document.getElementById('score').textContent=s;
+}
+render();
+</script>
+</body>
+</html>

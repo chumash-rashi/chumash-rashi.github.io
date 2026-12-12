@@ -4,6 +4,10 @@ Version number is shown in the footer of every page (`APP_VERSION` in each Rashi
 
 Feedback: the footer "Feedback" link opens a pre-filled GitHub issue at https://github.com/yishairasowsky/chumash_rashi/issues (needs a free GitHub account).
 
+## 1.10.0
+- New parsha: Miketz (Bereishis 41:1 – 44:17), Hebrew and English.
+- New: Miketz practice test, three versions of 18 four-choice questions (`gen_mivchan.py`).
+
 ## 1.9.4
 - Fix: when a word appears twice in a pasuk, the wrong one could be highlighted (Bereishis 37:18 אתו, 18:25 חלילה לך, 19:17 המלט, and others). Rashis with no highlight or a partly wrong one are fixed too.
 - New `check_marks.py` (run before publishing).
