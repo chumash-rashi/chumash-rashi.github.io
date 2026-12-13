@@ -4,6 +4,9 @@ Version number is shown in the footer of every page (`APP_VERSION` in each Rashi
 
 Feedback: the footer "Feedback" link opens a pre-filled GitHub issue at https://github.com/yishairasowsky/chumash_rashi/issues (needs a free GitHub account).
 
+## 1.11.3
+- Miketz: removed the 12 questions on Rashi's French words (laaz), and dropped the French word from a few answers elsewhere. Saved progress on the other questions is kept.
+
 ## 1.11.2
 - Cleaner header and footer on every parsha: the verse and point progress sit in one slim header, Back, score and Next in one bottom row, and language, print, feedback and keyboard hints are in the ⋯ menu.
 
