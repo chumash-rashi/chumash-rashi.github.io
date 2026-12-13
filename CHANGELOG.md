@@ -4,6 +4,9 @@ Version number is shown in the footer of every page (`APP_VERSION` in each Rashi
 
 Feedback: the footer "Feedback" link opens a pre-filled GitHub issue at https://github.com/yishairasowsky/chumash_rashi/issues (needs a free GitHub account).
 
+## 1.11.4
+- Bereishis 41:26: the dream is repeated because the Torah says so (41:32), and Rashi only points there. The question now says so and shows that pasuk with the answer.
+
 ## 1.11.3
 - Miketz: removed the 12 questions on Rashi's French words (laaz), and dropped the French word from a few answers elsewhere. Saved progress on the other questions is kept.
 
