@@ -4,6 +4,9 @@ Version number is shown in the footer of every page (`APP_VERSION` in each Rashi
 
 Feedback: the footer "Feedback" link opens a pre-filled GitHub issue at https://github.com/yishairasowsky/chumash_rashi/issues (needs a free GitHub account).
 
+## 1.11.1
+- Fix: the highlighted pasuk words now follow the question. Follow-up questions kept the Rashi's heading word highlighted even when they quoted other words (Bereishis 41:16 and others, all parshiyot). A question that quotes no pasuk word still highlights the heading words.
+
 ## 1.11.0
 - Miketz: a question on every detail of every Rashi (186 → 437 questions). New `gen_details.py`.
 
