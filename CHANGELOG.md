@@ -4,6 +4,9 @@ Version number is shown in the footer of every page (`APP_VERSION` in each Rashi
 
 Feedback: the footer "Feedback" link opens a pre-filled GitHub issue at https://github.com/yishairasowsky/chumash_rashi/issues (needs a free GitHub account).
 
+## 1.11.6
+- Checked every question in all eight parshiyot. Fixed 10 where a "wrong" answer could fairly be defended, and 2 (Bereishis 14:7 and 28:21) where another pasuk states the answer: that pasuk now shows after answering.
+
 ## 1.11.5
 - Bereishis 41:26: removed a question whose "wrong" answer quoted another part of the same pasuk as the right one.
 
