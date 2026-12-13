@@ -4,6 +4,9 @@ Version number is shown in the footer of every page (`APP_VERSION` in each Rashi
 
 Feedback: the footer "Feedback" link opens a pre-filled GitHub issue at https://github.com/yishairasowsky/chumash_rashi/issues (needs a free GitHub account).
 
+## 1.11.5
+- Bereishis 41:26: removed a question whose "wrong" answer quoted another part of the same pasuk as the right one.
+
 ## 1.11.4
 - Bereishis 41:26: the dream is repeated because the Torah says so (41:32), and Rashi only points there. The question now says so and shows that pasuk with the answer.
 
