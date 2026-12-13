@@ -4,6 +4,9 @@ Version number is shown in the footer of every page (`APP_VERSION` in each Rashi
 
 Feedback: the footer "Feedback" link opens a pre-filled GitHub issue at https://github.com/yishairasowsky/chumash_rashi/issues (needs a free GitHub account).
 
+## 1.11.0
+- Miketz: a question on every detail of every Rashi (186 → 437 questions). New `gen_details.py`.
+
 ## 1.10.0
 - New parsha: Miketz (Bereishis 41:1 – 44:17), Hebrew and English.
 - New: Miketz practice test, three versions of 18 four-choice questions (`gen_mivchan.py`).
