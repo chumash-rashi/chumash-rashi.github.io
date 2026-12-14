@@ -4,6 +4,10 @@ Version number is shown in the footer of every page (`APP_VERSION` in each Rashi
 
 Feedback: the footer "Feedback" link opens a pre-filled GitHub issue at https://github.com/yishairasowsky/chumash_rashi/issues (needs a free GitHub account).
 
+## 1.11.7
+- Fix: checked the highlighted pasuk words for every question in all parshiyot and corrected about 120 (for example 41:44, where בלעדיך was asked about but אני פרעה was highlighted). Words quoted with single marks are now recognized.
+- Bereishis 23:10: the question said Ephron's name is written short; it is the word ישב.
+
 ## 1.11.6
 - Checked every question in all eight parshiyot. Fixed 10 where a "wrong" answer could fairly be defended, and 2 (Bereishis 14:7 and 28:21) where another pasuk states the answer: that pasuk now shows after answering.
 
