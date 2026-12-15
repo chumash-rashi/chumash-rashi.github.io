@@ -4,6 +4,10 @@ Version number is shown in the footer of every page (`APP_VERSION` in each Rashi
 
 Feedback: the footer "Feedback" link opens a pre-filled GitHub issue at https://github.com/yishairasowsky/chumash_rashi/issues (needs a free GitHub account).
 
+## 1.12.0
+- New parsha: Vayigash (Bereishis 44:18 – 47:27), 98 Rashis, Hebrew and English. Options are one or two words and questions are short.
+- Miketz 41:55: the question on what Pharaoh asked the Egyptians had one wrong choice that was also arguably right and a correct choice copied from Rashi. Rewrote the choices.
+
 ## 1.11.8
 - Fix a vowel in the reworded Bereishis 23:10 question.
 

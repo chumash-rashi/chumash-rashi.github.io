@@ -405,7 +405,7 @@ function foot0(){const h=document.querySelector('.hint'),x=DATA[st.i],s=stats(),
   if(n>1)p.innerHTML='<div class="dots" aria-hidden="true">'+x.points.map((_,j)=>{const v=picked(x,j);return '<i class="'+(v===undefined?'':v===0?'ok':'no')+(j===cur?' cur':'')+'"></i>'}).join('')+'</div><span>'+T('נקודה '+(cur+1)+' מתוך '+n,'Point '+(cur+1)+' of '+n)+'</span>';
   const next=$('next');
   if(next)next.insertAdjacentHTML('beforebegin','<span class="stat"><b>'+T('נותרו '+(s.totalPts-s.pts)+' שאלות','Questions left: '+(s.totalPts-s.pts))+'</b> · '+s.נכון+' / '+s.pts+T(' נכון',' correct')+' · #'+(st.i+1)+'</span>')}
-const APP_VERSION='1.11.8';
+const APP_VERSION='1.12.0';
 function foot(){foot0();const h=document.querySelector('.hint');if(!h)return;const x=DATA[st.i];
   const body='Version: v'+APP_VERSION+'\nPage: '+location.pathname.split('/').pop()+(x?'\nRashi: '+x.id+' (#'+(st.i+1)+')':'')+'\n\nWhat happened / what would you like changed?\n';
   h.insertAdjacentHTML('beforeend','<span>v'+APP_VERSION+' · <a class="fb" target="_blank" rel="noopener" href="https://github.com/yishairasowsky/chumash_rashi/issues/new?title=Feedback&body='+encodeURIComponent(body)+'">'+T('משוב / Feedback','Feedback')+'</a></span>');
