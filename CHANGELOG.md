@@ -4,6 +4,9 @@ Version number is shown in the footer of every page (`APP_VERSION` in each Rashi
 
 Feedback: the footer "Feedback" link opens a pre-filled GitHub issue at https://github.com/yishairasowsky/chumash_rashi/issues (needs a free GitHub account).
 
+## 1.13.1
+- Miketz: fixed questions and choices that the shortening had garbled (43:33, 44:10, 44:16).
+
 ## 1.13.0
 - Miketz and Vayigash: questions and answers rewritten to be much shorter, with wrong answers that are clearly wrong. Saved progress is kept.
 - New `rewrite_brief.py`, `tighten.py`, `quote_vowels.py`.
