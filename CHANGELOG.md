@@ -4,6 +4,9 @@ Version number is shown in the footer of every page (`APP_VERSION` in each Rashi
 
 Feedback: the footer "Feedback" link opens a pre-filled GitHub issue at https://github.com/yishairasowsky/chumash_rashi/issues (needs a free GitHub account).
 
+## 1.14.0
+- New parsha: Vayechi (Bereishis 47:28 – 50:26), 160 Rashis, 654 short questions covering every detail, Hebrew and English.
+
 ## 1.13.5
 - Vayigash: a question on every detail of every Rashi (about 290 questions), with vowels proofread.
 
