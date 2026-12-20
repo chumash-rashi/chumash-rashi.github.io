@@ -4,6 +4,9 @@ Version number is shown in the footer of every page (`APP_VERSION` in each Rashi
 
 Feedback: the footer "Feedback" link opens a pre-filled GitHub issue at https://github.com/yishairasowsky/chumash_rashi/issues (needs a free GitHub account).
 
+## 1.13.3
+- Vayigash 47:2: questions on every detail (the five brothers, both opinions, sources).
+
 ## 1.13.2
 - Vayigash 44:18: more questions on "כמוך כפרעה"; fixed the Midrash question, 45:18 and a vowel on 46:26.
 - Miketz 43:33: the goblet question now says all the brothers.
