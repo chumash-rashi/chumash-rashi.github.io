@@ -4,6 +4,9 @@ Version number is shown in the footer of every page (`APP_VERSION` in each Rashi
 
 Feedback: the footer "Feedback" link opens a pre-filled GitHub issue at https://github.com/yishairasowsky/chumash_rashi/issues (needs a free GitHub account).
 
+## 1.13.4
+- Miketz: proofread the vowels and fixed about 45.
+
 ## 1.13.3
 - Vayigash 47:2: questions on every detail (the five brothers, both opinions, sources).
 

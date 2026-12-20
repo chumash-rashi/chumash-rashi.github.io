@@ -5,7 +5,7 @@ Usage: python gen_details.py Miketz     (results are cached in _sef/details_<Nam
 """
 import sys, os, re, json, time, random, shutil, tempfile, subprocess
 from concurrent.futures import ThreadPoolExecutor
-from add_niqqud import call as niqqud
+from rewrite_brief import niqqud_all
 
 WRITE = """אתה מכין תלמיד מבוגר למבחן על חומש עם רש״י, שבו יכולים לשאול על כל פרט בכל רש״י. לכל רש״י ברשימה תקבל את הפסוק, לשון רש״י, והשאלות שכבר קיימות (existing).
 המטרה: אחרי שהתלמיד יענה על כל השאלות (הקיימות והחדשות) לא יהיה בדברי הרש״י שום דבר שלא נשאל עליו.
@@ -17,7 +17,9 @@ WRITE = """אתה מכין תלמיד מבוגר למבחן על חומש עם �
 - הפסוק או המקור שממנו רש״י מביא ראיה, ואת מה הוא מוכיח
 - כל משל, דוגמה, ברשימה: כל איבר ברשימה (למשל שמות ומשמעותם)
 כללים:
-- לכל שאלה בדיוק 3 תשובות, הראשונה היא הנכונה. רק אחת נכונה לפי רש״י. המסיחים מפתים ודומים (פשט, פרט קרוב, פירוש של רש״י אחר), באורך דומה לנכונה.
+- לכל שאלה בדיוק 3 תשובות, הראשונה היא הנכונה. רק אחת נכונה לפי רש״י. המסיחים מאותו סוג אבל שונים לגמרי ושגויים בלי ויכוח (לא פשט הפסוק, לא פרט קרוב, לא מילה נרדפת).
+- כל תשובה מילה אחת או שתיים (שלוש לכל היותר) והשאלה קצרה.
+- כשיש כמה פירושים או כמה פרטים, שאל גם כמה הם.
 - הנכונה לא מוסיפה ולא משנה דבר על דברי רש״י. השתמש במילים של רש״י כשאפשר.
 - השאלה עומדת בפני עצמה ואינה מגלה את התשובה של שאלה אחרת. בלי לשאול פעמיים אותו דבר.
 - עברית תקנית וקצרה, בלי ניקוד.
@@ -141,12 +143,8 @@ for round_no, items in ((1, data), (2, [x for x in data if len(x['rashi_he'].spl
 
 # vowels, only on the new (unvowelled) strings
 texts = sorted({t for v in added.values() for p, _ in v for t in [p['q']] + p['options']})
-def vowel(chunk):
-    return niqqud(None, chunk)
-chunks = [texts[i:i + 15] for i in range(0, len(texts), 15)]
 print(f'vowels: {len(texts)} strings', flush=True)
-with ThreadPoolExecutor(6) as pool:
-    nik = {t: v for c, vs in zip(chunks, pool.map(vowel, chunks)) for t, v in zip(c, vs)}
+nik = niqqud_all(texts, f'{work}/niqqud.json')
 for v in added.values():
     for p, _ in v:
         p['q'], p['options'] = nik[p['q']], [nik[t] for t in p['options']]
