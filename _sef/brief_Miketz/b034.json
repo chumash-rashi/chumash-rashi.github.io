@@ -1,0 +1,209 @@
+{
+ "good": {
+  "44:16.2#2": {
+   "qid": "44:16.2#2",
+   "q": "בשורש המתחיל בצד\"י, באילו בניינים תי\"ו הופכת לטי\"ת?",
+   "options": [
+    "מתפעל ונתפעל",
+    "מתפעל בלבד",
+    "כל הבניינים"
+   ],
+   "en": {
+    "q": "In which binyanim does tav become tet for tsadi-initial roots?",
+    "o": [
+     "Hitpa'el & Nitpa'el",
+     "Hitpa'el only",
+     "All binyanim"
+    ]
+   }
+  },
+  "44:16.2#3": {
+   "qid": "44:16.2#3",
+   "q": "גזרת \"ויצטבע\" לפי רש\"י?",
+   "options": [
+    "צבע",
+    "טבע",
+    "צבא"
+   ],
+   "en": {
+    "q": "Root of 'vayitztaba' per Rashi?",
+    "o": [
+     "tzava (dye)",
+     "tava (drown)",
+     "tzava (army)"
+    ]
+   }
+  },
+  "44:16.2#4": {
+   "qid": "44:16.2#4",
+   "q": "גזרת \"ויצטירו\" לפי רש\"י?",
+   "options": [
+    "ציר",
+    "צרר",
+    "צור"
+   ],
+   "en": {
+    "q": "Root of 'vayitztayru' per Rashi?",
+    "o": [
+     "tsir (envoy)",
+     "tsarar (distress)",
+     "tsur (rock)"
+    ]
+   }
+  },
+  "44:16.2#5": {
+   "qid": "44:16.2#5",
+   "q": "גזרת \"הצטידנו\" לפי רש\"י?",
+   "options": [
+    "צדה",
+    "צוד",
+    "צדק"
+   ],
+   "en": {
+    "q": "Root of 'hitztaydnu' per Rashi?",
+    "o": [
+     "tzada (provision)",
+     "tzud (hunt)",
+     "tzedek (justice)"
+    ]
+   }
+  },
+  "44:16.2#6": {
+   "qid": "44:16.2#6",
+   "q": "בשורש המתחיל בסמ\"ך או שי\"ן, מה קורה לתי\"ו בהתפעל?",
+   "options": [
+    "מפרידה",
+    "מוחלפת בטי\"ת",
+    "נבלעת"
+   ],
+   "en": {
+    "q": "What happens to tav in hitpa'el with samekh/shin root?",
+    "o": [
+     "Separates",
+     "Replaced by tet",
+     "Absorbed"
+    ]
+   }
+  },
+  "44:16.2#7": {
+   "qid": "44:16.2#7",
+   "q": "\"ויסתבל החגב\" מאיזה ספר?",
+   "options": [
+    "קהלת",
+    "משלי",
+    "איוב"
+   ],
+   "en": {
+    "q": "'Vayistabal hachagav' from which book?",
+    "o": [
+     "Ecclesiastes",
+     "Proverbs",
+     "Job"
+    ]
+   }
+  },
+  "44:16.2#8": {
+   "qid": "44:16.2#8",
+   "q": "גזרת \"ויסתבל\" לפי רש\"י?",
+   "options": [
+    "סבל",
+    "בלל",
+    "סבב"
+   ],
+   "en": {
+    "q": "Root of 'vayistabal' per Rashi?",
+    "o": [
+     "saval (bear)",
+     "balal (mix)",
+     "savav (turn)"
+    ]
+   }
+  },
+  "44:16.2#9": {
+   "qid": "44:16.2#9",
+   "q": "\"משתכל הוית בקרניא\" מאיזה ספר?",
+   "options": [
+    "דניאל",
+    "יחזקאל",
+    "ישעיהו"
+   ],
+   "en": {
+    "q": "'Mishtakel havit' from which book?",
+    "o": [
+     "Daniel",
+     "Ezekiel",
+     "Isaiah"
+    ]
+   }
+  },
+  "44:16.2#10": {
+   "qid": "44:16.2#10",
+   "q": "\"וישתמר חקות עמרי\" מאיזה ספר?",
+   "options": [
+    "מיכה",
+    "הושע",
+    "עמוס"
+   ],
+   "en": {
+    "q": "'Vayishtamer chukkot Omri' from which book?",
+    "o": [
+     "Micah",
+     "Hosea",
+     "Amos"
+    ]
+   }
+  },
+  "44:16.2#11": {
+   "qid": "44:16.2#11",
+   "q": "גזרת \"וישתמר\" לפי רש\"י?",
+   "options": [
+    "שמר",
+    "שמם",
+    "שער"
+   ],
+   "en": {
+    "q": "Root of 'vayishtamer' per Rashi?",
+    "o": [
+     "shamar (guard)",
+     "shamam (desolate)",
+     "sha'ar (estimate)"
+    ]
+   }
+  },
+  "44:16.2#12": {
+   "qid": "44:16.2#12",
+   "q": "\"וסר מרע משתולל\" מאיזה ספר?",
+   "options": [
+    "ישעיהו",
+    "ירמיהו",
+    "תהלים"
+   ],
+   "en": {
+    "q": "'Vesar mera mishtolel' from which book?",
+    "o": [
+     "Isaiah",
+     "Jeremiah",
+     "Psalms"
+    ]
+   }
+  },
+  "44:16.2#13": {
+   "qid": "44:16.2#13",
+   "q": "רש\"י מביא \"משתולל\" מגזרת?",
+   "options": [
+    "שולל",
+    "סלולה",
+    "שלל"
+   ],
+   "en": {
+    "q": "Rashi derives 'mishtolel' from?",
+    "o": [
+     "sholal (stripped)",
+     "slula (paved)",
+     "shalal (spoil)"
+    ]
+   }
+  }
+ },
+ "kept": {}
+}

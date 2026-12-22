@@ -1,0 +1,209 @@
+{
+ "good": {
+  "19:15.2#0": {
+   "qid": "19:15.2#0",
+   "q": "מה פירוש \"הנמצאת\" לגבי הבנות?",
+   "options": [
+    "מזומנות בבית",
+    "צדיקות",
+    "מסתתרות"
+   ],
+   "en": {
+    "q": "What does \"found\" mean regarding the daughters?",
+    "o": [
+     "Available at home",
+     "Righteous",
+     "Hiding"
+    ]
+   }
+  },
+  "19:15.3#0": {
+   "qid": "19:15.3#0",
+   "q": "מה פירוש \"תספה\"?",
+   "options": [
+    "תיכלה",
+    "תיתפס",
+    "תילקח"
+   ],
+   "en": {
+    "q": "What does \"tisafeh\" mean?",
+    "o": [
+     "Perish",
+     "Be caught",
+     "Be captured"
+    ]
+   }
+  },
+  "19:16.1#0": {
+   "qid": "19:16.1#0",
+   "q": "מדוע \"ויתמהמה\" לוט?",
+   "options": [
+    "להציל ממונו",
+    "לא האמין בהפיכה",
+    "חיכה לחתניו"
+   ],
+   "en": {
+    "q": "Why did Lot tarry?",
+    "o": [
+     "Save his property",
+     "Didn't believe destruction",
+     "Waited for sons-in-law"
+    ]
+   }
+  },
+  "19:17.3#0": {
+   "qid": "19:17.3#0",
+   "q": "מהי \"הככר\" בפסוק?",
+   "options": [
+    "ככר הירדן",
+    "ככר חברון",
+    "ככר מצרים"
+   ],
+   "en": {
+    "q": "What is \"the plain\" in the verse?",
+    "o": [
+     "Jordan plain",
+     "Hebron plain",
+     "Egypt plain"
+    ]
+   }
+  },
+  "19:17.4#0": {
+   "qid": "19:17.4#0",
+   "q": "\"ההרה המלט\" — אצל מי?",
+   "options": [
+    "אברהם",
+    "לוט",
+    "נח"
+   ],
+   "en": {
+    "q": "\"Flee to the mountain\" — near whom?",
+    "o": [
+     "Abraham",
+     "Lot",
+     "Noah"
+    ]
+   }
+  },
+  "19:17.5#0": {
+   "qid": "19:17.5#0",
+   "q": "מהי לשון \"המלט\"?",
+   "options": [
+    "השמטה",
+    "ריצה",
+    "הסתתרות"
+   ],
+   "en": {
+    "q": "What is the root meaning of \"himalet\"?",
+    "o": [
+     "Slipping out",
+     "Running",
+     "Hiding"
+    ]
+   }
+  },
+  "19:18.1#0": {
+   "qid": "19:18.1#0",
+   "q": "\"אדני\" — אל מי פונה לוט?",
+   "options": [
+    "הקב\"ה",
+    "המלאך",
+    "שני המלאכים"
+   ],
+   "en": {
+    "q": "\"My Lord\" — to whom does Lot turn?",
+    "o": [
+     "God",
+     "The angel",
+     "Both angels"
+    ]
+   }
+  },
+  "19:18.2#0": {
+   "qid": "19:18.2#0",
+   "q": "על מה אומר לוט \"אלנא\"?",
+   "options": [
+    "לא לברוח להר",
+    "לא להפוך סדום",
+    "לא לעזוב ממונו"
+   ],
+   "en": {
+    "q": "What is Lot pleading about with \"please no\"?",
+    "o": [
+     "Not flee to mountain",
+     "Not destroy Sodom",
+     "Not leave property"
+    ]
+   }
+  },
+  "19:17.1#0": {
+   "qid": "19:17.1#0",
+   "q": "\"המלט על נפשך\" - אל תחוס על מה?",
+   "options": [
+    "הממון",
+    "הכבוד",
+    "הבית"
+   ],
+   "en": {
+    "q": "'Flee for your life' - don't worry about what?",
+    "o": [
+     "Money",
+     "Honor",
+     "House"
+    ]
+   }
+  },
+  "19:17.2#0": {
+   "qid": "19:17.2#0",
+   "q": "מדוע לוט אינו ראוי להביט אחריו?",
+   "options": [
+    "חטא עמהם",
+    "ייענש בעיוורון",
+    "יתעכב מבריחתו"
+   ],
+   "en": {
+    "q": "Why is Lot unworthy of looking back?",
+    "o": [
+     "He sinned with them",
+     "He'd be struck blind",
+     "He'd delay his escape"
+    ]
+   }
+  },
+  "19:16.2#0": {
+   "qid": "19:16.2#0",
+   "q": "תפקיד המלאך שלא אמר \"המלט\"?",
+   "options": [
+    "הפיכת סדום",
+    "הצלת לוט",
+    "ברכת לוט"
+   ],
+   "en": {
+    "q": "Role of the angel who didn't say 'escape'?",
+    "o": [
+     "Overturning Sodom",
+     "Saving Lot",
+     "Blessing Lot"
+    ]
+   }
+  },
+  "19:17.4#1": {
+   "qid": "19:17.4#1",
+   "q": "אהלי אברהם נמשכו מההר עד?",
+   "options": [
+    "חברון",
+    "באר שבע",
+    "ירושלים"
+   ],
+   "en": {
+    "q": "Abraham's tents stretched from the mountain to?",
+    "o": [
+     "Hebron",
+     "Beer Sheba",
+     "Jerusalem"
+    ]
+   }
+  }
+ },
+ "kept": {}
+}

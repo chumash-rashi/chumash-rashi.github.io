@@ -1,0 +1,209 @@
+{
+ "good": {
+  "29:27.3#0": {
+   "qid": "29:27.3#0",
+   "q": "יעקב קיבל את רחל אחרי שבעת ימי...",
+   "options": [
+    "המשתה",
+    "העבודה",
+    "האבל"
+   ],
+   "en": {
+    "q": "Yaakov received Rachel after the seven days of...",
+    "o": [
+     "the feast",
+     "the labor",
+     "the mourning"
+    ]
+   }
+  },
+  "29:30.1#0": {
+   "qid": "29:30.1#0",
+   "q": "\"אחרות\" מלמדת שהשנים האחרונות היו...",
+   "options": [
+    "באמונה",
+    "בקושי",
+    "בשינוי"
+   ],
+   "en": {
+    "q": "\"Other\" teaches that the later years were in...",
+    "o": [
+     "faithfulness",
+     "hardship",
+     "change"
+    ]
+   }
+  },
+  "29:32.1#0": {
+   "qid": "29:32.1#0",
+   "q": "בשם \"ראובן\", לאה השוותה את בנה ל...",
+   "options": [
+    "עשו",
+    "ישמעאל",
+    "לוט"
+   ],
+   "en": {
+    "q": "With the name 'Reuven', Leah compared her son to...",
+    "o": [
+     "Esau",
+     "Ishmael",
+     "Lot"
+    ]
+   }
+  },
+  "29:34.1#0": {
+   "qid": "29:34.1#0",
+   "q": "כמה בנים הם חלק כל אשה מי\"ב השבטים?",
+   "options": [
+    "שלושה",
+    "ארבעה",
+    "שניים"
+   ],
+   "en": {
+    "q": "How many sons is each wife's share of the 12 tribes?",
+    "o": [
+     "three",
+     "four",
+     "two"
+    ]
+   }
+  },
+  "29:34.2#0": {
+   "qid": "29:34.2#0",
+   "q": "\"עלכן\" מלמד ריבוי אוכלוסין, חוץ מלוי בגלל...",
+   "options": [
+    "הארון",
+    "המדבר",
+    "המלחמות"
+   ],
+   "en": {
+    "q": "'Therefore' indicates large population, except Levi because of...",
+    "o": [
+     "the Ark",
+     "the desert",
+     "the wars"
+    ]
+   }
+  },
+  "29:34.3#0": {
+   "qid": "29:34.3#0",
+   "q": "מי קרא שמו לוי לפי המדרש?",
+   "options": [
+    "הקב\"ה",
+    "יעקב",
+    "המלאך"
+   ],
+   "en": {
+    "q": "Who named him Levi according to the Midrash?",
+    "o": [
+     "God",
+     "Yaakov",
+     "the angel"
+    ]
+   }
+  },
+  "29:35.1#0": {
+   "qid": "29:35.1#0",
+   "q": "לאה הודתה בלידת יהודה כי קיבלה...",
+   "options": [
+    "יותר מחלקה",
+    "פחות מאחותה",
+    "בדיוק חלקה"
+   ],
+   "en": {
+    "q": "Leah gave thanks at Yehuda's birth because she received...",
+    "o": [
+     "more than her share",
+     "less than her sister",
+     "exactly her share"
+    ]
+   }
+  },
+  "30:1.1#0": {
+   "qid": "30:1.1#0",
+   "q": "במה קינאה רחל בלאה?",
+   "options": [
+    "מעשיה הטובים",
+    "יופייה",
+    "עושרה"
+   ],
+   "en": {
+    "q": "What was Rachel jealous of in Leah?",
+    "o": [
+     "her good deeds",
+     "her beauty",
+     "her wealth"
+    ]
+   }
+  },
+  "30:1.2#0": {
+   "qid": "30:1.2#0",
+   "q": "מה ביקשה רחל שיעקב יעשה כיצחק?",
+   "options": [
+    "יתפלל",
+    "יצום",
+    "יברך"
+   ],
+   "en": {
+    "q": "What did Rachel ask Yaakov to do like Yitzchak?",
+    "o": [
+     "pray",
+     "fast",
+     "bless"
+    ]
+   }
+  },
+  "30:1.3#0": {
+   "qid": "30:1.3#0",
+   "q": "מי שאין לו בנים חשוב כ...",
+   "options": [
+    "מת",
+    "עני",
+    "גר"
+   ],
+   "en": {
+    "q": "One who has no children is considered as...",
+    "o": [
+     "dead",
+     "poor",
+     "a stranger"
+    ]
+   }
+  },
+  "30:2.1#0": {
+   "qid": "30:2.1#0",
+   "q": "\"התחת אלהים אנכי\" - וכי אני ב... של ה'?",
+   "options": [
+    "מקומו",
+    "רשותו",
+    "ביתו"
+   ],
+   "en": {
+    "q": "'Am I in God's ___?' meaning...",
+    "o": [
+     "place",
+     "domain",
+     "house"
+    ]
+   }
+  },
+  "30:2.2#0": {
+   "qid": "30:2.2#0",
+   "q": "יעקב הדגיש שה' מנע בנים ממנה ולא...",
+   "options": [
+    "ממנו",
+    "מלאה",
+    "מאמו"
+   ],
+   "en": {
+    "q": "Yaakov stressed that God withheld children from her, not...",
+    "o": [
+     "from him",
+     "from Leah",
+     "from his mother"
+    ]
+   }
+  }
+ },
+ "kept": {}
+}

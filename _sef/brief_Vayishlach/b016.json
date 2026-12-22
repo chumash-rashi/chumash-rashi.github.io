@@ -1,0 +1,22 @@
+{
+ "good": {
+  "36:43.1#0": {
+   "qid": "36:43.1#0",
+   "q": "מהי \"מגדיאל\" לפי רש\"י?",
+   "options": [
+    "רומי",
+    "בבל",
+    "ירושלים"
+   ],
+   "en": {
+    "q": "What is \"Magdiel\" according to Rashi?",
+    "o": [
+     "Rome",
+     "Babylon",
+     "Jerusalem"
+    ]
+   }
+  }
+ },
+ "kept": {}
+}

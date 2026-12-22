@@ -1,0 +1,209 @@
+{
+ "good": {
+  "39:7.1#0": {
+   "qid": "39:7.1#0",
+   "q": "מה משמעות \"אחר\" לפי רש״י?",
+   "options": [
+    "סמוך",
+    "רחוק",
+    "מוקדם"
+   ],
+   "en": {
+    "q": "What does \"after\" mean per Rashi?",
+    "o": [
+     "Adjacent",
+     "Distant",
+     "Earlier"
+    ]
+   }
+  },
+  "39:9.1#0": {
+   "qid": "39:9.1#0",
+   "q": "בני נח נצטוו על מה לפי רש״י?",
+   "options": [
+    "עריות",
+    "שבת",
+    "כשרות"
+   ],
+   "en": {
+    "q": "Noahides were commanded regarding what?",
+    "o": [
+     "Immorality",
+     "Sabbath",
+     "Kashrut"
+    ]
+   }
+  },
+  "39:10.1#0": {
+   "qid": "39:10.1#0",
+   "q": "\"לשכב אצלה\" — אפילו בלא מה?",
+   "options": [
+    "תשמיש",
+    "שיחה",
+    "מגע"
+   ],
+   "en": {
+    "q": "\"To lie beside her\" — even without what?",
+    "o": [
+     "Intercourse",
+     "Conversation",
+     "Touch"
+    ]
+   }
+  },
+  "39:10.2#0": {
+   "qid": "39:10.2#0",
+   "q": "\"להיות עמה\" היכן לפי רש״י?",
+   "options": [
+    "בעולם הבא",
+    "בבית פוטיפר",
+    "בארץ כנען"
+   ],
+   "en": {
+    "q": "\"To be with her\" where per Rashi?",
+    "o": [
+     "Afterlife",
+     "Potiphar's house",
+     "Canaan"
+    ]
+   }
+  },
+  "39:11.1#0": {
+   "qid": "39:11.1#0",
+   "q": "מה טענה אשת פוטיפר כדי להישאר בבית?",
+   "options": [
+    "חולה",
+    "עייפה",
+    "אבלה"
+   ],
+   "en": {
+    "q": "What did Potiphar's wife claim to stay home?",
+    "o": [
+     "Sick",
+     "Tired",
+     "Mourning"
+    ]
+   }
+  },
+  "39:11.2#0": {
+   "qid": "39:11.2#0",
+   "q": "מה פירוש \"מלאכתו\" לפי אחת הדעות?",
+   "options": [
+    "צרכיו עמה",
+    "עבודת השדה",
+    "חשבונות"
+   ],
+   "en": {
+    "q": "What does \"his work\" mean per one opinion?",
+    "o": [
+     "His needs with her",
+     "Fieldwork",
+     "Accounting"
+    ]
+   }
+  },
+  "39:11.2#1": {
+   "qid": "39:11.2#1",
+   "q": "מה מנע מיוסף לחטוא לפי רש״י?",
+   "options": [
+    "דמות אביו",
+    "קול משמים",
+    "מלאך"
+   ],
+   "en": {
+    "q": "What prevented Joseph from sinning?",
+    "o": [
+     "Father's image",
+     "Heavenly voice",
+     "Angel"
+    ]
+   }
+  },
+  "39:14.1#0": {
+   "qid": "39:14.1#0",
+   "q": "\"הביא לנו\" לשון קצרה — מה חסר?",
+   "options": [
+    "מי הביאו",
+    "מתי הגיע",
+    "למה הגיע"
+   ],
+   "en": {
+    "q": "\"He brought us\" is brief — what's missing?",
+    "o": [
+     "Who brought",
+     "When arrived",
+     "Why arrived"
+    ]
+   }
+  },
+  "39:14.2#0": {
+   "qid": "39:14.2#0",
+   "q": "מה מקור הכינוי \"עברי\" לפי רש״י?",
+   "options": [
+    "עבר הנהר",
+    "ארץ כנען",
+    "נדודים"
+   ],
+   "en": {
+    "q": "What's the origin of \"Hebrew\" per Rashi?",
+    "o": [
+     "Across the river",
+     "Land of Canaan",
+     "Wandering"
+    ]
+   }
+  },
+  "39:16.1#0": {
+   "qid": "39:16.1#0",
+   "q": "\"אדניו\" — אדון של מי?",
+   "options": [
+    "יוסף",
+    "פרעה",
+    "בנימין"
+   ],
+   "en": {
+    "q": "\"His master\" — master of whom?",
+    "o": [
+     "Joseph",
+     "Pharaoh",
+     "Benjamin"
+    ]
+   }
+  },
+  "39:17.1#0": {
+   "qid": "39:17.1#0",
+   "q": "מה עושה רש״י עם סדר מילות הפסוק?",
+   "options": [
+    "מסדר מחדש",
+    "מוסיף מילים",
+    "מוחק מילים"
+   ],
+   "en": {
+    "q": "What does Rashi do with the verse's word order?",
+    "o": [
+     "Rearranges",
+     "Adds words",
+     "Deletes words"
+    ]
+   }
+  },
+  "39:19.1#0": {
+   "qid": "39:19.1#0",
+   "q": "מתי אמרה לבעלה לפי רש״י?",
+   "options": [
+    "בשעת תשמיש",
+    "בבוקר",
+    "בכניסתו"
+   ],
+   "en": {
+    "q": "When did she tell her husband per Rashi?",
+    "o": [
+     "During intimacy",
+     "In the morning",
+     "Upon entry"
+    ]
+   }
+  }
+ },
+ "kept": {}
+}

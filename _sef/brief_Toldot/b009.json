@@ -1,0 +1,209 @@
+{
+ "good": {
+  "27:15.1#0": {
+   "qid": "27:15.1#0",
+   "q": "מהי \"החמדת\" לפי הפירוש הראשון?",
+   "options": [
+    "נקיות",
+    "חדשות",
+    "מיוחדות"
+   ],
+   "en": {
+    "q": "What does \"hachemudot\" mean (first explanation)?",
+    "o": [
+     "Clean",
+     "New",
+     "Special"
+    ]
+   }
+  },
+  "27:15.1#1": {
+   "qid": "27:15.1#1",
+   "q": "מדוע נקראו \"החמדת\" לפי הפירוש השני?",
+   "options": [
+    "חמדם מנמרוד",
+    "ירשם מאברהם",
+    "קנאם מישמעאל"
+   ],
+   "en": {
+    "q": "Why called \"hachemudot\" (second explanation)?",
+    "o": [
+     "Coveted from Nimrod",
+     "Inherited from Abraham",
+     "Bought from Ishmael"
+    ]
+   }
+  },
+  "27:19.2#0": {
+   "qid": "27:19.2#0",
+   "q": "מהו \"עשיתי\" לפי רש״י?",
+   "options": [
+    "כמה דברים",
+    "מטעמים",
+    "ציד"
+   ],
+   "en": {
+    "q": "What does \"I have done\" mean per Rashi?",
+    "o": [
+     "Several things",
+     "Delicacies",
+     "Hunting"
+    ]
+   }
+  },
+  "27:19.3#0": {
+   "qid": "27:19.3#0",
+   "q": "מהו \"שבה\" לפי רש״י?",
+   "options": [
+    "הסב לשולחן",
+    "שוב מהשדה",
+    "שב בשקט"
+   ],
+   "en": {
+    "q": "What does \"sit\" mean per Rashi?",
+    "o": [
+     "Recline at table",
+     "Return from field",
+     "Sit quietly"
+    ]
+   }
+  },
+  "27:21.1#0": {
+   "qid": "27:21.1#0",
+   "q": "מדוע ביקש יצחק למשש את בנו?",
+   "options": [
+    "הזכיר שם שמים",
+    "קולו היה שונה",
+    "חזר מהר מדי"
+   ],
+   "en": {
+    "q": "Why did Isaac want to feel his son?",
+    "o": [
+     "Mentioned God's name",
+     "Voice sounded different",
+     "Returned too quickly"
+    ]
+   }
+  },
+  "27:22.1#0": {
+   "qid": "27:22.1#0",
+   "q": "מהו \"קול יעקב\" שזיהה יצחק?",
+   "options": [
+    "לשון תחנונים",
+    "קול דק",
+    "דיבור איטי"
+   ],
+   "en": {
+    "q": "What was the \"voice of Jacob\" Isaac noticed?",
+    "o": [
+     "Pleading speech",
+     "Thin voice",
+     "Slow speech"
+    ]
+   }
+  },
+  "27:24.1#0": {
+   "qid": "27:24.1#0",
+   "q": "מה ענה יעקב כשנשאל \"אתה עשו\"?",
+   "options": [
+    "אני",
+    "אני עשו",
+    "לא ענה"
+   ],
+   "en": {
+    "q": "What did Jacob answer when asked \"are you Esau\"?",
+    "o": [
+     "\"I am\"",
+     "\"I am Esau\"",
+     "Did not answer"
+    ]
+   }
+  },
+  "27:27.1#0": {
+   "qid": "27:27.1#0",
+   "q": "מה הריח יצחק כשנישק ליעקב?",
+   "options": [
+    "גן עדן",
+    "עורות גדיים",
+    "מטעמים"
+   ],
+   "en": {
+    "q": "What did Isaac smell when kissing Jacob?",
+    "o": [
+     "Garden of Eden",
+     "Goat skins",
+     "Delicacies"
+    ]
+   }
+  },
+  "27:27.2#0": {
+   "qid": "27:27.2#0",
+   "q": "מהו \"שדה אשר ברכו ה׳\" לפי רש״י?",
+   "options": [
+    "שדה תפוחים",
+    "שדה חיטה",
+    "שדה מרעה"
+   ],
+   "en": {
+    "q": "What is \"a field blessed by God\" per Rashi?",
+    "o": [
+     "Apple field",
+     "Wheat field",
+     "Grazing field"
+    ]
+   }
+  },
+  "27:28.1#0": {
+   "qid": "27:28.1#0",
+   "q": "מה דרשו חז״ל מ\"ויתן\"?",
+   "options": [
+    "יתן ויחזור ויתן",
+    "יתן לזרעו",
+    "יתן בתנאי"
+   ],
+   "en": {
+    "q": "What did the Sages derive from \"veyiten\"?",
+    "o": [
+     "Give and give again",
+     "Give to offspring",
+     "Give conditionally"
+    ]
+   }
+  },
+  "27:15.2#0": {
+   "qid": "27:15.2#0",
+   "q": "עשו הפקיד בגדיו אצל אמו כי חשד ב...?",
+   "options": [
+    "נשותיו",
+    "עבדיו",
+    "בניו"
+   ],
+   "en": {
+    "q": "Esav deposited his clothes with his mother because he suspected his...?",
+    "o": [
+     "wives",
+     "servants",
+     "sons"
+    ]
+   }
+  },
+  "27:19.1#0": {
+   "qid": "27:19.1#0",
+   "q": "לפי רש״י, \"אנכי\" ב\"אנכי עשו בכרך\" פירושו?",
+   "options": [
+    "המביא",
+    "הבכור",
+    "הגדול"
+   ],
+   "en": {
+    "q": "According to Rashi, what does 'anochi' mean in 'anochi Esav bekhorekha'?",
+    "o": [
+     "the bringer",
+     "the firstborn",
+     "the eldest"
+    ]
+   }
+  }
+ },
+ "kept": {}
+}

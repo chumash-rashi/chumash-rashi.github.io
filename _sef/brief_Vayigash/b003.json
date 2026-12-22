@@ -1,0 +1,209 @@
+{
+ "good": {
+  "45:23.1#0": {
+   "qid": "45:23.1#0",
+   "q": "\"כזאת\" פירושו כ___ הזה",
+   "options": [
+    "חשבון",
+    "דבר",
+    "אופן"
+   ],
+   "en": {
+    "q": "\"kazot\" means like this ___",
+    "o": [
+     "calculation",
+     "thing",
+     "manner"
+    ]
+   }
+  },
+  "45:23.2#0": {
+   "qid": "45:23.2#0",
+   "q": "מה שלח יוסף לאביו לפי התלמוד?",
+   "options": [
+    "יין",
+    "פול",
+    "משי"
+   ],
+   "en": {
+    "q": "What did Joseph send his father per the Talmud?",
+    "o": [
+     "wine",
+     "beans",
+     "silk"
+    ]
+   }
+  },
+  "45:23.2#1": {
+   "qid": "45:23.2#1",
+   "q": "\"מטוב מצרים\" לפי מדרש אגדה?",
+   "options": [
+    "גריסין",
+    "יין",
+    "שמן"
+   ],
+   "en": {
+    "q": "\"The best of Egypt\" per Midrash Aggadah?",
+    "o": [
+     "groats",
+     "wine",
+     "oil"
+    ]
+   }
+  },
+  "45:23.3#0": {
+   "qid": "45:23.3#0",
+   "q": "רש\"י מפרש \"בר ולחם\" לפי מי?",
+   "options": [
+    "התרגום",
+    "הפשט",
+    "המדרש"
+   ],
+   "en": {
+    "q": "Rashi explains \"bar velekhem\" per whom?",
+    "o": [
+     "Targum",
+     "plain meaning",
+     "Midrash"
+    ]
+   }
+  },
+  "45:23.4#0": {
+   "qid": "45:23.4#0",
+   "q": "\"מזון\" לפי רש\"י הוא?",
+   "options": [
+    "לפתן",
+    "תבואה",
+    "מים"
+   ],
+   "en": {
+    "q": "\"Mazon\" according to Rashi is?",
+    "o": [
+     "relish",
+     "grain",
+     "water"
+    ]
+   }
+  },
+  "45:24.1#0": {
+   "qid": "45:24.1#0",
+   "q": "למה לא לעסוק בהלכה בדרך?",
+   "options": [
+    "תרגז",
+    "תתעכב",
+    "תשתכח"
+   ],
+   "en": {
+    "q": "Why not study law on the road?",
+    "o": [
+     "disturbed",
+     "delayed",
+     "forgotten"
+    ]
+   }
+  },
+  "45:24.1#1": {
+   "qid": "45:24.1#1",
+   "q": "לפי הפשט, יוסף חשש שיריבו על?",
+   "options": [
+    "מכירתו",
+    "הירושה",
+    "הדרך"
+   ],
+   "en": {
+    "q": "Per pshat, Joseph feared quarrel over?",
+    "o": [
+     "his sale",
+     "inheritance",
+     "the route"
+    ]
+   }
+  },
+  "45:26.1#0": {
+   "qid": "45:26.1#0",
+   "q": "\"וכי\" בפסוק פירושו?",
+   "options": [
+    "ואשר",
+    "והאם",
+    "ובוודאי"
+   ],
+   "en": {
+    "q": "\"Vekhi\" in the verse means?",
+    "o": [
+     "and that",
+     "and does",
+     "and surely"
+    ]
+   }
+  },
+  "45:26.2#0": {
+   "qid": "45:26.2#0",
+   "q": "\"ויפג לבו\" היינו שלבו פסק מל___?",
+   "options": [
+    "האמין",
+    "שמוח",
+    "פחד"
+   ],
+   "en": {
+    "q": "\"Vayafag libo\" means his heart ceased to ___?",
+    "o": [
+     "believe",
+     "rejoice",
+     "fear"
+    ]
+   }
+  },
+  "45:27.1#0": {
+   "qid": "45:27.1#0",
+   "q": "מה הסימן שמסר יוסף?",
+   "options": [
+    "עגלה ערופה",
+    "ברכת יעקב",
+    "מכירתו"
+   ],
+   "en": {
+    "q": "What sign did Joseph convey?",
+    "o": [
+     "eglah arufah",
+     "Jacob's blessing",
+     "his sale"
+    ]
+   }
+  },
+  "45:27.2#0": {
+   "qid": "45:27.2#0",
+   "q": "\"ותחי רוח יעקב\" - מה שרתה עליו?",
+   "options": [
+    "שכינה",
+    "גבורה",
+    "נבואה"
+   ],
+   "en": {
+    "q": "\"Vatehi ruakh Yaakov\" - what rested on him?",
+    "o": [
+     "Shekhinah",
+     "strength",
+     "prophecy"
+    ]
+   }
+  },
+  "45:28.1#0": {
+   "qid": "45:28.1#0",
+   "q": "\"רב\" פירושו רב לי ___ וחדוה",
+   "options": [
+    "שמחה",
+    "כוח",
+    "תקוה"
+   ],
+   "en": {
+    "q": "\"Rav\" means much ___ and joy for me",
+    "o": [
+     "happiness",
+     "strength",
+     "hope"
+    ]
+   }
+  }
+ },
+ "kept": {}
+}

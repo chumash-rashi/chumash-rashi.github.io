@@ -1,0 +1,209 @@
+{
+ "good": {
+  "37:28.1#0": {
+   "qid": "37:28.1#0",
+   "q": "המדינים היו שיירה _____ מהישמעאלים?",
+   "options": [
+    "אחרת",
+    "זהה",
+    "שכנה"
+   ],
+   "en": {
+    "q": "The Midianites were a _____ caravan from the Ishmaelites?",
+    "o": [
+     "different",
+     "identical",
+     "neighboring"
+    ]
+   }
+  },
+  "37:28.2#0": {
+   "qid": "37:28.2#0",
+   "q": "למי מכרו האחים את יוסף תחילה?",
+   "options": [
+    "לישמעאלים",
+    "למדינים",
+    "למצרים"
+   ],
+   "en": {
+    "q": "To whom did the brothers first sell Joseph?",
+    "o": [
+     "Ishmaelites",
+     "Midianites",
+     "Egyptians"
+    ]
+   }
+  },
+  "37:29.1#0": {
+   "qid": "37:29.1#0",
+   "q": "בפירוש הראשון, ראובן הלך לשמש את:",
+   "options": [
+    "אביו",
+    "עדרו",
+    "אחיו"
+   ],
+   "en": {
+    "q": "In the first explanation, Reuben went to serve his:",
+    "o": [
+     "father",
+     "flock",
+     "brothers"
+    ]
+   }
+  },
+  "37:29.1#1": {
+   "qid": "37:29.1#1",
+   "q": "בפירוש השני, ראובן עסק ב:",
+   "options": [
+    "תענית",
+    "תפילה",
+    "שמירה"
+   ],
+   "en": {
+    "q": "In the second explanation, Reuben was engaged in:",
+    "o": [
+     "fasting",
+     "prayer",
+     "guarding"
+    ]
+   }
+  },
+  "37:30.1#0": {
+   "qid": "37:30.1#0",
+   "q": "\"אנה אני בא\" פירושו אנה אברח מ:",
+   "options": [
+    "צער אביו",
+    "אחיו",
+    "המדבר"
+   ],
+   "en": {
+    "q": "\"Where shall I go\" means: where to flee from:",
+    "o": [
+     "father's grief",
+     "his brothers",
+     "the desert"
+    ]
+   }
+  },
+  "37:31.1#0": {
+   "qid": "37:31.1#0",
+   "q": "דם שעיר עזים דומה לדם:",
+   "options": [
+    "אדם",
+    "שור",
+    "צבי"
+   ],
+   "en": {
+    "q": "Goat blood resembles the blood of:",
+    "o": [
+     "a human",
+     "an ox",
+     "a deer"
+    ]
+   }
+  },
+  "37:31.2#0": {
+   "qid": "37:31.2#0",
+   "q": "רש\"י מסביר את הניקוד של \"הכתנת\" בהבדל בין:",
+   "options": [
+    "נפרד לסמיכות",
+    "יחיד לרבים",
+    "זכר לנקבה"
+   ],
+   "en": {
+    "q": "Rashi explains the vowelization of \"haketonet\" differs between:",
+    "o": [
+     "absolute and construct",
+     "singular and plural",
+     "masculine and feminine"
+    ]
+   }
+  },
+  "37:33.1#0": {
+   "qid": "37:33.1#0",
+   "q": "רש\"י מפרש \"כתנת בני\" כקביעה של:",
+   "options": [
+    "וודאות",
+    "ספק",
+    "שאלה"
+   ],
+   "en": {
+    "q": "Rashi interprets \"my son's tunic\" as a statement of:",
+    "o": [
+     "certainty",
+     "doubt",
+     "question"
+    ]
+   }
+  },
+  "37:33.2#0": {
+   "qid": "37:33.2#0",
+   "q": "\"חיה רעה\" רומזת בנבואה ל:",
+   "options": [
+    "אשת פוטיפר",
+    "נחש המדבר",
+    "פרעה מלך מצרים"
+   ],
+   "en": {
+    "q": "\"An evil beast\" prophetically alludes to:",
+    "o": [
+     "Potiphar's wife",
+     "desert serpent",
+     "Pharaoh king of Egypt"
+    ]
+   }
+  },
+  "37:33.2#1": {
+   "qid": "37:33.2#1",
+   "q": "הקב\"ה לא גילה ליעקב כי האחים:",
+   "options": [
+    "שיתפוהו בחרם",
+    "התפללו לכך",
+    "נשבעו ביניהם"
+   ],
+   "en": {
+    "q": "God didn't reveal to Jacob because the brothers:",
+    "o": [
+     "included Him in ban",
+     "prayed for it",
+     "swore among themselves"
+    ]
+   }
+  },
+  "37:34.1#0": {
+   "qid": "37:34.1#0",
+   "q": "22 שנות אבל כנגד 22 שנה ללא:",
+   "options": [
+    "כיבוד אב",
+    "עבודת ה׳",
+    "אחדות אחים"
+   ],
+   "en": {
+    "q": "22 years of mourning correspond to 22 years without:",
+    "o": [
+     "honoring parents",
+     "serving God",
+     "brotherly unity"
+    ]
+   }
+  },
+  "37:35.1#0": {
+   "qid": "37:35.1#0",
+   "q": "לפי ר׳ נחמיה, \"בנתיו\" הן:",
+   "options": [
+    "כלותיו",
+    "תאומותיו",
+    "שפחותיו"
+   ],
+   "en": {
+    "q": "According to R. Nehemiah, \"his daughters\" are his:",
+    "o": [
+     "daughters-in-law",
+     "twins",
+     "maidservants"
+    ]
+   }
+  }
+ },
+ "kept": {}
+}

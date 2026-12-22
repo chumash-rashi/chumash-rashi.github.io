@@ -1,0 +1,209 @@
+{
+ "good": {
+  "33:14.5#0": {
+   "qid": "33:14.5#0",
+   "q": "\"לרגל הילדים\" פירושו לפי?",
+   "options": [
+    "הליכתם",
+    "מנוחתם",
+    "לימודם"
+   ],
+   "en": {
+    "q": "\"Lergel hayladim\" means according to their?",
+    "o": [
+     "walking pace",
+     "rest needs",
+     "learning"
+    ]
+   }
+  },
+  "33:14.6#0": {
+   "qid": "33:14.6#0",
+   "q": "לאן באמת התכוון יעקב ללכת?",
+   "options": [
+    "סוכות",
+    "שעיר",
+    "בית אל"
+   ],
+   "en": {
+    "q": "Where did Jacob really intend to go?",
+    "o": [
+     "Sukkot",
+     "Seir",
+     "Beit El"
+    ]
+   }
+  },
+  "33:14.6#1": {
+   "qid": "33:14.6#1",
+   "q": "מתי יגיע יעקב לשעיר לפי רש״י?",
+   "options": [
+    "ימות המשיח",
+    "שיבת לבן",
+    "פגישת חברון"
+   ],
+   "en": {
+    "q": "When will Jacob reach Seir per Rashi?",
+    "o": [
+     "Messianic era",
+     "return from Laban",
+     "Hebron meeting"
+    ]
+   }
+  },
+  "33:15.1#0": {
+   "qid": "33:15.1#0",
+   "q": "יעקב סירב להצעת עשו כי היא?",
+   "options": [
+    "מיותרת",
+    "מכבידה",
+    "חשודה"
+   ],
+   "en": {
+    "q": "Jacob refused Esau's offer because it was?",
+    "o": [
+     "unnecessary",
+     "burdensome",
+     "suspicious"
+    ]
+   }
+  },
+  "33:15.2#0": {
+   "qid": "33:15.2#0",
+   "q": "\"אמצאחן\" — על מה ויתר יעקב?",
+   "options": [
+    "גמול",
+    "מחילה",
+    "ליווי"
+   ],
+   "en": {
+    "q": "What did Jacob waive with \"emtza chen\"?",
+    "o": [
+     "reward",
+     "forgiveness",
+     "escort"
+    ]
+   }
+  },
+  "33:16.1#0": {
+   "qid": "33:16.1#0",
+   "q": "מה קרה לארבע מאות איש של עשו?",
+   "options": [
+    "נשמטו",
+    "הצטרפו",
+    "נהרגו"
+   ],
+   "en": {
+    "q": "What happened to Esau's 400 men?",
+    "o": [
+     "slipped away",
+     "joined",
+     "were killed"
+    ]
+   }
+  },
+  "33:17.1#0": {
+   "qid": "33:17.1#0",
+   "q": "כמה שהה יעקב בסוכות?",
+   "options": [
+    "י״ח חודשים",
+    "שנה",
+    "שלוש שנים"
+   ],
+   "en": {
+    "q": "How long did Jacob stay in Sukkot?",
+    "o": [
+     "18 months",
+     "one year",
+     "three years"
+    ]
+   }
+  },
+  "33:18.1#0": {
+   "qid": "33:18.1#0",
+   "q": "במה היה יעקב \"שלם\"?",
+   "options": [
+    "גוף ממון ותורה",
+    "גוף משפחה ואמונה",
+    "נפש כבוד וביטחון"
+   ],
+   "en": {
+    "q": "In what was Jacob \"shalem\"?",
+    "o": [
+     "body money Torah",
+     "body family faith",
+     "soul honor security"
+    ]
+   }
+  },
+  "33:18.2#0": {
+   "qid": "33:18.2#0",
+   "q": "\"עיר שכם\" פירושו?",
+   "options": [
+    "לעיר",
+    "שם מקום",
+    "מבצר"
+   ],
+   "en": {
+    "q": "What does \"ir Shechem\" mean?",
+    "o": [
+     "to the city",
+     "place name",
+     "fortress"
+    ]
+   }
+  },
+  "33:18.3#0": {
+   "qid": "33:18.3#0",
+   "q": "\"בבאו מפדן ארם\" — ניצל ממי?",
+   "options": [
+    "לבן ועשו",
+    "חיות ולסטים",
+    "רעב ומגפה"
+   ],
+   "en": {
+    "q": "\"When he came from Padan Aram\" — saved from?",
+    "o": [
+     "Laban and Esau",
+     "beasts and bandits",
+     "famine and plague"
+    ]
+   }
+  },
+  "33:19.1#0": {
+   "qid": "33:19.1#0",
+   "q": "מהי \"קשיטה\" לפי רש״י?",
+   "options": [
+    "מעה",
+    "ליטרה",
+    "סלע"
+   ],
+   "en": {
+    "q": "What is a \"kesitah\" per Rashi?",
+    "o": [
+     "ma'ah",
+     "litra",
+     "sela"
+    ]
+   }
+  },
+  "33:20.1#0": {
+   "qid": "33:20.1#0",
+   "q": "שם המזבח נועד להזכיר?",
+   "options": [
+    "הצלתו",
+    "שמו החדש",
+    "קניית השדה"
+   ],
+   "en": {
+    "q": "The altar's name commemorates his?",
+    "o": [
+     "rescue",
+     "new name",
+     "field purchase"
+    ]
+   }
+  }
+ },
+ "kept": {}
+}

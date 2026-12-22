@@ -1,0 +1,209 @@
+{
+ "good": {
+  "42:1.2#2": {
+   "qid": "42:1.2#2",
+   "q": "מהו פשוטו של \"למה תתראו\" לפי רש\"י?",
+   "options": [
+    "הכל מסתכלין",
+    "כאילו שבעים",
+    "כחושים ברעב"
+   ],
+   "en": {
+    "q": "What is the plain meaning of \"why do you show yourselves\"?",
+    "o": [
+     "all staring",
+     "as if satiated",
+     "emaciated by hunger"
+    ]
+   }
+  },
+  "42:1.2#3": {
+   "qid": "42:1.2#3",
+   "q": "מהיכן שעדיין היה להם תבואה?",
+   "options": [
+    "תענית י",
+    "תענית כא",
+    "בראשית רבה"
+   ],
+   "en": {
+    "q": "Source that they still had grain?",
+    "o": [
+     "Taanit 10",
+     "Taanit 21",
+     "Bereishit Rabbah"
+    ]
+   }
+  },
+  "42:1.2#4": {
+   "qid": "42:1.2#4",
+   "q": "ממי שמע רש\"י פירוש לשון כחישה?",
+   "options": [
+    "אחרים",
+    "רבותיו",
+    "עצמו"
+   ],
+   "en": {
+    "q": "From whom did Rashi hear the 'emaciation' interpretation?",
+    "o": [
+     "others",
+     "his teachers",
+     "himself"
+    ]
+   }
+  },
+  "42:1.2#5": {
+   "qid": "42:1.2#5",
+   "q": "איזה פסוק דומה ל\"תתראו\" בלשון כחישה?",
+   "options": [
+    "יורא",
+    "רזה",
+    "נראו"
+   ],
+   "en": {
+    "q": "Which verse parallels 'titru' as emaciation?",
+    "o": [
+     "yora",
+     "razah",
+     "nir'u"
+    ]
+   }
+  },
+  "42:2.1#0": {
+   "qid": "42:2.1#0",
+   "q": "\"רדו\" רומז לכמה שנות שעבוד?",
+   "options": [
+    "מאתיים ועשר",
+    "מאתיים ושש",
+    "שלוש מאות"
+   ],
+   "en": {
+    "q": "\"Go down\" hints at how many years of slavery?",
+    "o": [
+     "two hundred ten",
+     "two hundred six",
+     "three hundred"
+    ]
+   }
+  },
+  "42:3.1#0": {
+   "qid": "42:3.1#0",
+   "q": "מדוע נקראו \"אחי יוסף\" ולא \"בני יעקב\"?",
+   "options": [
+    "התחרטו במכירתו",
+    "יעקב ציוום",
+    "יוסף הזמינם"
+   ],
+   "en": {
+    "q": "Why called \"Joseph's brothers\" not \"Jacob's sons\"?",
+    "o": [
+     "regretted selling him",
+     "Jacob commanded them",
+     "Joseph invited them"
+    ]
+   }
+  },
+  "42:3.1#1": {
+   "qid": "42:3.1#1",
+   "q": "במה רצו האחים לפדות את יוסף?",
+   "options": [
+    "כל ממון",
+    "כוח מלחמה",
+    "תפילה"
+   ],
+   "en": {
+    "q": "With what did the brothers plan to redeem Joseph?",
+    "o": [
+     "any money",
+     "military force",
+     "prayer"
+    ]
+   }
+  },
+  "42:3.2#0": {
+   "qid": "42:3.2#0",
+   "q": "מדוע הכתוב מדגיש \"עשרה\"?",
+   "options": [
+    "חלוקים באחוה",
+    "הסכימו למכירה",
+    "עשרה נותרו"
+   ],
+   "en": {
+    "q": "Why does the verse emphasize \"ten\"?",
+    "o": [
+     "divided in brotherhood",
+     "agreed to sell",
+     "ten remained"
+    ]
+   }
+  },
+  "42:3.2#1": {
+   "qid": "42:3.2#1",
+   "q": "מאיזה כתוב מוכח שהיו רק עשרה?",
+   "options": [
+    "בנימין לא שלח",
+    "בתוך הבאים",
+    "לרעות צאן אביהם"
+   ],
+   "en": {
+    "q": "Which verse proves there were only ten?",
+    "o": [
+     "Benjamin not sent",
+     "among the arrivals",
+     "to tend father's flock"
+    ]
+   }
+  },
+  "42:3.2#2": {
+   "qid": "42:3.2#2",
+   "q": "כיצד היו חלוקים לענין האחוה?",
+   "options": [
+    "אהבתם לא שוה",
+    "חציים אהבוהו",
+    "נחלקו אם להחזירו"
+   ],
+   "en": {
+    "q": "How were they divided regarding brotherhood?",
+    "o": [
+     "love unequal",
+     "half loved him",
+     "debated returning him"
+    ]
+   }
+  },
+  "42:3.2#3": {
+   "qid": "42:3.2#3",
+   "q": "לענין שבירת בר מה היה יחסם?",
+   "options": [
+    "לב אחד",
+    "כל אחד בנפרד",
+    "חלוקים בכמות"
+   ],
+   "en": {
+    "q": "Regarding buying grain, what was their attitude?",
+    "o": [
+     "one heart",
+     "each separately",
+     "divided on quantity"
+    ]
+   }
+  },
+  "42:3.2#4": {
+   "qid": "42:3.2#4",
+   "q": "מקור דברי רש\"י על חילוק האחוה?",
+   "options": [
+    "בראשית רבה",
+    "תנחומא",
+    "פרקי דרבי אליעזר"
+   ],
+   "en": {
+    "q": "Source for Rashi on the brothers' division?",
+    "o": [
+     "Bereishit Rabbah",
+     "Tanchuma",
+     "Pirkei DeRabbi Eliezer"
+    ]
+   }
+  }
+ },
+ "kept": {}
+}

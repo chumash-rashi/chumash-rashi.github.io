@@ -1,0 +1,209 @@
+{
+ "good": {
+  "18:7.2#0": {
+   "qid": "18:7.2#0",
+   "q": "מיהו \"הנער\" שאליו נתן אברהם?",
+   "options": [
+    "ישמעאל",
+    "אליעזר",
+    "יצחק"
+   ],
+   "en": {
+    "q": "Who is \"the lad\" Abraham gave the calf to?",
+    "o": [
+     "Ishmael",
+     "Eliezer",
+     "Isaac"
+    ]
+   }
+  },
+  "18:8.1#0": {
+   "qid": "18:8.1#0",
+   "q": "מדוע לא הוגש לחם לאורחים?",
+   "options": [
+    "העיסה נטמאה",
+    "לא הספיקו לאפות",
+    "המלאכים סירבו"
+   ],
+   "en": {
+    "q": "Why wasn't bread served to the guests?",
+    "o": [
+     "The dough became impure",
+     "No time to bake",
+     "The angels refused"
+    ]
+   }
+  },
+  "18:8.2#0": {
+   "qid": "18:8.2#0",
+   "q": "מהי \"חמאה\" לפי רש\"י?",
+   "options": [
+    "שומן החלב",
+    "גבינה רכה",
+    "שמן זית"
+   ],
+   "en": {
+    "q": "What is \"butter\" according to Rashi?",
+    "o": [
+     "Milk fat",
+     "Soft cheese",
+     "Olive oil"
+    ]
+   }
+  },
+  "18:8.3#0": {
+   "qid": "18:8.3#0",
+   "q": "מה נלמד מ\"אשר עשה\"?",
+   "options": [
+    "הגיש מיד כשהוכן",
+    "בישל בעצמו",
+    "הוכן מראש"
+   ],
+   "en": {
+    "q": "What is learned from \"that he had made\"?",
+    "o": [
+     "Served immediately when ready",
+     "He cooked himself",
+     "Prepared in advance"
+    ]
+   }
+  },
+  "18:8.4#0": {
+   "qid": "18:8.4#0",
+   "q": "כיצד \"ויאכלו\" המלאכים?",
+   "options": [
+    "נראו כאוכלים",
+    "אכלו ממש",
+    "אכלו רק חלב"
+   ],
+   "en": {
+    "q": "How did the angels \"eat\"?",
+    "o": [
+     "Appeared to eat",
+     "Actually ate",
+     "Ate only dairy"
+    ]
+   }
+  },
+  "18:9.1#1": {
+   "qid": "18:9.1#1",
+   "q": "מדוע שאלו המלאכים היכן שרה?",
+   "options": [
+    "להודיע שצנועה",
+    "לבדוק את אברהם",
+    "לבשר לה ישירות"
+   ],
+   "en": {
+    "q": "Why did the angels ask where Sarah was?",
+    "o": [
+     "To show her modesty",
+     "To test Abraham",
+     "To tell her directly"
+    ]
+   }
+  },
+  "18:9.2#0": {
+   "qid": "18:9.2#0",
+   "q": "מה משמעות \"הנה באהל\"?",
+   "options": [
+    "צנועה",
+    "עסוקה",
+    "מסרבת"
+   ],
+   "en": {
+    "q": "What does \"she is in the tent\" imply?",
+    "o": [
+     "Modest",
+     "Busy",
+     "Refusing"
+    ]
+   }
+  },
+  "18:10.1#0": {
+   "qid": "18:10.1#0",
+   "q": "כיצד אמר המלאך \"שוב אשוב\"?",
+   "options": [
+    "בשליחות ה'",
+    "חזר בעצמו",
+    "בירך מדעתו"
+   ],
+   "en": {
+    "q": "How could the angel say \"I will return\"?",
+    "o": [
+     "As God's emissary",
+     "He returned himself",
+     "Blessed on his own"
+    ]
+   }
+  },
+  "18:10.1#1": {
+   "qid": "18:10.1#1",
+   "q": "מה ההבדל בין אלישע למלאכים שבישרו?",
+   "options": [
+    "הוא בשר ודם",
+    "הוא בירך בלבד",
+    "הוא דיבר בשמו"
+   ],
+   "en": {
+    "q": "How did Elisha differ from the angels?",
+    "o": [
+     "He was mortal",
+     "He only blessed",
+     "He spoke for himself"
+    ]
+   }
+  },
+  "18:10.2#0": {
+   "qid": "18:10.2#0",
+   "q": "\"כעת חיה\" מתי לפי רש\"י?",
+   "options": [
+    "פסח הבא",
+    "תשעה חודשים",
+    "זמן לא ידוע"
+   ],
+   "en": {
+    "q": "When is \"at this season\" according to Rashi?",
+    "o": [
+     "Next Passover",
+     "Nine months later",
+     "Unknown time"
+    ]
+   }
+  },
+  "18:10.3#0": {
+   "qid": "18:10.3#0",
+   "q": "מה משמעות \"חיה\" ב\"כעת חיה\" בפירוש זה?",
+   "options": [
+    "שתהיו שלמים",
+    "עת לידה",
+    "עת האביב"
+   ],
+   "en": {
+    "q": "What does \"living\" mean in \"at the living season\"?",
+    "o": [
+     "All alive and well",
+     "Time of birth",
+     "Springtime"
+    ]
+   }
+  },
+  "18:9.1#0": {
+   "qid": "18:9.1#0",
+   "q": "מה למדים מהנקודות על אי\"ו שב\"אליו\"?",
+   "options": [
+    "שאלו לשרה",
+    "לחשו",
+    "התעלם"
+   ],
+   "en": {
+    "q": "What is learned from the dots on 'eilav'?",
+    "o": [
+     "Asked Sarah too",
+     "Whispered",
+     "Ignored"
+    ]
+   }
+  }
+ },
+ "kept": {}
+}

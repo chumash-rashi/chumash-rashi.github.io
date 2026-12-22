@@ -1,0 +1,209 @@
+{
+ "good": {
+  "18:1.1#0": {
+   "qid": "18:1.1#0",
+   "q": "מדוע נגלה ה' לאברהם כאן?",
+   "options": [
+    "לבקרו",
+    "לבשרו",
+    "להזהירו"
+   ],
+   "en": {
+    "q": "Why did God appear to Abraham here?",
+    "o": [
+     "Visit him",
+     "Announce",
+     "Warn him"
+    ]
+   }
+  },
+  "18:1.2#0": {
+   "qid": "18:1.2#0",
+   "q": "מדוע נגלה ה' דווקא \"באלני ממרא\"?",
+   "options": [
+    "יעץ",
+    "התפלל",
+    "לחם"
+   ],
+   "en": {
+    "q": "Why did God appear specifically at Mamre's oaks?",
+    "o": [
+     "Advised",
+     "Prayed",
+     "Fought"
+    ]
+   }
+  },
+  "18:1.3#0": {
+   "qid": "18:1.3#0",
+   "q": "מה למד רש\"י מכתיב \"ישב\" חסר?",
+   "options": [
+    "ביקש לעמוד",
+    "ישב מעט",
+    "חלש היה"
+   ],
+   "en": {
+    "q": "What did Rashi learn from \"yashav\" written deficiently?",
+    "o": [
+     "Wanted to stand",
+     "Sat briefly",
+     "Was weak"
+    ]
+   }
+  },
+  "18:1.4#0": {
+   "qid": "18:1.4#0",
+   "q": "מדוע ישב אברהם בפתח האהל?",
+   "options": [
+    "להכניס אורחים",
+    "לנוח בצל",
+    "להמתין לה'"
+   ],
+   "en": {
+    "q": "Why did Abraham sit at the tent entrance?",
+    "o": [
+     "Welcome guests",
+     "Rest in shade",
+     "Await God"
+    ]
+   }
+  },
+  "18:1.5#0": {
+   "qid": "18:1.5#0",
+   "q": "מדוע הוציא ה' חמה מנרתיקה?",
+   "options": [
+    "שלא להטריחו באורחים",
+    "שינוח בצל",
+    "שלא יעבוד"
+   ],
+   "en": {
+    "q": "Why did God intensify the heat?",
+    "o": [
+     "Spare him guests",
+     "Rest in shade",
+     "Stop working"
+    ]
+   }
+  },
+  "18:1.5#1": {
+   "qid": "18:1.5#1",
+   "q": "למה שלח ה' מלאכים למרות החום?",
+   "options": [
+    "אברהם הצטער",
+    "החום נחלש",
+    "לא שמו לב"
+   ],
+   "en": {
+    "q": "Why did God send angels despite the heat?",
+    "o": [
+     "Abraham grieved",
+     "Heat weakened",
+     "Didn't notice"
+    ]
+   }
+  },
+  "18:2.1#1": {
+   "qid": "18:2.1#1",
+   "q": "מנין שכל מלאך עשה שליחות נפרדת?",
+   "options": [
+    "לשון יחיד",
+    "שעות שונות",
+    "אחד אכל"
+   ],
+   "en": {
+    "q": "How is it proven each angel had a separate mission?",
+    "o": [
+     "Singular language",
+     "Different times",
+     "One ate"
+    ]
+   }
+  },
+  "18:2.2#0": {
+   "qid": "18:2.2#0",
+   "q": "מה פירוש \"נצבים עליו\"?",
+   "options": [
+    "לפניו",
+    "מעליו",
+    "לשמרו"
+   ],
+   "en": {
+    "q": "What does \"standing over him\" mean?",
+    "o": [
+     "Before him",
+     "Above him",
+     "Guarding him"
+    ]
+   }
+  },
+  "18:2.3#0": {
+   "qid": "18:2.3#0",
+   "q": "מה פירוש \"וירא\" השני?",
+   "options": [
+    "הבנה",
+    "ראיה חוזרת",
+    "הכרה"
+   ],
+   "en": {
+    "q": "What does the second \"vayar\" mean?",
+    "o": [
+     "Understanding",
+     "Seeing again",
+     "Recognition"
+    ]
+   }
+  },
+  "18:2.3#1": {
+   "qid": "18:2.3#1",
+   "q": "כיצד מיישבת הגמרא \"נצבים עליו\" מול \"וירץ לקראתם\"?",
+   "options": [
+    "פרשו כשהתיר מכתו",
+    "המשיכו בדרכם",
+    "רץ לפני שהגיעו"
+   ],
+   "en": {
+    "q": "How does the Gemara reconcile \"standing over him\" with \"ran toward them\"?",
+    "o": [
+     "Withdrew when he bandaged",
+     "Continued walking",
+     "Ran before arrival"
+    ]
+   }
+  },
+  "18:1.3#1": {
+   "qid": "18:1.3#1",
+   "q": "מה הסימן לבניו בכך שאברהם ישב וה' עמד?",
+   "options": [
+    "נצב בעדת-דיינים",
+    "עמידה בתפילה",
+    "ברכה מעומד"
+   ],
+   "en": {
+    "q": "What sign for his descendants in Abraham sitting while God stood?",
+    "o": [
+     "Standing among judges",
+     "Standing in prayer",
+     "Blessing while standing"
+    ]
+   }
+  },
+  "18:2.1#0": {
+   "qid": "18:2.1#0",
+   "q": "למה באו שלושה מלאכים לאברהם?",
+   "options": [
+    "שליחות אחת",
+    "שלוש ברכות",
+    "כבוד האורח"
+   ],
+   "en": {
+    "q": "Why did three angels come to Abraham?",
+    "o": [
+     "One mission each",
+     "Three blessings",
+     "Honoring the host"
+    ]
+   }
+  }
+ },
+ "kept": {}
+}

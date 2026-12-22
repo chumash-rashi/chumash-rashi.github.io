@@ -1,0 +1,209 @@
+{
+ "good": {
+  "29:17.2#0": {
+   "qid": "29:17.2#0",
+   "q": "מהו \"תאר\" לפי רש\"י?",
+   "options": [
+    "צורת הפרצוף",
+    "צבע העור",
+    "גובה הקומה"
+   ],
+   "en": {
+    "q": "What is \"toar\" per Rashi?",
+    "o": [
+     "Facial shape",
+     "Skin color",
+     "Body height"
+    ]
+   }
+  },
+  "29:17.3#0": {
+   "qid": "29:17.3#0",
+   "q": "מהו \"מראה\" לפי רש\"י?",
+   "options": [
+    "זיו קלסתר",
+    "צורת הגוף",
+    "לבוש ותכשיטים"
+   ],
+   "en": {
+    "q": "What is \"mareh\" per Rashi?",
+    "o": [
+     "Facial radiance",
+     "Body shape",
+     "Clothing and jewelry"
+    ]
+   }
+  },
+  "29:27.1#0": {
+   "qid": "29:27.1#0",
+   "q": "מהו \"מלא שבע זאת\"?",
+   "options": [
+    "שבעת ימי המשתה",
+    "שבע שנות עבודה",
+    "שבוע רעיית צאן"
+   ],
+   "en": {
+    "q": "What is \"complete the week of this one\"?",
+    "o": [
+     "Seven feast days",
+     "Seven work years",
+     "Week of shepherding"
+    ]
+   }
+  },
+  "29:27.2#0": {
+   "qid": "29:27.2#0",
+   "q": "מהו לשון \"ונתנה\" בפסוק?",
+   "options": [
+    "לשון רבים: ונתן",
+    "לשון נקבה: תינתן",
+    "לשון ציווי: תן"
+   ],
+   "en": {
+    "q": "What form is \"venitna\" in the verse?",
+    "o": [
+     "Plural: we will give",
+     "Feminine: she'll be given",
+     "Imperative: take her"
+    ]
+   }
+  },
+  "29:17.1#0": {
+   "qid": "29:17.1#0",
+   "q": "על מה בכתה לאה עד שעיניה \"רכות\"?",
+   "options": [
+    "גורל עשו",
+    "בחירת יעקב",
+    "מות אמה"
+   ],
+   "en": {
+    "q": "Why did Leah cry until her eyes were 'soft'?",
+    "o": [
+     "Esau's lot",
+     "Jacob's choice",
+     "Mother's death"
+    ]
+   }
+  },
+  "29:18.1#0": {
+   "qid": "29:18.1#0",
+   "q": "\"שבע שנים\" הן \"ימים אחדים\" שאמרה מי?",
+   "options": [
+    "רבקה",
+    "יצחק",
+    "לבן"
+   ],
+   "en": {
+    "q": "Who said the 'few days' equaling seven years?",
+    "o": [
+     "Rebecca",
+     "Isaac",
+     "Laban"
+    ]
+   }
+  },
+  "29:18.2#0": {
+   "qid": "29:18.2#0",
+   "q": "למה פירט יעקב \"ברחל בתך הקטנה\"?",
+   "options": [
+    "למנוע רמאות",
+    "לכבד רחל",
+    "כמנהג המקום"
+   ],
+   "en": {
+    "q": "Why did Jacob specify 'Rachel your younger daughter'?",
+    "o": [
+     "Prevent deceit",
+     "Honor Rachel",
+     "Local custom"
+    ]
+   }
+  },
+  "29:18.2#1": {
+   "qid": "29:18.2#1",
+   "q": "\"הקטנה\" מונעת טענת החלפת מה?",
+   "options": [
+    "שמות",
+    "מוהר",
+    "מועד"
+   ],
+   "en": {
+    "q": "'The younger' prevents switching what?",
+    "o": [
+     "Names",
+     "Dowry",
+     "Date"
+    ]
+   }
+  },
+  "29:21.1#0": {
+   "qid": "29:21.1#0",
+   "q": "בפירוש השני, בן כמה היה יעקב?",
+   "options": [
+    "שמונים וארבע",
+    "שבעים ושבע",
+    "תשעים ואחת"
+   ],
+   "en": {
+    "q": "In the second explanation, how old was Jacob?",
+    "o": [
+     "Eighty-four",
+     "Seventy-seven",
+     "Ninety-one"
+    ]
+   }
+  },
+  "29:21.1#1": {
+   "qid": "29:21.1#1",
+   "q": "מה כוונת \"ואבואה אליה\"?",
+   "options": [
+    "הולדה",
+    "כעס",
+    "כבוד"
+   ],
+   "en": {
+    "q": "What is the intent of 'and I will come to her'?",
+    "o": [
+     "Procreation",
+     "Anger",
+     "Honor"
+    ]
+   }
+  },
+  "29:25.1#0": {
+   "qid": "29:25.1#0",
+   "q": "למי מסרה רחל את סימני יעקב?",
+   "options": [
+    "לאה",
+    "בלהה",
+    "זלפה"
+   ],
+   "en": {
+    "q": "To whom did Rachel give Jacob's signs?",
+    "o": [
+     "Leah",
+     "Bilhah",
+     "Zilpah"
+    ]
+   }
+  },
+  "29:27.1#1": {
+   "qid": "29:27.1#1",
+   "q": "שתי ראיות ש\"שבע\" אינה שבוע?",
+   "options": [
+    "ניקוד ומין",
+    "טעמים וכתיב",
+    "גימטריה ומסורת"
+   ],
+   "en": {
+    "q": "Two proofs 'sheva' doesn't mean 'week'?",
+    "o": [
+     "Vowels and gender",
+     "Cantillation and spelling",
+     "Gematria and tradition"
+    ]
+   }
+  }
+ },
+ "kept": {}
+}

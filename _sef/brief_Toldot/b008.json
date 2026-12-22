@@ -1,0 +1,209 @@
+{
+ "good": {
+  "27:2.1#0": {
+   "qid": "27:2.1#0",
+   "q": "בן כמה היה יצחק כשחשש למותו?",
+   "options": [
+    "קכ\"ג",
+    "קכ\"ז",
+    "קע\"ה"
+   ],
+   "en": {
+    "q": "How old was Isaac when he feared death?",
+    "o": [
+     "123",
+     "127",
+     "175"
+    ]
+   }
+  },
+  "27:3.1#0": {
+   "qid": "27:3.1#0",
+   "q": "\"שאנא\" לשון מה?",
+   "options": [
+    "השחזה",
+    "נשיאה",
+    "הושטה"
+   ],
+   "en": {
+    "q": "What does 'sa na' mean?",
+    "o": [
+     "Sharpening",
+     "Lifting",
+     "Handing"
+    ]
+   }
+  },
+  "27:3.1#1": {
+   "qid": "27:3.1#1",
+   "q": "למה ציוה יצחק לחדד הסכין?",
+   "options": [
+    "שלא יאכילנו נבלה",
+    "שיצוד מהר",
+    "שיפשיט העור"
+   ],
+   "en": {
+    "q": "Why did Isaac command to sharpen the knife?",
+    "o": [
+     "To avoid feeding him carrion",
+     "To hunt quickly",
+     "To skin the hide"
+    ]
+   }
+  },
+  "27:3.2#0": {
+   "qid": "27:3.2#0",
+   "q": "מהו \"תליך\" לפי רש\"י?",
+   "options": [
+    "חרב",
+    "אשפה",
+    "רשת"
+   ],
+   "en": {
+    "q": "What is 'talyekha' according to Rashi?",
+    "o": [
+     "Sword",
+     "Quiver",
+     "Net"
+    ]
+   }
+  },
+  "27:3.3#0": {
+   "qid": "27:3.3#0",
+   "q": "\"וצודה לי\" — מהיכן יצוד?",
+   "options": [
+    "מההפקר",
+    "מהצאן",
+    "מהשוק"
+   ],
+   "en": {
+    "q": "'Hunt for me' — from where?",
+    "o": [
+     "Ownerless property",
+     "The flock",
+     "The market"
+    ]
+   }
+  },
+  "27:5.1#0": {
+   "qid": "27:5.1#0",
+   "q": "מה מלמדת המילה \"להביא\"?",
+   "options": [
+    "יביא מגזל",
+    "יביא במהירות",
+    "יביא בעצמו"
+   ],
+   "en": {
+    "q": "What does 'to bring' teach?",
+    "o": [
+     "He'd bring stolen food",
+     "He'd bring quickly",
+     "He'd bring himself"
+    ]
+   }
+  },
+  "27:7.1#0": {
+   "qid": "27:7.1#0",
+   "q": "\"לפני ה׳\" פירושו?",
+   "options": [
+    "ברשותו",
+    "במזבח",
+    "בתפילה"
+   ],
+   "en": {
+    "q": "What does 'before God' mean?",
+    "o": [
+     "With His consent",
+     "At the altar",
+     "In prayer"
+    ]
+   }
+  },
+  "27:9.1#0": {
+   "qid": "27:9.1#0",
+   "q": "מדוע הגדיים אינם גזל?",
+   "options": [
+    "כתובתה",
+    "צאנה",
+    "מתנתה"
+   ],
+   "en": {
+    "q": "Why weren't the kids stolen?",
+    "o": [
+     "Her ketubah",
+     "Her flock",
+     "Her gift"
+    ]
+   }
+  },
+  "27:9.2#0": {
+   "qid": "27:9.2#0",
+   "q": "למה נצרכו שני גדיים?",
+   "options": [
+    "קרבן פסח ומטעמים",
+    "ליצחק וליעקב",
+    "להלבשת עורות"
+   ],
+   "en": {
+    "q": "Why were two kids needed?",
+    "o": [
+     "Passover offering and food",
+     "For Isaac and Jacob",
+     "To dress skins"
+    ]
+   }
+  },
+  "27:9.3#0": {
+   "qid": "27:9.3#0",
+   "q": "מדוע גדי נחשב \"כאשר אהב\"?",
+   "options": [
+    "טעמו כצבי",
+    "יצחק אהב גדי",
+    "תיבלו הסתיר"
+   ],
+   "en": {
+    "q": "Why was a kid considered 'as he loved'?",
+    "o": [
+     "Tastes like venison",
+     "Isaac preferred kid",
+     "Spices hid the taste"
+    ]
+   }
+  },
+  "27:11.1#0": {
+   "qid": "27:11.1#0",
+   "q": "מה פירוש \"איש שער\"?",
+   "options": [
+    "בעל שיער",
+    "יושב בשער",
+    "בא משעיר"
+   ],
+   "en": {
+    "q": "What does 'hairy man' mean?",
+    "o": [
+     "Having much hair",
+     "Sitting at gate",
+     "From Seir"
+    ]
+   }
+  },
+  "27:12.1#0": {
+   "qid": "27:12.1#0",
+   "q": "\"ימשני\" לשון מה?",
+   "options": [
+    "מישוש",
+    "משיכה",
+    "בחינה"
+   ],
+   "en": {
+    "q": "What does 'yemusheni' mean?",
+    "o": [
+     "Feeling by touch",
+     "Pulling",
+     "Testing"
+    ]
+   }
+  }
+ },
+ "kept": {}
+}

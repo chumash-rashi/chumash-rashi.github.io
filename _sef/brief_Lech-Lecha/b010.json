@@ -1,0 +1,209 @@
+{
+ "good": {
+  "14:24.1#1": {
+   "qid": "14:24.1#1",
+   "q": "חוק חלוקת השלל נקבע לראשונה בימי מי?",
+   "options": [
+    "אברם",
+    "משה",
+    "יהושע"
+   ],
+   "en": {
+    "q": "When was the spoils-sharing law first established?",
+    "o": [
+     "Avram's days",
+     "Moshe's days",
+     "Yehoshua's days"
+    ]
+   }
+  },
+  "15:1.1#0": {
+   "qid": "15:1.1#0",
+   "q": "מה מלמדת \"אחר\" על הזמן?",
+   "options": [
+    "סמוך",
+    "מופלג",
+    "מוקדם"
+   ],
+   "en": {
+    "q": "What does 'achar' indicate about timing?",
+    "o": [
+     "Immediately after",
+     "Much later",
+     "Earlier"
+    ]
+   }
+  },
+  "15:1.1#1": {
+   "qid": "15:1.1#1",
+   "q": "על מה דאג אברם אחרי מלחמת המלכים?",
+   "options": [
+    "עונש ושכר",
+    "נקמה",
+    "ירושה"
+   ],
+   "en": {
+    "q": "What worried Avram after the war of the kings?",
+    "o": [
+     "Punishment and reward",
+     "Revenge",
+     "Inheritance"
+    ]
+   }
+  },
+  "15:2.1#0": {
+   "qid": "15:2.1#0",
+   "q": "לפי רש\"י, \"ערירי\" לשון מה?",
+   "options": [
+    "חורבן",
+    "ירושה",
+    "התעוררות"
+   ],
+   "en": {
+    "q": "According to Rashi, 'ariri' means what?",
+    "o": [
+     "Desolation",
+     "Inheritance",
+     "Awakening"
+    ]
+   }
+  },
+  "15:2.2#0": {
+   "qid": "15:2.2#0",
+   "q": "מהו \"בן משק ביתי\"?",
+   "options": [
+    "אפוטרופוס",
+    "משקה",
+    "בכור"
+   ],
+   "en": {
+    "q": "What is 'ben meshek beiti'?",
+    "o": [
+     "Steward",
+     "Cupbearer",
+     "Firstborn"
+    ]
+   }
+  },
+  "15:2.3#0": {
+   "qid": "15:2.3#0",
+   "q": "\"דמשק\" - אברם רדף המלכים עד היכן?",
+   "options": [
+    "דמשק",
+    "חרן",
+    "מצרים"
+   ],
+   "en": {
+    "q": "'Damesek' – Avram chased the kings to where?",
+    "o": [
+     "Damascus",
+     "Haran",
+     "Egypt"
+    ]
+   }
+  },
+  "15:3.1#0": {
+   "qid": "15:3.1#0",
+   "q": "בלי זרע, אין לאברם מה בנתינות ה'?",
+   "options": [
+    "תועלת",
+    "שמחה",
+    "בטחון"
+   ],
+   "en": {
+    "q": "Without offspring, Avram has no what from God's gifts?",
+    "o": [
+     "Benefit",
+     "Joy",
+     "Security"
+    ]
+   }
+  },
+  "15:5.1#0": {
+   "qid": "15:5.1#0",
+   "q": "\"ויוצא אתו החוצה\" במדרש - צא מן מה?",
+   "options": [
+    "אצטגנינות",
+    "האוהל",
+    "הארץ"
+   ],
+   "en": {
+    "q": "'He took him outside' in Midrash – leave what?",
+    "o": [
+     "Astrology",
+     "The tent",
+     "The land"
+    ]
+   }
+  },
+  "15:5.1#1": {
+   "qid": "15:5.1#1",
+   "q": "לשון \"הבטה\" היא הסתכלות מאיזה כיוון?",
+   "options": [
+    "מלמעלה למטה",
+    "מלמטה למעלה",
+    "מן הצד"
+   ],
+   "en": {
+    "q": "'Habata' implies looking from which direction?",
+    "o": [
+     "Above downward",
+     "Below upward",
+     "From the side"
+    ]
+   }
+  },
+  "15:6.1#0": {
+   "qid": "15:6.1#0",
+   "q": "על מה לא ביקש אברם אות?",
+   "options": [
+    "הזרע",
+    "הארץ",
+    "הגלות"
+   ],
+   "en": {
+    "q": "For what did Avram not request a sign?",
+    "o": [
+     "Offspring",
+     "The land",
+     "The exile"
+    ]
+   }
+  },
+  "15:6.2#0": {
+   "qid": "15:6.2#0",
+   "q": "מי חשב את האמונה לצדקה?",
+   "options": [
+    "הקב\"ה",
+    "אברם",
+    "המלאך"
+   ],
+   "en": {
+    "q": "Who counted the faith as righteousness?",
+    "o": [
+     "God",
+     "Avram",
+     "The angel"
+    ]
+   }
+  },
+  "15:6.2#1": {
+   "qid": "15:6.2#1",
+   "q": "באיזו זכות יתקיימו בני אברם בארץ?",
+   "options": [
+    "קרבנות",
+    "תפילה",
+    "מלחמה"
+   ],
+   "en": {
+    "q": "By what merit will Avram's descendants endure?",
+    "o": [
+     "Sacrifices",
+     "Prayer",
+     "War"
+    ]
+   }
+  }
+ },
+ "kept": {}
+}

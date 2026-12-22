@@ -1,0 +1,209 @@
+{
+ "good": {
+  "32:16.2#0": {
+   "qid": "32:16.2#0",
+   "q": "\"עירם\" הם חמורים...?",
+   "options": [
+    "זכרים",
+    "צעירים",
+    "נקבות"
+   ],
+   "en": {
+    "q": "\"Eiram\" are ___ donkeys?",
+    "o": [
+     "male",
+     "young",
+     "female"
+    ]
+   }
+  },
+  "32:17.1#0": {
+   "qid": "32:17.1#0",
+   "q": "\"עדר עדר לבדו\" — כל ___ לעצמו?",
+   "options": [
+    "מין",
+    "בהמה",
+    "רועה"
+   ],
+   "en": {
+    "q": "\"Each flock alone\" — each ___ by itself?",
+    "o": [
+     "species",
+     "animal",
+     "shepherd"
+    ]
+   }
+  },
+  "32:17.2#0": {
+   "qid": "32:17.2#0",
+   "q": "העבדים הקדימו את יעקב בדרך ___ או פחות?",
+   "options": [
+    "יום",
+    "שבוע",
+    "שעה"
+   ],
+   "en": {
+    "q": "Servants preceded Jacob by a ___ or less?",
+    "o": [
+     "day",
+     "week",
+     "hour"
+    ]
+   }
+  },
+  "32:17.3#0": {
+   "qid": "32:17.3#0",
+   "q": "הרווח בין העדרים בא להשביע עין...?",
+   "options": [
+    "עשו",
+    "העבדים",
+    "יעקב"
+   ],
+   "en": {
+    "q": "The gap between flocks was to overwhelm whose eye?",
+    "o": [
+     "Esau",
+     "servants",
+     "Jacob"
+    ]
+   }
+  },
+  "32:18.1#0": {
+   "qid": "32:18.1#0",
+   "q": "\"למי אתה\" שואל על ה...?",
+   "options": [
+    "שולח",
+    "יעד",
+    "שם"
+   ],
+   "en": {
+    "q": "\"Whose are you\" asks about the...?",
+    "o": [
+     "sender",
+     "destination",
+     "name"
+    ]
+   }
+  },
+  "32:18.2#0": {
+   "qid": "32:18.2#0",
+   "q": "הלמ\"ד ב\"ולמי\" משמשת במקום?",
+   "options": [
+    "של",
+    "אל",
+    "מן"
+   ],
+   "en": {
+    "q": "The lamed in \"u-l'mi\" replaces?",
+    "o": [
+     "of",
+     "toward",
+     "from"
+    ]
+   }
+  },
+  "32:19.1#0": {
+   "qid": "32:19.1#0",
+   "q": "העבד ענה על שאלות עשו בסדר...?",
+   "options": [
+    "ישר",
+    "הפוך",
+    "חלקי"
+   ],
+   "en": {
+    "q": "The servant answered Esau's questions in ___ order?",
+    "o": [
+     "sequential",
+     "reverse",
+     "partial"
+    ]
+   }
+  },
+  "32:19.2#0": {
+   "qid": "32:19.2#0",
+   "q": "\"גם הוא אחרינו\" מתייחס ל...?",
+   "options": [
+    "יעקב",
+    "עשו",
+    "עבד"
+   ],
+   "en": {
+    "q": "\"He too is behind us\" refers to?",
+    "o": [
+     "Jacob",
+     "Esau",
+     "servant"
+    ]
+   }
+  },
+  "32:21.1#0": {
+   "qid": "32:21.1#0",
+   "q": "\"אכפרה\" היא לשון?",
+   "options": [
+    "קינוח",
+    "סליחה",
+    "תשלום"
+   ],
+   "en": {
+    "q": "\"Achapra\" is an expression of?",
+    "o": [
+     "wiping",
+     "forgiveness",
+     "payment"
+    ]
+   }
+  },
+  "32:21.1#1": {
+   "qid": "32:21.1#1",
+   "q": "\"כפורי זהב\" נקראו כך כי הכהן ___ בהם ידיו?",
+   "options": [
+    "מקנח",
+    "טובל",
+    "מברך"
+   ],
+   "en": {
+    "q": "\"Gold basins\" named so because the priest ___ his hands with them?",
+    "o": [
+     "wiped",
+     "dipped",
+     "blessed"
+    ]
+   }
+  },
+  "32:22.1#0": {
+   "qid": "32:22.1#0",
+   "q": "\"על פניו\" בפשט פירושו?",
+   "options": [
+    "לפניו",
+    "בכעסו",
+    "מול עשו"
+   ],
+   "en": {
+    "q": "\"Al panav\" in peshat means?",
+    "o": [
+     "before him",
+     "angrily",
+     "facing Esau"
+    ]
+   }
+  },
+  "32:22.1#1": {
+   "qid": "32:22.1#1",
+   "q": "לפי המדרש, \"על פניו\" מלמד שיעקב היה?",
+   "options": [
+    "כועס",
+    "עצוב",
+    "מפחד"
+   ],
+   "en": {
+    "q": "Per Midrash, \"al panav\" teaches Jacob was?",
+    "o": [
+     "angry",
+     "sad",
+     "afraid"
+    ]
+   }
+  }
+ },
+ "kept": {}
+}

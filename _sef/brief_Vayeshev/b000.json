@@ -1,0 +1,209 @@
+{
+ "good": {
+  "37:1.1#0": {
+   "qid": "37:1.1#0",
+   "q": "מדוע מאריכה התורה בתולדות יעקב?",
+   "options": [
+    "חשובים",
+    "מרובים",
+    "עתיקים"
+   ],
+   "en": {
+    "q": "Why does the Torah elaborate on Yaakov's descendants?",
+    "o": [
+     "Important",
+     "Numerous",
+     "Ancient"
+    ]
+   }
+  },
+  "37:1.1#1": {
+   "qid": "37:1.1#1",
+   "q": "במשל הפשתני, מה מסמל הניצוץ?",
+   "options": [
+    "יוסף",
+    "יעקב",
+    "התורה"
+   ],
+   "en": {
+    "q": "In the flax-dealer parable, what does the spark represent?",
+    "o": [
+     "Yosef",
+     "Yaakov",
+     "The Torah"
+    ]
+   }
+  },
+  "37:2.1#0": {
+   "qid": "37:2.1#0",
+   "q": "לפי הפשט, מדוע 'תולדות יעקב יוסף'?",
+   "options": [
+    "גרם לירידה למצרים",
+    "בכור רחל",
+    "צדיק הבנים"
+   ],
+   "en": {
+    "q": "Simply read, why 'generations of Yaakov—Yosef'?",
+    "o": [
+     "Caused descent to Egypt",
+     "Rachel's firstborn",
+     "Most righteous son"
+    ]
+   }
+  },
+  "37:2.1#1": {
+   "qid": "37:2.1#1",
+   "q": "שכר הצדיקים מתוקן להם ב...",
+   "options": [
+    "עולם הבא",
+    "עולם הזה",
+    "ימות המשיח"
+   ],
+   "en": {
+    "q": "The righteous' reward awaits them in...",
+    "o": [
+     "World to Come",
+     "This world",
+     "Messianic era"
+    ]
+   }
+  },
+  "37:2.2#0": {
+   "qid": "37:2.2#0",
+   "q": "מדוע נקרא יוסף \"נער\"?",
+   "options": [
+    "מעשה נערות",
+    "צעיר האחים",
+    "משרת אחיו"
+   ],
+   "en": {
+    "q": "Why is Yosef called 'naar'?",
+    "o": [
+     "Boyish behavior",
+     "Youngest brother",
+     "Served brothers"
+    ]
+   }
+  },
+  "37:2.3#0": {
+   "qid": "37:2.3#0",
+   "q": "יוסף קירב את בני בלהה כי האחים...",
+   "options": [
+    "ביזום",
+    "אהבום",
+    "גירשום"
+   ],
+   "en": {
+    "q": "Yosef befriended Bilhah's sons because the brothers...",
+    "o": [
+     "Scorned them",
+     "Loved them",
+     "Expelled them"
+    ]
+   }
+  },
+  "37:2.4#0": {
+   "qid": "37:2.4#0",
+   "q": "כיצד נענש יוסף על הדיבות?",
+   "options": [
+    "מידה כנגד מידה",
+    "עונש אחד בלבד",
+    "לא נענש כלל"
+   ],
+   "en": {
+    "q": "How was Yosef punished for the slanders?",
+    "o": [
+     "Measure for measure",
+     "Single punishment only",
+     "Not punished at all"
+    ]
+   }
+  },
+  "37:2.4#1": {
+   "qid": "37:2.4#1",
+   "q": "על בני מי סיפר יוסף דיבה?",
+   "options": [
+    "לאה",
+    "בלהה",
+    "זלפה"
+   ],
+   "en": {
+    "q": "Yosef slandered the sons of...?",
+    "o": [
+     "Leah",
+     "Bilhah",
+     "Zilpah"
+    ]
+   }
+  },
+  "37:2.5#0": {
+   "qid": "37:2.5#0",
+   "q": "מהי 'דבה' לפי רש״י?",
+   "options": [
+    "רכילות",
+    "שקר",
+    "תלונה"
+   ],
+   "en": {
+    "q": "What does 'dibah' mean per Rashi?",
+    "o": [
+     "Gossip",
+     "Lie",
+     "Complaint"
+    ]
+   }
+  },
+  "37:2.6#0": {
+   "qid": "37:2.6#0",
+   "q": "מהו שורש 'דבה' לפי רש״י?",
+   "options": [
+    "דיבור",
+    "טריפה",
+    "צער"
+   ],
+   "en": {
+    "q": "What is the root of 'dibah' per Rashi?",
+    "o": [
+     "Speech",
+     "Predation",
+     "Sorrow"
+    ]
+   }
+  },
+  "37:3.1#0": {
+   "qid": "37:3.1#0",
+   "q": "כיצד תירגם אונקלוס 'בן זקונים'?",
+   "options": [
+    "בר חכים",
+    "בר סיב",
+    "בר רחים"
+   ],
+   "en": {
+    "q": "How did Onkelos translate 'ben zekunim'?",
+    "o": [
+     "Bar chakim",
+     "Bar siv",
+     "Bar rachim"
+    ]
+   }
+  },
+  "37:3.1#1": {
+   "qid": "37:3.1#1",
+   "q": "מהו הפירוש השלישי ל'בן זקונים'?",
+   "options": [
+    "דומה ליעקב",
+    "טיפל בזקנתו",
+    "ירש בכורתו"
+   ],
+   "en": {
+    "q": "What is the third meaning of 'ben zekunim'?",
+    "o": [
+     "Resembled Yaakov",
+     "Cared for him",
+     "Inherited birthright"
+    ]
+   }
+  }
+ },
+ "kept": {}
+}

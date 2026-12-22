@@ -1,0 +1,209 @@
+{
+ "good": {
+  "19:9.1#1": {
+   "qid": "19:9.1#1",
+   "q": "מדוע נאמר \"ויאמרו\" פעמיים?",
+   "options": [
+    "בנחת ובכעס",
+    "שתי קבוצות",
+    "לא שמע"
+   ],
+   "en": {
+    "q": "Why is 'they said' repeated twice?",
+    "o": [
+     "Gently then angrily",
+     "Two groups",
+     "Didn't hear"
+    ]
+   }
+  },
+  "19:9.2#0": {
+   "qid": "19:9.2#0",
+   "q": "מהי \"הדלת\" לפי רש\"י?",
+   "options": [
+    "הכנף הסובבת",
+    "החלל לכניסה",
+    "המשקוף"
+   ],
+   "en": {
+    "q": "What is 'the door' according to Rashi?",
+    "o": [
+     "Swinging panel",
+     "Entry opening",
+     "Lintel"
+    ]
+   }
+  },
+  "19:11.1#0": {
+   "qid": "19:11.1#0",
+   "q": "מהו \"הפתח\" לפי רש\"י?",
+   "options": [
+    "חלל הכניסה",
+    "הכנף הסובבת",
+    "שער העיר"
+   ],
+   "en": {
+    "q": "What is 'the opening' according to Rashi?",
+    "o": [
+     "Entry space",
+     "Swinging panel",
+     "City gate"
+    ]
+   }
+  },
+  "19:11.2#0": {
+   "qid": "19:11.2#0",
+   "q": "מה פירוש \"בסנורים\"?",
+   "options": [
+    "מכת עורון",
+    "סנוור מאור",
+    "בלבול דעת"
+   ],
+   "en": {
+    "q": "What does 'with blindness' mean?",
+    "o": [
+     "Blindness strike",
+     "Light glare",
+     "Mental confusion"
+    ]
+   }
+  },
+  "19:11.3#0": {
+   "qid": "19:11.3#0",
+   "q": "מדוע \"מקטן\" מוקדם ל\"גדול\"?",
+   "options": [
+    "הקטנים החלו בעבירה",
+    "עמדו קרוב לפתח",
+    "נפגעו ראשונים מחולשה"
+   ],
+   "en": {
+    "q": "Why is 'small' listed before 'great'?",
+    "o": [
+     "Small sinned first",
+     "Stood near door",
+     "Weaker hit first"
+    ]
+   }
+  },
+  "19:12.3#0": {
+   "qid": "19:12.3#0",
+   "q": "מי הם \"ובניך\" לפי רש\"י?",
+   "options": [
+    "בני בנותיו הנשואות",
+    "בניו שנולדו בסדום",
+    "משרתיו שגדלו אצלו"
+   ],
+   "en": {
+    "q": "Who are 'your sons' according to Rashi?",
+    "o": [
+     "Married daughters' sons",
+     "Sons born in Sodom",
+     "Servants raised by him"
+    ]
+   }
+  },
+  "19:14.1#0": {
+   "qid": "19:14.1#0",
+   "q": "מה לומדים מ\"חתניו\"?",
+   "options": [
+    "שתי בנות נשואות",
+    "הבנות שבבית נשואות",
+    "חתניו גרו עמו"
+   ],
+   "en": {
+    "q": "What is learned from 'his sons-in-law'?",
+    "o": [
+     "Two married daughters",
+     "Daughters at home married",
+     "Lived with him"
+    ]
+   }
+  },
+  "19:14.2#0": {
+   "qid": "19:14.2#0",
+   "q": "מי הם \"לקחי בנתיו\"?",
+   "options": [
+    "מאורסי הבנות שבבית",
+    "בעלי הנשואות",
+    "חוטפי בנותיו"
+   ],
+   "en": {
+    "q": "Who are 'those who would take his daughters'?",
+    "o": [
+     "Fiancés at home",
+     "Married ones' husbands",
+     "Daughter kidnappers"
+    ]
+   }
+  },
+  "19:15.1#0": {
+   "qid": "19:15.1#0",
+   "q": "מה פירוש \"ויאיצו\"?",
+   "options": [
+    "מיהרוהו",
+    "גערו בו",
+    "הבטיחו לו"
+   ],
+   "en": {
+    "q": "What does 'they urged' mean?",
+    "o": [
+     "Rushed him",
+     "Rebuked him",
+     "Promised him"
+    ]
+   }
+  },
+  "19:12.1#0": {
+   "qid": "19:12.1#0",
+   "q": "לפי הפשט, \"עד מילך פה\" - מלבד מי?",
+   "options": [
+    "אשתו ובנותיו",
+    "חתניו",
+    "שכניו"
+   ],
+   "en": {
+    "q": "Per pshat, \"who else here\" – besides whom?",
+    "o": [
+     "wife and daughters",
+     "sons-in-law",
+     "neighbors"
+    ]
+   }
+  },
+  "19:12.2#0": {
+   "qid": "19:12.2#0",
+   "q": "\"חתן ובניך ובנתיך\" נאמר בלשון?",
+   "options": [
+    "תנאי",
+    "קביעה",
+    "שאלה"
+   ],
+   "en": {
+    "q": "\"Son-in-law, sons, daughters\" is said as?",
+    "o": [
+     "condition",
+     "statement",
+     "question"
+    ]
+   }
+  },
+  "19:12.3#1": {
+   "qid": "19:12.3#1",
+   "q": "לפי המדרש, \"מילך פה\" היינו?",
+   "options": [
+    "פתחון פה",
+    "בני משפחה",
+    "זמן נוסף"
+   ],
+   "en": {
+    "q": "Per Midrash, \"mi lekha poh\" means?",
+    "o": [
+     "standing to argue",
+     "family members",
+     "extra time"
+    ]
+   }
+  }
+ },
+ "kept": {}
+}

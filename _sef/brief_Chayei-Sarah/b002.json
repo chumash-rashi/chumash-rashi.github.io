@@ -1,0 +1,209 @@
+{
+ "good": {
+  "23:18.1#0": {
+   "qid": "23:18.1#0",
+   "q": "מה תפקיד \"באי שער עירו\" בקנין?",
+   "options": [
+    "עדים",
+    "מאשרים",
+    "מוחים"
+   ],
+   "en": {
+    "q": "What role did the city's people serve in the purchase?",
+    "o": [
+     "witnesses",
+     "approvers",
+     "protesters"
+    ]
+   }
+  },
+  "24:1.1#0": {
+   "qid": "24:1.1#0",
+   "q": "כיצד \"בכל\" מרמז על בן?",
+   "options": [
+    "גימטריה",
+    "ראשי תיבות",
+    "תרגום"
+   ],
+   "en": {
+    "q": "How does 'bakol' hint at a son?",
+    "o": [
+     "gematria",
+     "acronym",
+     "translation"
+    ]
+   }
+  },
+  "24:2.1#0": {
+   "qid": "24:2.1#0",
+   "q": "מדוע \"זקן\" בפתח כאן?",
+   "options": [
+    "סמיכות",
+    "אות גרונית",
+    "הפסק"
+   ],
+   "en": {
+    "q": "Why is 'zkan' vowelized with patach here?",
+    "o": [
+     "construct form",
+     "guttural letter",
+     "pause"
+    ]
+   }
+  },
+  "24:2.2#0": {
+   "qid": "24:2.2#0",
+   "q": "מה החפץ של מצוה שהעבד אחז?",
+   "options": [
+    "המילה",
+    "התפילין",
+    "המזבח"
+   ],
+   "en": {
+    "q": "What mitzvah object did the servant grasp?",
+    "o": [
+     "circumcision",
+     "tefillin",
+     "altar"
+    ]
+   }
+  },
+  "24:7.2#0": {
+   "qid": "24:7.2#0",
+   "q": "\"בית אבי\" הוא איזה מקום?",
+   "options": [
+    "חרן",
+    "אור כשדים",
+    "באר שבע"
+   ],
+   "en": {
+    "q": "Which place is 'my father's house'?",
+    "o": [
+     "Haran",
+     "Ur Kasdim",
+     "Beer Sheva"
+    ]
+   }
+  },
+  "24:7.3#0": {
+   "qid": "24:7.3#0",
+   "q": "\"ארץ מולדתי\" הוא איזה מקום?",
+   "options": [
+    "אור כשדים",
+    "חרן",
+    "כנען"
+   ],
+   "en": {
+    "q": "Which place is 'land of my birth'?",
+    "o": [
+     "Ur Kasdim",
+     "Haran",
+     "Canaan"
+    ]
+   }
+  },
+  "24:7.4#0": {
+   "qid": "24:7.4#0",
+   "q": "מה פרוש \"לי\" ב\"אשר דבר לי\"?",
+   "options": [
+    "על אודותי",
+    "אלי בנבואה",
+    "למען צאצאי"
+   ],
+   "en": {
+    "q": "What does 'li' mean in 'asher diber li'?",
+    "o": [
+     "about me",
+     "to me prophetically",
+     "for my descendants"
+    ]
+   }
+  },
+  "24:7.5#0": {
+   "qid": "24:7.5#0",
+   "q": "מתי נשבע ה' לאברהם?",
+   "options": [
+    "בין הבתרים",
+    "בעקדה",
+    "בכניסה לכנען"
+   ],
+   "en": {
+    "q": "When did God swear to Abraham?",
+    "o": [
+     "Covenant of Parts",
+     "the Binding",
+     "entering Canaan"
+    ]
+   }
+  },
+  "24:8.2#0": {
+   "qid": "24:8.2#0",
+   "q": "מי סופו לחזר לארם למרות \"רק\"?",
+   "options": [
+    "יעקב",
+    "ישמעאל",
+    "עשו"
+   ],
+   "en": {
+    "q": "Who will eventually return to Aram despite 'rak'?",
+    "o": [
+     "Jacob",
+     "Ishmael",
+     "Esau"
+    ]
+   }
+  },
+  "24:10.1#0": {
+   "qid": "24:10.1#0",
+   "q": "מדוע יצאו גמלי אברהם זמומים?",
+   "options": [
+    "למנוע גזל מרעית",
+    "לסמן בעלות",
+    "למנוע נשיכות"
+   ],
+   "en": {
+    "q": "Why were Abraham's camels muzzled?",
+    "o": [
+     "prevent grazing theft",
+     "mark ownership",
+     "prevent biting"
+    ]
+   }
+  },
+  "24:7.1#0": {
+   "qid": "24:7.1#0",
+   "q": "כשלקחו מבית אביו, למה רק \"אלהי השמים\"?",
+   "options": [
+    "לא הכירוהו בארץ",
+    "דיבר בענוה",
+    "ציטט נבואה"
+   ],
+   "en": {
+    "q": "When taken from his father's house, why only 'God of heaven'?",
+    "o": [
+     "Unknown on earth",
+     "Spoke humbly",
+     "Quoted prophecy"
+    ]
+   }
+  },
+  "24:8.1#0": {
+   "qid": "24:8.1#0",
+   "q": "אם תסרב, מבנות מי יקח אשה?",
+   "options": [
+    "ענר אשכל וממרא",
+    "לוט",
+    "ישמעאל"
+   ],
+   "en": {
+    "q": "If she refuses, from whose daughters may he take a wife?",
+    "o": [
+     "Aner Eshkol Mamre",
+     "Lot",
+     "Ishmael"
+    ]
+   }
+  }
+ },
+ "kept": {}
+}

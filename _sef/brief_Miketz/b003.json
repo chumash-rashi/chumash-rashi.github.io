@@ -1,0 +1,209 @@
+{
+ "good": {
+  "41:12.5#0": {
+   "qid": "41:12.5#0",
+   "q": "\"איש כחלמו\" - הפתרון היה לפי החלום וקרוב ל..?",
+   "options": [
+    "ענינו",
+    "הפוכו",
+    "סופו"
+   ],
+   "en": {
+    "q": "\"Each according to his dream\" - the interpretation was close to its..?",
+    "o": [
+     "subject",
+     "opposite",
+     "ending"
+    ]
+   }
+  },
+  "41:13.1#0": {
+   "qid": "41:13.1#0",
+   "q": "מי \"השיב על כני\" לפי רש״י?",
+   "options": [
+    "פרעה",
+    "יוסף",
+    "המלאך"
+   ],
+   "en": {
+    "q": "Who \"restored to my position\" per Rashi?",
+    "o": [
+     "Pharaoh",
+     "Joseph",
+     "the angel"
+    ]
+   }
+  },
+  "41:13.1#2": {
+   "qid": "41:13.1#2",
+   "q": "במקראות קצרים, על מי סותמים הדבר?",
+   "options": [
+    "שעליו לעשות",
+    "שנזכר ראשון",
+    "שנזכר אחרון"
+   ],
+   "en": {
+    "q": "In concise verses, who is implied as actor?",
+    "o": [
+     "whoever should act",
+     "whoever mentioned first",
+     "whoever mentioned last"
+    ]
+   }
+  },
+  "41:14.1#0": {
+   "qid": "41:14.1#0",
+   "q": "\"הבור\" הוא בית הסוהר שעשוי כמין..?",
+   "options": [
+    "גומה",
+    "מגדל",
+    "מערה"
+   ],
+   "en": {
+    "q": "\"The pit\" is a prison shaped like a..?",
+    "o": [
+     "hollow",
+     "tower",
+     "cave"
+    ]
+   }
+  },
+  "41:14.1#1": {
+   "qid": "41:14.1#1",
+   "q": "כל \"בור\" שבמקרא הוא לשון..?",
+   "options": [
+    "גומה",
+    "כלא",
+    "מים"
+   ],
+   "en": {
+    "q": "Every \"pit\" in Scripture means..?",
+    "o": [
+     "hollow",
+     "prison",
+     "water"
+    ]
+   }
+  },
+  "41:14.1#2": {
+   "qid": "41:14.1#2",
+   "q": "האם גומה ללא מים נקראת \"בור\"?",
+   "options": [
+    "כן",
+    "לא",
+    "רק בעומק"
+   ],
+   "en": {
+    "q": "Is a waterless hollow called \"pit\"?",
+    "o": [
+     "yes",
+     "no",
+     "only if deep"
+    ]
+   }
+  },
+  "41:14.2#0": {
+   "qid": "41:14.2#0",
+   "q": "מדוע גילח יוסף לפני בואו לפרעה?",
+   "options": [
+    "כבוד המלכות",
+    "סיום נזירות",
+    "מנהג מצרים"
+   ],
+   "en": {
+    "q": "Why did Joseph shave before seeing Pharaoh?",
+    "o": [
+     "royal honor",
+     "end of vow",
+     "Egyptian custom"
+    ]
+   }
+  },
+  "41:15.1#0": {
+   "qid": "41:15.1#0",
+   "q": "\"תשמע חלום\" פירושו לפי רש״י?",
+   "options": [
+    "תאזין ותבין",
+    "תספר לאחרים",
+    "תחלום בעצמך"
+   ],
+   "en": {
+    "q": "\"You hear a dream\" means per Rashi?",
+    "o": [
+     "listen and understand",
+     "tell others",
+     "dream yourself"
+    ]
+   }
+  },
+  "41:15.2#0": {
+   "qid": "41:15.2#0",
+   "q": "\"תשמע\" היא לשון..?",
+   "options": [
+    "הבנה והאזנה",
+    "קבלה וציות",
+    "שמועה ופרסום"
+   ],
+   "en": {
+    "q": "\"You hear\" is an expression of..?",
+    "o": [
+     "understanding",
+     "obedience",
+     "rumor"
+    ]
+   }
+  },
+  "41:16.1#0": {
+   "qid": "41:16.1#0",
+   "q": "\"בלעדי\" - החכמה אינה של מי?",
+   "options": [
+    "יוסף",
+    "פרעה",
+    "החרטומים"
+   ],
+   "en": {
+    "q": "\"Not me\" - the wisdom is not whose?",
+    "o": [
+     "Joseph's",
+     "Pharaoh's",
+     "the magicians'"
+    ]
+   }
+  },
+  "41:13.1#1": {
+   "qid": "41:13.1#1",
+   "q": "רש\"י מוכיח שפרעה השיב מ\"פרעה קצף על...\"",
+   "options": [
+    "עבדיו",
+    "חרטמיו",
+    "בניו"
+   ],
+   "en": {
+    "q": "Rashi proves Pharaoh restored from 'Pharaoh was angry at his...'",
+    "o": [
+     "servants",
+     "magicians",
+     "sons"
+    ]
+   }
+  },
+  "41:15.2#1": {
+   "qid": "41:15.2#1",
+   "q": "\"שומע יוסף\" ו\"לא תשמע לשנו\" מוכיחים לשון?",
+   "options": [
+    "הבנה",
+    "ציות",
+    "תפילה"
+   ],
+   "en": {
+    "q": "'Yosef was listening' and 'won't understand his language' prove what sense?",
+    "o": [
+     "understanding",
+     "obedience",
+     "prayer"
+    ]
+   }
+  }
+ },
+ "kept": {}
+}

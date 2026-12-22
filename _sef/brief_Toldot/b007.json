@@ -1,0 +1,209 @@
+{
+ "good": {
+  "26:26.2#0": {
+   "qid": "26:26.2#0",
+   "q": "מהי \"אחזת\" לפי רש\"י?",
+   "options": [
+    "קבוצה",
+    "נחלה",
+    "תפיסה"
+   ],
+   "en": {
+    "q": "What does \"Achuzat\" mean according to Rashi?",
+    "o": [
+     "Group",
+     "Estate",
+     "Seizure"
+    ]
+   }
+  },
+  "26:28.1#0": {
+   "qid": "26:28.1#0",
+   "q": "מדוע נכפל \"ראו ראינו\"?",
+   "options": [
+    "באביך ובך",
+    "בעיניהם ומאחרים",
+    "בגירוש ובחזרה"
+   ],
+   "en": {
+    "q": "Why is \"we saw\" doubled?",
+    "o": [
+     "With father and son",
+     "By sight and hearsay",
+     "At exile and return"
+    ]
+   }
+  },
+  "26:28.2#0": {
+   "qid": "26:28.2#0",
+   "q": "\"תהי נא אלה בינותינו\" מתייחס לאלה עם מי?",
+   "options": [
+    "אברהם",
+    "יצחק בלבד",
+    "לבן"
+   ],
+   "en": {
+    "q": "\"Let the oath between us\" refers to an oath with whom?",
+    "o": [
+     "Abraham",
+     "Isaac alone",
+     "Laban"
+    ]
+   }
+  },
+  "26:29.1#0": {
+   "qid": "26:29.1#0",
+   "q": "מתי \"לא נגענוך\" לפי רש\"י?",
+   "options": [
+    "כששלחוהו",
+    "כשסתמו הבארות",
+    "כשרבו הרועים"
+   ],
+   "en": {
+    "q": "When did they \"not touch\" him per Rashi?",
+    "o": [
+     "When sent away",
+     "When wells blocked",
+     "When shepherds quarreled"
+    ]
+   }
+  },
+  "26:33.1#0": {
+   "qid": "26:33.1#0",
+   "q": "על שם מה נקראה הבאר \"שבעה\"?",
+   "options": [
+    "הברית",
+    "שבע כבשות",
+    "שבע בארות"
+   ],
+   "en": {
+    "q": "Why was the well named \"Shiv'ah\"?",
+    "o": [
+     "The covenant",
+     "Seven ewes",
+     "Seven wells"
+    ]
+   }
+  },
+  "26:34.1#0": {
+   "qid": "26:34.1#0",
+   "q": "מדוע נשא עשו אשה בגיל ארבעים?",
+   "options": [
+    "להיראות כאביו",
+    "כי עסק בציד",
+    "כי יצחק ציווה"
+   ],
+   "en": {
+    "q": "Why did Esau marry at forty?",
+    "o": [
+     "To seem like his father",
+     "Was busy hunting",
+     "Isaac commanded him"
+    ]
+   }
+  },
+  "26:34.1#1": {
+   "qid": "26:34.1#1",
+   "q": "במה נמשל עשו לחזיר?",
+   "options": [
+    "מראה עצמו כשר",
+    "אוכל הכל",
+    "חי בשדה"
+   ],
+   "en": {
+    "q": "How is Esau compared to a pig?",
+    "o": [
+     "Pretends to be pure",
+     "Eats everything",
+     "Lives in the field"
+    ]
+   }
+  },
+  "26:35.1#0": {
+   "qid": "26:35.1#0",
+   "q": "\"מרת\" מלשון מה?",
+   "options": [
+    "המראה ומרי",
+    "מרירות",
+    "מראה"
+   ],
+   "en": {
+    "q": "\"Morat\" derives from what?",
+    "o": [
+     "Rebellion",
+     "Bitterness",
+     "Appearance"
+    ]
+   }
+  },
+  "26:35.2#0": {
+   "qid": "26:35.2#0",
+   "q": "מדוע היו נשי עשו מרת רוח להוריו?",
+   "options": [
+    "עבודה זרה",
+    "סירבו לגור עמם",
+    "חוצפה"
+   ],
+   "en": {
+    "q": "Why did Esau's wives cause grief?",
+    "o": [
+     "Idol worship",
+     "Refused to live with them",
+     "Insolence"
+    ]
+   }
+  },
+  "27:1.1#0": {
+   "qid": "27:1.1#0",
+   "q": "ממה כהו עיני יצחק בפירוש הראשון?",
+   "options": [
+    "עשן עבודה זרה",
+    "זקנה",
+    "בכי"
+   ],
+   "en": {
+    "q": "What dimmed Isaac's eyes per first explanation?",
+    "o": [
+     "Idolatry smoke",
+     "Old age",
+     "Weeping"
+    ]
+   }
+  },
+  "27:1.1#1": {
+   "qid": "27:1.1#1",
+   "q": "מה גרם לכהות עיניו בעקידה?",
+   "options": [
+    "דמעות המלאכים",
+    "אור מסנוור",
+    "עשן המזבח"
+   ],
+   "en": {
+    "q": "What caused his blindness at the Akeidah?",
+    "o": [
+     "Angels' tears",
+     "Blinding light",
+     "Altar smoke"
+    ]
+   }
+  },
+  "26:29.2#0": {
+   "qid": "26:29.2#0",
+   "q": "מה פירוש \"אתה\" בדברי אבימלך?",
+   "options": [
+    "גם אתה",
+    "אתה לבדך",
+    "אתה צריך"
+   ],
+   "en": {
+    "q": "What does \"you\" mean in Abimelech's words?",
+    "o": [
+     "You too",
+     "You alone",
+     "You must"
+    ]
+   }
+  }
+ },
+ "kept": {}
+}

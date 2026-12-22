@@ -1,0 +1,209 @@
+{
+ "good": {
+  "43:14.4#0": {
+   "qid": "43:14.4#0",
+   "q": "\"את אחיכם\" מתייחס ל...?",
+   "options": [
+    "שמעון",
+    "יוסף",
+    "בנימין"
+   ],
+   "en": {
+    "q": "Who does \"your brother\" refer to?",
+    "o": [
+     "Shimon",
+     "Yosef",
+     "Binyamin"
+    ]
+   }
+  },
+  "43:14.5#0": {
+   "qid": "43:14.5#0",
+   "q": "לפי רש\"י, \"אחר\" בא לרבות את?",
+   "options": [
+    "יוסף",
+    "בנימין",
+    "לוי"
+   ],
+   "en": {
+    "q": "According to Rashi, \"another\" includes?",
+    "o": [
+     "Yosef",
+     "Binyamin",
+     "Levi"
+    ]
+   }
+  },
+  "43:14.5#1": {
+   "qid": "43:14.5#1",
+   "q": "מקור פירוש \"אחר\" לפי רש\"י?",
+   "options": [
+    "בראשית רבה",
+    "תלמוד בבלי",
+    "מדרש תנחומא"
+   ],
+   "en": {
+    "q": "Source for Rashi's interpretation of \"another\"?",
+    "o": [
+     "Bereishit Rabbah",
+     "Babylonian Talmud",
+     "Midrash Tanchuma"
+    ]
+   }
+  },
+  "43:14.6#0": {
+   "qid": "43:14.6#0",
+   "q": "מצב יעקב עד שובם לפי רש\"י?",
+   "options": [
+    "שכול מספק",
+    "השלמה גמורה",
+    "ייאוש מוחלט"
+   ],
+   "en": {
+    "q": "Yaakov's state until their return per Rashi?",
+    "o": [
+     "Doubtful bereavement",
+     "Full acceptance",
+     "Total despair"
+    ]
+   }
+  },
+  "43:14.7#0": {
+   "qid": "43:14.7#0",
+   "q": "\"כאשר שכלתי\" — ממי לפי רש\"י?",
+   "options": [
+    "יוסף ושמעון",
+    "יוסף ובנימין",
+    "ראובן ולוי"
+   ],
+   "en": {
+    "q": "\"As I was bereaved\" — of whom per Rashi?",
+    "o": [
+     "Yosef and Shimon",
+     "Yosef and Binyamin",
+     "Reuven and Levi"
+    ]
+   }
+  },
+  "43:14.8#0": {
+   "qid": "43:14.8#0",
+   "q": "\"שכלתי\" השניה מתייחסת ל...?",
+   "options": [
+    "בנימין",
+    "שמעון",
+    "יהודה"
+   ],
+   "en": {
+    "q": "The second \"bereaved\" refers to?",
+    "o": [
+     "Binyamin",
+     "Shimon",
+     "Yehuda"
+    ]
+   }
+  },
+  "43:15.1#0": {
+   "qid": "43:15.1#0",
+   "q": "\"ואת בנימין\" תורגם \"ודברו\" כי לקיחת אדם היא?",
+   "options": [
+    "הנהגת דברים",
+    "לקיחה ביד",
+    "נשיאה בכתף"
+   ],
+   "en": {
+    "q": "\"And Binyamin\" translated \"ודברו\" because taking a person is?",
+    "o": [
+     "Leading by words",
+     "Taking by hand",
+     "Carrying on shoulder"
+    ]
+   }
+  },
+  "43:15.1#1": {
+   "qid": "43:15.1#1",
+   "q": "תרגום לקיחה ביד בארמית?",
+   "options": [
+    "ונסיב",
+    "ודבר",
+    "ונטיל"
+   ],
+   "en": {
+    "q": "Aramaic for taking by hand?",
+    "o": [
+     "ונסיב",
+     "ודבר",
+     "ונטיל"
+    ]
+   }
+  },
+  "43:15.1#2": {
+   "qid": "43:15.1#2",
+   "q": "תרגום לקיחה בהנהגת דברים בארמית?",
+   "options": [
+    "ודבר",
+    "ונסיב",
+    "ואעיל"
+   ],
+   "en": {
+    "q": "Aramaic for taking by leading?",
+    "o": [
+     "ודבר",
+     "ונסיב",
+     "ואעיל"
+    ]
+   }
+  },
+  "43:16.1#0": {
+   "qid": "43:16.1#0",
+   "q": "לפי רש\"י, \"וטבח\" היא לשון?",
+   "options": [
+    "שם הפועל",
+    "ציווי",
+    "רבים"
+   ],
+   "en": {
+    "q": "According to Rashi, \"וטבח\" is a form of?",
+    "o": [
+     "Infinitive",
+     "Imperative",
+     "Plural"
+    ]
+   }
+  },
+  "43:16.2#0": {
+   "qid": "43:16.2#0",
+   "q": "\"בצהרים\" כאן תורגם כ...?",
+   "options": [
+    "שירותא",
+    "טיהרא",
+    "רמשא"
+   ],
+   "en": {
+    "q": "\"At noon\" here is translated as?",
+    "o": [
+     "Shiruta",
+     "Tihara",
+     "Ramsha"
+    ]
+   }
+  },
+  "43:16.2#1": {
+   "qid": "43:16.2#1",
+   "q": "ביטוי עם \"שירותא\" שרש\"י מצטט מהתלמוד?",
+   "options": [
+    "שדא לכלבא שירותה",
+    "שירותא דצפרא עדיף",
+    "יהיב ליה שירותא"
+   ],
+   "en": {
+    "q": "Talmudic expression with \"shiruta\" Rashi cites?",
+    "o": [
+     "Threw the dog shiruta",
+     "Shiruta of morning is best",
+     "Gave him shiruta"
+    ]
+   }
+  }
+ },
+ "kept": {}
+}

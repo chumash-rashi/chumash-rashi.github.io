@@ -1,0 +1,73 @@
+{
+ "good": {
+  "44:16.2#14": {
+   "qid": "44:16.2#14",
+   "q": "\"מוליך יועצים שולל\" מאיזה ספר?",
+   "options": [
+    "איוב",
+    "משלי",
+    "קהלת"
+   ],
+   "en": {
+    "q": "\"He leads counselors away stripped\" – which book?",
+    "o": [
+     "Job",
+     "Proverbs",
+     "Ecclesiastes"
+    ]
+   }
+  },
+  "44:16.2#15": {
+   "qid": "44:16.2#15",
+   "q": "\"מסתולל בעמי\" מאיזה ספר?",
+   "options": [
+    "שמות",
+    "בראשית",
+    "במדבר"
+   ],
+   "en": {
+    "q": "\"You exalt yourself among My people\" – which book?",
+    "o": [
+     "Exodus",
+     "Genesis",
+     "Numbers"
+    ]
+   }
+  },
+  "44:16.2#16": {
+   "qid": "44:16.2#16",
+   "q": "\"מסתולל\" מגזרת מה לפי רש״י?",
+   "options": [
+    "סלולה",
+    "שולל",
+    "סבל"
+   ],
+   "en": {
+    "q": "What is the root of \"mistolel\" per Rashi?",
+    "o": [
+     "Selulah",
+     "Sholal",
+     "Sevel"
+    ]
+   }
+  },
+  "44:16.2#17": {
+   "qid": "44:16.2#17",
+   "q": "\"דרך לא סלולה\" מאיזה ספר?",
+   "options": [
+    "ירמיהו",
+    "ישעיהו",
+    "תהלים"
+   ],
+   "en": {
+    "q": "\"A road not paved\" – which book?",
+    "o": [
+     "Jeremiah",
+     "Isaiah",
+     "Psalms"
+    ]
+   }
+  }
+ },
+ "kept": {}
+}

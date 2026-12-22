@@ -1,0 +1,209 @@
+{
+ "good": {
+  "41:8.2#3": {
+   "qid": "41:8.2#3",
+   "q": "במשנה: \"___ שהוא מלא טימיא\"",
+   "options": [
+    "בית",
+    "שדה",
+    "חדר"
+   ],
+   "en": {
+    "q": "Mishna: '___ full of bones'",
+    "o": [
+     "house",
+     "field",
+     "room"
+    ]
+   }
+  },
+  "41:8.3#0": {
+   "qid": "41:8.3#0",
+   "q": "\"אין פותר אותם לפרעה\" - הפתרון ___",
+   "options": [
+    "נדחה",
+    "לא נמצא",
+    "נשכח"
+   ],
+   "en": {
+    "q": "'None could interpret for Pharaoh' - interpretation was ___",
+    "o": [
+     "rejected",
+     "not found",
+     "forgotten"
+    ]
+   }
+  },
+  "41:8.3#1": {
+   "qid": "41:8.3#1",
+   "q": "החרטומים פתרו: שבע ___ מוליד ושבע קובר",
+   "options": [
+    "בנות",
+    "מדינות",
+    "נשים"
+   ],
+   "en": {
+    "q": "Sorcerers: seven ___ born and seven buried",
+    "o": [
+     "daughters",
+     "countries",
+     "wives"
+    ]
+   }
+  },
+  "41:8.3#2": {
+   "qid": "41:8.3#2",
+   "q": "מדוע דחה פרעה את פתרון החרטומים?",
+   "options": [
+    "חסר קורת רוח",
+    "כעס עליהם",
+    "חשד בשקר"
+   ],
+   "en": {
+    "q": "Why did Pharaoh reject the sorcerers?",
+    "o": [
+     "no satisfaction",
+     "anger at them",
+     "suspected lies"
+    ]
+   }
+  },
+  "41:8.3#3": {
+   "qid": "41:8.3#3",
+   "q": "מקור פתרון החרטומים לפי רש\"י?",
+   "options": [
+    "בראשית רבה",
+    "תנחומא",
+    "פרקי דרבי אליעזר"
+   ],
+   "en": {
+    "q": "Source for the sorcerers' interpretation?",
+    "o": [
+     "Bereishit Rabbah",
+     "Tanchuma",
+     "Pirkei DeRabbi Eliezer"
+    ]
+   }
+  },
+  "41:11.1#0": {
+   "qid": "41:11.1#0",
+   "q": "\"איש כפתרון חלמו\" - החלום דמה ל___",
+   "options": [
+    "פתרונו",
+    "חלום חברו",
+    "ידיעתו"
+   ],
+   "en": {
+    "q": "'Each per his dream's interpretation' - dream matched ___",
+    "o": [
+     "its interpretation",
+     "friend's dream",
+     "his knowledge"
+    ]
+   }
+  },
+  "41:11.1#1": {
+   "qid": "41:11.1#1",
+   "q": "\"כפתרון חלמו\" - חלום ___ לפתרון",
+   "options": [
+    "הראוי",
+    "השונה",
+    "הידוע"
+   ],
+   "en": {
+    "q": "'Like his dream's interpretation' - dream ___ to interpretation",
+    "o": [
+     "fitting",
+     "different",
+     "known"
+    ]
+   }
+  },
+  "41:12.1#0": {
+   "qid": "41:12.1#0",
+   "q": "שר המשקים תיאר יוסף בלשון ___",
+   "options": [
+    "בזיון",
+    "שבח",
+    "ניטרלית"
+   ],
+   "en": {
+    "q": "Cupbearer described Joseph with ___",
+    "o": [
+     "contempt",
+     "praise",
+     "neutrality"
+    ]
+   }
+  },
+  "41:12.1#1": {
+   "qid": "41:12.1#1",
+   "q": "שלוש לשונות בזיון שר המשקים ליוסף?",
+   "options": [
+    "נער עברי עבד",
+    "נער שוטה זר",
+    "עברי עבד אסיר"
+   ],
+   "en": {
+    "q": "Three contemptuous terms for Joseph?",
+    "o": [
+     "youth Hebrew slave",
+     "youth fool stranger",
+     "Hebrew slave prisoner"
+    ]
+   }
+  },
+  "41:12.2#0": {
+   "qid": "41:12.2#0",
+   "q": "\"נער\" משמעותו הגנאית לפי רש\"י?",
+   "options": [
+    "שוטה",
+    "קטן",
+    "משרת"
+   ],
+   "en": {
+    "q": "Derogatory meaning of 'lad' per Rashi?",
+    "o": [
+     "fool",
+     "minor",
+     "servant"
+    ]
+   }
+  },
+  "41:12.3#0": {
+   "qid": "41:12.3#0",
+   "q": "\"עברי\" גנאי כי אינו מכיר ___",
+   "options": [
+    "לשונם",
+    "מנהגיהם",
+    "דתם"
+   ],
+   "en": {
+    "q": "'Hebrew' - contempt because doesn't know their ___",
+    "o": [
+     "language",
+     "customs",
+     "religion"
+    ]
+   }
+  },
+  "41:12.4#0": {
+   "qid": "41:12.4#0",
+   "q": "בנימוסי מצרים, עבד אינו יכול ל___",
+   "options": [
+    "מלוך",
+    "העיד",
+    "סחור"
+   ],
+   "en": {
+    "q": "In Egyptian law, a slave cannot ___",
+    "o": [
+     "rule",
+     "testify",
+     "trade"
+    ]
+   }
+  }
+ },
+ "kept": {}
+}

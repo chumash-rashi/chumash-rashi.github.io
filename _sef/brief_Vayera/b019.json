@@ -1,0 +1,209 @@
+{
+ "good": {
+  "21:21.1#0": {
+   "qid": "21:21.1#0",
+   "q": "מדוע לקחה הגר אשה \"מארץ מצרים\"?",
+   "options": [
+    "משורשיה",
+    "מנבואה",
+    "מעושרה"
+   ],
+   "en": {
+    "q": "Why did Hagar take a wife from Egypt?",
+    "o": [
+     "Her roots",
+     "Prophecy",
+     "Her wealth"
+    ]
+   }
+  },
+  "21:23.1#0": {
+   "qid": "21:23.1#0",
+   "q": "מדוע רק \"ולניני ולנכדי\" ולא יותר?",
+   "options": [
+    "גבול רחמי האב",
+    "גבול חיי אברהם",
+    "מנהג מלכים"
+   ],
+   "en": {
+    "q": "Why only 'grandson and great-grandson'?",
+    "o": [
+     "Limit of fatherly mercy",
+     "Avraham's lifespan",
+     "Royal custom"
+    ]
+   }
+  },
+  "21:23.2#0": {
+   "qid": "21:23.2#0",
+   "q": "מהו החסד שעשה אבימלך עם אברהם?",
+   "options": [
+    "\"ארצי לפניך\"",
+    "החזרת שרה",
+    "מתנות צאן"
+   ],
+   "en": {
+    "q": "What kindness did Avimelech do for Avraham?",
+    "o": [
+     "\"My land before you\"",
+     "Returning Sarah",
+     "Flock gifts"
+    ]
+   }
+  },
+  "21:25.1#0": {
+   "qid": "21:25.1#0",
+   "q": "מה פירוש \"והוכח\" לפי רש\"י?",
+   "options": [
+    "התווכח",
+    "העיד",
+    "העניש"
+   ],
+   "en": {
+    "q": "What does 'vehokhiach' mean per Rashi?",
+    "o": [
+     "Argued",
+     "Testified",
+     "Punished"
+    ]
+   }
+  },
+  "21:30.1#0": {
+   "qid": "21:30.1#0",
+   "q": "מה חסר ב\"בעבור תהיהלי\" לפי רש\"י?",
+   "options": [
+    "זאת",
+    "שבועה",
+    "באר"
+   ],
+   "en": {
+    "q": "What word is missing in 'so it be for me'?",
+    "o": [
+     "This",
+     "Oath",
+     "Well"
+    ]
+   }
+  },
+  "21:30.2#0": {
+   "qid": "21:30.2#0",
+   "q": "מה פירוש \"לעדה\" לפי רש\"י?",
+   "options": [
+    "עדות",
+    "קהילה",
+    "תכשיט"
+   ],
+   "en": {
+    "q": "What does 'le'edah' mean per Rashi?",
+    "o": [
+     "Testimony",
+     "Congregation",
+     "Ornament"
+    ]
+   }
+  },
+  "21:30.3#0": {
+   "qid": "21:30.3#0",
+   "q": "כיצד הוכח שאברהם חפר את הבאר?",
+   "options": [
+    "המים עלו לקראתו",
+    "עדים העידו",
+    "אבימלך הודה"
+   ],
+   "en": {
+    "q": "How was it proven Avraham dug the well?",
+    "o": [
+     "Water rose toward him",
+     "Witnesses testified",
+     "Avimelech admitted"
+    ]
+   }
+  },
+  "21:33.1#0": {
+   "qid": "21:33.1#0",
+   "q": "מהו \"אשל\" שנטע אברהם?",
+   "options": [
+    "פרדס או פונדק",
+    "עץ תפילה",
+    "מזבח"
+   ],
+   "en": {
+    "q": "What is the 'eshel' Avraham planted?",
+    "o": [
+     "Orchard or inn",
+     "Prayer tree",
+     "Altar"
+    ]
+   }
+  },
+  "21:33.1#1": {
+   "qid": "21:33.1#1",
+   "q": "כיצד \"ויטע\" מתאימה לפונדק?",
+   "options": [
+    "נטיעה באוהלים",
+    "עצים בפונדק",
+    "ויטע היינו ויקנה"
+   ],
+   "en": {
+    "q": "How does 'planted' fit an inn?",
+    "o": [
+     "Planting for tents",
+     "Trees in the inn",
+     "Planted means bought"
+    ]
+   }
+  },
+  "21:34.1#0": {
+   "qid": "21:34.1#0",
+   "q": "כמה שנה גר אברהם בארץ פלשתים?",
+   "options": [
+    "עשרים ושש",
+    "מאה",
+    "מעט"
+   ],
+   "en": {
+    "q": "How many years did Avraham live in Philistia?",
+    "o": [
+     "Twenty-six",
+     "Hundred",
+     "Few"
+    ]
+   }
+  },
+  "21:22.1#0": {
+   "qid": "21:22.1#0",
+   "q": "מה ראו שגרם לאמירת \"אלהים עמך\"?",
+   "options": [
+    "שלושה נסים",
+    "שתי מלחמות",
+    "עשרה ניסיונות"
+   ],
+   "en": {
+    "q": "What did they see that prompted 'God is with you'?",
+    "o": [
+     "Three miracles",
+     "Two wars",
+     "Ten trials"
+    ]
+   }
+  },
+  "21:33.2#0": {
+   "qid": "21:33.2#0",
+   "q": "מה אמר אברהם לאורחי האשל?",
+   "options": [
+    "ברכו",
+    "התפללו",
+    "לימדו"
+   ],
+   "en": {
+    "q": "What did Abraham tell the guests of the eshel?",
+    "o": [
+     "Bless",
+     "Pray",
+     "Study"
+    ]
+   }
+  }
+ },
+ "kept": {}
+}

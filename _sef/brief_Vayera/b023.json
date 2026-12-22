@@ -1,0 +1,141 @@
+{
+ "good": {
+  "22:14.3#0": {
+   "qid": "22:14.3#0",
+   "q": "\"היום\" מתייחס לאילו ימים?",
+   "options": [
+    "העתידים",
+    "העקדה",
+    "כיפור"
+   ],
+   "en": {
+    "q": "Which days does \"today\" refer to?",
+    "o": [
+     "Future days",
+     "The Binding",
+     "Yom Kippur"
+    ]
+   }
+  },
+  "22:14.3#1": {
+   "qid": "22:14.3#1",
+   "q": "מה יראה ה' בהר לפי המדרש?",
+   "options": [
+    "אפר יצחק",
+    "המזבח",
+    "האיל"
+   ],
+   "en": {
+    "q": "What does God see on the mountain per the Midrash?",
+    "o": [
+     "Isaac's ashes",
+     "The altar",
+     "The ram"
+    ]
+   }
+  },
+  "22:17.1#0": {
+   "qid": "22:17.1#0",
+   "q": "\"ברך אברכך\" כפולה למי?",
+   "options": [
+    "לאב ולבן",
+    "לגוף ולנשמה",
+    "לזכרים ולנקבות"
+   ],
+   "en": {
+    "q": "\"Bless I will bless you\" is double for whom?",
+    "o": [
+     "Father and son",
+     "Body and soul",
+     "Males and females"
+    ]
+   }
+  },
+  "22:17.2#0": {
+   "qid": "22:17.2#0",
+   "q": "\"והרבה ארבה\" כפולה למי?",
+   "options": [
+    "לאב ולבן",
+    "לישראל ולישמעאל",
+    "לעושר ולבנים"
+   ],
+   "en": {
+    "q": "\"Increase I will increase\" is double for whom?",
+    "o": [
+     "Father and son",
+     "Israel and Ishmael",
+     "Wealth and children"
+    ]
+   }
+  },
+  "22:19.1#0": {
+   "qid": "22:19.1#0",
+   "q": "היכן גר אברהם בפועל?",
+   "options": [
+    "חברון",
+    "באר שבע",
+    "ירושלים"
+   ],
+   "en": {
+    "q": "Where did Abraham actually reside?",
+    "o": [
+     "Hebron",
+     "Beer Sheva",
+     "Jerusalem"
+    ]
+   }
+  },
+  "22:20.1#0": {
+   "qid": "22:20.1#0",
+   "q": "מה הם \"הדברים\" שלאחריהם נולדה רבקה?",
+   "options": [
+    "הרהורי העקדה",
+    "חזרה לבאר שבע",
+    "מות שרה"
+   ],
+   "en": {
+    "q": "What are the \"matters\" after which Rebecca was born?",
+    "o": [
+     "Binding reflections",
+     "Return to Beer Sheva",
+     "Sarah's death"
+    ]
+   }
+  },
+  "22:20.2#0": {
+   "qid": "22:20.2#0",
+   "q": "\"גם היא\" משווה את משפחת מלכה לאברהם במה?",
+   "options": [
+    "שנים עשר צאצאים",
+    "עקרות ופקידה",
+    "לידה בזקנה"
+   ],
+   "en": {
+    "q": "\"She too\" equates Milcah's family to Abraham's in what?",
+    "o": [
+     "Twelve offspring",
+     "Barrenness and conception",
+     "Birth in old age"
+    ]
+   }
+  },
+  "22:23.1#0": {
+   "qid": "22:23.1#0",
+   "q": "כל יחוסי נחור נכתבו בשביל מי?",
+   "options": [
+    "רבקה",
+    "בתואל",
+    "לבן"
+   ],
+   "en": {
+    "q": "Nahor's genealogy was written for whom?",
+    "o": [
+     "Rebecca",
+     "Bethuel",
+     "Laban"
+    ]
+   }
+  }
+ },
+ "kept": {}
+}

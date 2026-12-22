@@ -1,0 +1,209 @@
+{
+ "good": {
+  "16:15.1#0": {
+   "qid": "16:15.1#0",
+   "q": "כיצד ידע אברם לקרוא לבנו ישמעאל?",
+   "options": [
+    "רוח הקודש",
+    "הגר סיפרה",
+    "המלאך נגלה"
+   ],
+   "en": {
+    "q": "How did Avram know to name his son Yishmael?",
+    "o": [
+     "Divine inspiration",
+     "Hagar told him",
+     "Angel appeared"
+    ]
+   }
+  },
+  "16:16.1#0": {
+   "qid": "16:16.1#0",
+   "q": "לשבח מי נכתב גיל אברם בלידת ישמעאל?",
+   "options": [
+    "ישמעאל",
+    "אברם",
+    "הגר"
+   ],
+   "en": {
+    "q": "In whose praise is Avram's age at Yishmael's birth written?",
+    "o": [
+     "Yishmael",
+     "Avram",
+     "Hagar"
+    ]
+   }
+  },
+  "17:1.2#0": {
+   "qid": "17:1.2#0",
+   "q": "מה פירוש \"התהלך לפני\"?",
+   "options": [
+    "הידבק בעבודתי",
+    "לך אל המקום",
+    "התנהג בענווה"
+   ],
+   "en": {
+    "q": "What does \"walk before Me\" mean?",
+    "o": [
+     "Cling to My service",
+     "Go to the place",
+     "Behave humbly"
+    ]
+   }
+  },
+  "17:1.3#0": {
+   "qid": "17:1.3#0",
+   "q": "במה יהיה אברם \"תמים\" לפי המדרש?",
+   "options": [
+    "מילה",
+    "קרבנות",
+    "פרישות"
+   ],
+   "en": {
+    "q": "How will Avram be \"tamim\" per the Midrash?",
+    "o": [
+     "Circumcision",
+     "Sacrifices",
+     "Separation"
+    ]
+   }
+  },
+  "17:1.3#1": {
+   "qid": "17:1.3#1",
+   "q": "מניין אותיות \"אברהם\" שווה למניין מה?",
+   "options": [
+    "איבריו",
+    "שנותיו",
+    "מצוותיו"
+   ],
+   "en": {
+    "q": "The letter-count of \"Avraham\" equals the count of what?",
+    "o": [
+     "His limbs",
+     "His years",
+     "His mitzvot"
+    ]
+   }
+  },
+  "17:2.1#0": {
+   "qid": "17:2.1#0",
+   "q": "איזו ברית ניתנת כאן לפי רש\"י?",
+   "options": [
+    "אהבה וירושת הארץ",
+    "שלא יהיה מבול",
+    "שחרור משעבוד"
+   ],
+   "en": {
+    "q": "What covenant is given here per Rashi?",
+    "o": [
+     "Love and land inheritance",
+     "No more flood",
+     "Liberation from bondage"
+    ]
+   }
+  },
+  "17:3.1#0": {
+   "qid": "17:3.1#0",
+   "q": "מדוע נפל אברם על פניו?",
+   "options": [
+    "מורא השכינה",
+    "להשתחוות ולהודות",
+    "חולשת זקנה"
+   ],
+   "en": {
+    "q": "Why did Avram fall on his face?",
+    "o": [
+     "Awe of the Shechina",
+     "To bow in thanks",
+     "Old-age weakness"
+    ]
+   }
+  },
+  "17:5.1#0": {
+   "qid": "17:5.1#0",
+   "q": "\"אברהם\" הוא נוטריקון של מה?",
+   "options": [
+    "אב המון",
+    "אב רחמן",
+    "אב הארץ"
+   ],
+   "en": {
+    "q": "\"Avraham\" is an acronym of what?",
+    "o": [
+     "Father of multitude",
+     "Merciful father",
+     "Father of the land"
+    ]
+   }
+  },
+  "17:6.1#0": {
+   "qid": "17:6.1#0",
+   "q": "\"ונתתיך לגוים\" מכוון לאילו גוים?",
+   "options": [
+    "ישראל ואדום",
+    "ישמעאל ואדום",
+    "ישראל ובני קטורה"
+   ],
+   "en": {
+    "q": "\"I will make you into nations\" refers to which?",
+    "o": [
+     "Israel and Edom",
+     "Yishmael and Edom",
+     "Israel and Ketura's sons"
+    ]
+   }
+  },
+  "16:14.1#0": {
+   "qid": "16:14.1#0",
+   "q": "מי החי שנראה על הבאר לפי התרגום?",
+   "options": [
+    "מלאך",
+    "נביא",
+    "כהן"
+   ],
+   "en": {
+    "q": "Who is the living being seen at the well per Targum?",
+    "o": [
+     "Angel",
+     "Prophet",
+     "Priest"
+    ]
+   }
+  },
+  "17:1.1#0": {
+   "qid": "17:1.1#0",
+   "q": "מה פירוש \"שדי\" לפי רש\"י?",
+   "options": [
+    "די באלוהותו",
+    "שליט בשדות",
+    "משדד אויבים"
+   ],
+   "en": {
+    "q": "What does 'Shaddai' mean per Rashi?",
+    "o": [
+     "Sufficient divinity",
+     "Rules fields",
+     "Destroys enemies"
+    ]
+   }
+  },
+  "17:5.1#1": {
+   "qid": "17:5.1#1",
+   "q": "מדוע נשארה הרי\"ש ב\"אברהם\"?",
+   "options": [
+    "אינה זזה",
+    "סימן ברכה",
+    "צורך הגייה"
+   ],
+   "en": {
+    "q": "Why did the resh remain in 'Avraham'?",
+    "o": [
+     "Doesn't move",
+     "Blessing sign",
+     "Pronunciation need"
+    ]
+   }
+  }
+ },
+ "kept": {}
+}

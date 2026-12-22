@@ -1,0 +1,209 @@
+{
+ "good": {
+  "32:23.1#0": {
+   "qid": "32:23.1#0",
+   "q": "למה נענש יעקב על הסתרת דינה?",
+   "options": [
+    "תחזירנו למוטב",
+    "שיקר לעשו",
+    "העליב אביו"
+   ],
+   "en": {
+    "q": "Why was Jacob punished for hiding Dinah?",
+    "o": [
+     "Return Esau to good",
+     "Lied to Esau",
+     "Insulted his father"
+    ]
+   }
+  },
+  "32:23.2#0": {
+   "qid": "32:23.2#0",
+   "q": "\"יבק\" הוא שם של...",
+   "options": [
+    "נהר",
+    "עיר",
+    "הר"
+   ],
+   "en": {
+    "q": "\"Jabbok\" is the name of a...",
+    "o": [
+     "River",
+     "City",
+     "Mountain"
+    ]
+   }
+  },
+  "32:24.1#0": {
+   "qid": "32:24.1#0",
+   "q": "\"את אשר לו\" היינו...",
+   "options": [
+    "בהמה ומטלטלין",
+    "נשים וילדים",
+    "כלי מלחמה"
+   ],
+   "en": {
+    "q": "\"All that he had\" means...",
+    "o": [
+     "Livestock and goods",
+     "Wives and children",
+     "Weapons"
+    ]
+   }
+  },
+  "32:24.1#1": {
+   "qid": "32:24.1#1",
+   "q": "יעקב העביר רכושו כמו...",
+   "options": [
+    "גשר",
+    "עגלה",
+    "רפסודה"
+   ],
+   "en": {
+    "q": "Jacob transferred his property like a...",
+    "o": [
+     "Bridge",
+     "Cart",
+     "Raft"
+    ]
+   }
+  },
+  "32:25.1#0": {
+   "qid": "32:25.1#0",
+   "q": "יעקב נותר לבדו כי שכח...",
+   "options": [
+    "פכים קטנים",
+    "מקלו",
+    "אוהלו"
+   ],
+   "en": {
+    "q": "Jacob remained alone because he forgot...",
+    "o": [
+     "Small jugs",
+     "His staff",
+     "His tent"
+    ]
+   }
+  },
+  "32:25.2#0": {
+   "qid": "32:25.2#0",
+   "q": "\"ויאבק\" לדעת רש״י — לשון...",
+   "options": [
+    "התקשרות",
+    "הכאה",
+    "ריצה"
+   ],
+   "en": {
+    "q": "\"Vaye'avek\" per Rashi himself means...",
+    "o": [
+     "Binding",
+     "Striking",
+     "Running"
+    ]
+   }
+  },
+  "32:25.2#1": {
+   "qid": "32:25.2#1",
+   "q": "מי נאבק עם יעקב לפי חז״ל?",
+   "options": [
+    "שר עשו",
+    "עשו עצמו",
+    "מלאך מיכאל"
+   ],
+   "en": {
+    "q": "Who wrestled Jacob per Chazal?",
+    "o": [
+     "Esau's angel",
+     "Esau himself",
+     "Angel Michael"
+    ]
+   }
+  },
+  "32:26.1#0": {
+   "qid": "32:26.1#0",
+   "q": "\"כף\" הירך דומה לכף של...",
+   "options": [
+    "קדרה",
+    "יד",
+    "כיכר"
+   ],
+   "en": {
+    "q": "The hip 'kaf' resembles a kaf of a...",
+    "o": [
+     "Pot",
+     "Hand",
+     "Loaf"
+    ]
+   }
+  },
+  "32:26.2#0": {
+   "qid": "32:26.2#0",
+   "q": "\"ותקע\" — לשון...",
+   "options": [
+    "הסרה",
+    "שבירה",
+    "נפיחה"
+   ],
+   "en": {
+    "q": "\"Vateka\" means...",
+    "o": [
+     "Dislocation",
+     "Breaking",
+     "Swelling"
+    ]
+   }
+  },
+  "32:27.1#0": {
+   "qid": "32:27.1#0",
+   "q": "המלאך ביקש להשתחרר כי צריך לומר...",
+   "options": [
+    "שירה",
+    "תפילה",
+    "וידוי"
+   ],
+   "en": {
+    "q": "The angel asked to leave to say...",
+    "o": [
+     "Song",
+     "Prayer",
+     "Confession"
+    ]
+   }
+  },
+  "32:27.2#0": {
+   "qid": "32:27.2#0",
+   "q": "יעקב ביקש מהמלאך להודות על ברכות...",
+   "options": [
+    "יצחק",
+    "אברהם",
+    "משה"
+   ],
+   "en": {
+    "q": "Jacob asked the angel to affirm blessings of...",
+    "o": [
+     "Isaac",
+     "Abraham",
+     "Moses"
+    ]
+   }
+  },
+  "32:29.1#0": {
+   "qid": "32:29.1#0",
+   "q": "המלאך התחנן שיעקב ימתין לו עד...",
+   "options": [
+    "בית אל",
+    "באר שבע",
+    "שילה"
+   ],
+   "en": {
+    "q": "The angel begged Jacob to wait until...",
+    "o": [
+     "Bethel",
+     "Beersheba",
+     "Shiloh"
+    ]
+   }
+  }
+ },
+ "kept": {}
+}

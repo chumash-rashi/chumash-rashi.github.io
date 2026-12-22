@@ -1,0 +1,209 @@
+{
+ "good": {
+  "28:13.1#0": {
+   "qid": "28:13.1#0",
+   "q": "מה פירוש \"נצב עליו\"?",
+   "options": [
+    "לשמרו",
+    "לדברו",
+    "להענישו"
+   ],
+   "en": {
+    "q": "What does 'stood over him' mean?",
+    "o": [
+     "To guard him",
+     "To speak to him",
+     "To punish him"
+    ]
+   }
+  },
+  "28:13.2#0": {
+   "qid": "28:13.2#0",
+   "q": "יצחק נחשב כ___ ולכן ייחד ה׳ שמו עליו בחייו",
+   "options": [
+    "מת",
+    "קרבן",
+    "נביא"
+   ],
+   "en": {
+    "q": "Isaac was considered as ___ so God named Himself after him alive",
+    "o": [
+     "Dead",
+     "Sacrifice",
+     "Prophet"
+    ]
+   }
+  },
+  "28:13.3#0": {
+   "qid": "28:13.3#0",
+   "q": "מה עשה ה׳ לארץ ישראל תחת יעקב?",
+   "options": [
+    "קיפלה",
+    "הרחיבה",
+    "הגביהה"
+   ],
+   "en": {
+    "q": "What did God do to the Land under Jacob?",
+    "o": [
+     "Folded it",
+     "Expanded it",
+     "Raised it"
+    ]
+   }
+  },
+  "28:13.3#1": {
+   "qid": "28:13.3#1",
+   "q": "קיפול הארץ רמז שתהיה נוחה ל...",
+   "options": [
+    "כיבוש",
+    "חלוקה",
+    "עיבוד"
+   ],
+   "en": {
+    "q": "Folding the land hinted it would be easy to...",
+    "o": [
+     "Conquer",
+     "Divide",
+     "Cultivate"
+    ]
+   }
+  },
+  "28:14.1#0": {
+   "qid": "28:14.1#0",
+   "q": "מה פירוש \"ופרצת\"?",
+   "options": [
+    "תתחזק",
+    "תישבר",
+    "תתפזר"
+   ],
+   "en": {
+    "q": "What does 'u'faratzta' mean?",
+    "o": [
+     "Strengthen",
+     "Break",
+     "Scatter"
+    ]
+   }
+  },
+  "28:15.1#0": {
+   "qid": "28:15.1#0",
+   "q": "ממי פחד יעקב כשה׳ אמר \"אנכי עמך\"?",
+   "options": [
+    "עשו ולבן",
+    "חיות",
+    "מלאכים"
+   ],
+   "en": {
+    "q": "Whom did Jacob fear when God said 'I am with you'?",
+    "o": [
+     "Esau and Laban",
+     "Animals",
+     "Angels"
+    ]
+   }
+  },
+  "28:15.2#0": {
+   "qid": "28:15.2#0",
+   "q": "מה פירוש \"אם\" ב\"אם עשיתי\"?",
+   "options": [
+    "כי",
+    "אולי",
+    "האם"
+   ],
+   "en": {
+    "q": "What does 'im' mean in 'im asiti'?",
+    "o": [
+     "That",
+     "Perhaps",
+     "Whether"
+    ]
+   }
+  },
+  "28:15.3#0": {
+   "qid": "28:15.3#0",
+   "q": "מה פירוש \"לך\" ב\"דברתי לך\"?",
+   "options": [
+    "עליך",
+    "אליך",
+    "לפניך"
+   ],
+   "en": {
+    "q": "What does 'lekha' mean in 'dibarti lakh'?",
+    "o": [
+     "About you",
+     "To you",
+     "Before you"
+    ]
+   }
+  },
+  "28:15.3#1": {
+   "qid": "28:15.3#1",
+   "q": "\"דברתי לך\" מתייחס להבטחה שניתנה ל...",
+   "options": [
+    "אברהם",
+    "יצחק",
+    "רבקה"
+   ],
+   "en": {
+    "q": "'I spoke to you' refers to a promise given to...",
+    "o": [
+     "Abraham",
+     "Isaac",
+     "Rebecca"
+    ]
+   }
+  },
+  "28:16.1#0": {
+   "qid": "28:16.1#0",
+   "q": "אילו ידע שהמקום קדוש, יעקב לא היה...",
+   "options": [
+    "ישן",
+    "הולך",
+    "מדבר"
+   ],
+   "en": {
+    "q": "Had Jacob known the place was holy, he wouldn't have...",
+    "o": [
+     "Slept",
+     "Left",
+     "Spoken"
+    ]
+   }
+  },
+  "28:17.1#0": {
+   "qid": "28:17.1#0",
+   "q": "כיצד הגיע מקום המקדש לבית אל?",
+   "options": [
+    "קפיצת הארץ",
+    "שינוי שם",
+    "חלום"
+   ],
+   "en": {
+    "q": "How did the Temple site reach Beit El?",
+    "o": [
+     "Land leaped",
+     "Name change",
+     "Dream"
+    ]
+   }
+  },
+  "28:17.1#1": {
+   "qid": "28:17.1#1",
+   "q": "למה לא עוכב יעקב במקום המקדש בהליכתו?",
+   "options": [
+    "לא שם לבו",
+    "טרם נבנה",
+    "ברח מעשו"
+   ],
+   "en": {
+    "q": "Why wasn't Jacob stopped at the Temple site on his way?",
+    "o": [
+     "Didn't set his heart",
+     "Not yet built",
+     "Fled from Esau"
+    ]
+   }
+  }
+ },
+ "kept": {}
+}

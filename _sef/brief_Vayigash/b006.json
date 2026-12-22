@@ -1,0 +1,209 @@
+{
+ "good": {
+  "46:34.1#0": {
+   "qid": "46:34.1#0",
+   "q": "מדוע יאמרו האחים שהם רועי צאן?",
+   "options": [
+    "שפרעה ירחיקם לגושן",
+    "שפרעה יכבדם",
+    "שפרעה יפטרם ממס"
+   ],
+   "en": {
+    "q": "Why should the brothers say they are shepherds?",
+    "o": [
+     "Pharaoh would send them to Goshen",
+     "Pharaoh would honor them",
+     "Pharaoh would exempt them from tax"
+    ]
+   }
+  },
+  "46:34.2#0": {
+   "qid": "46:34.2#0",
+   "q": "מדוע רועי צאן תועבה למצרים?",
+   "options": [
+    "אלהות",
+    "טמאים",
+    "מאוסים"
+   ],
+   "en": {
+    "q": "Why are shepherds an abomination to Egypt?",
+    "o": [
+     "Deities",
+     "Impure",
+     "Repulsive"
+    ]
+   }
+  },
+  "47:2.1#0": {
+   "qid": "47:2.1#0",
+   "q": "מדוע הציג יוסף את האחים החלשים?",
+   "options": [
+    "שפרעה לא יגייסם",
+    "שלא יפחידוהו",
+    "שישמרו על יעקב"
+   ],
+   "en": {
+    "q": "Why did Joseph present the weak brothers?",
+    "o": [
+     "Pharaoh wouldn't recruit them",
+     "Not to frighten him",
+     "To guard Jacob"
+    ]
+   }
+  },
+  "47:2.1#1": {
+   "qid": "47:2.1#1",
+   "q": "כיצד זוהו האחים החלשים?",
+   "options": [
+    "ברכות משה",
+    "סדר הלידה",
+    "מעשיהם בתורה"
+   ],
+   "en": {
+    "q": "How were the weak brothers identified?",
+    "o": [
+     "Moses' blessings",
+     "Birth order",
+     "Their deeds in Torah"
+    ]
+   }
+  },
+  "47:6.1#0": {
+   "qid": "47:6.1#0",
+   "q": "מה פירוש \"אנשי חיל\" כאן?",
+   "options": [
+    "מומחי רעייה",
+    "גיבורי מלחמה",
+    "אנשים עשירים"
+   ],
+   "en": {
+    "q": "What does \"men of valor\" mean here?",
+    "o": [
+     "Herding experts",
+     "Warriors",
+     "Wealthy men"
+    ]
+   }
+  },
+  "47:6.2#0": {
+   "qid": "47:6.2#0",
+   "q": "\"על אשר לי\" - על מה?",
+   "options": [
+    "צאן פרעה",
+    "אדמות פרעה",
+    "עבדי פרעה"
+   ],
+   "en": {
+    "q": "\"That which is mine\" — what?",
+    "o": [
+     "Pharaoh's flocks",
+     "Pharaoh's lands",
+     "Pharaoh's servants"
+    ]
+   }
+  },
+  "47:7.1#0": {
+   "qid": "47:7.1#0",
+   "q": "מהי \"ברכת\" יעקב לפרעה בכניסתו?",
+   "options": [
+    "שאילת שלום",
+    "ברכת הצלחה",
+    "ברכת אריכות ימים"
+   ],
+   "en": {
+    "q": "What was Jacob's \"blessing\" upon entering?",
+    "o": [
+     "Greeting",
+     "Success blessing",
+     "Longevity blessing"
+    ]
+   }
+  },
+  "47:9.1#0": {
+   "qid": "47:9.1#0",
+   "q": "מה פירוש \"מגורי\"?",
+   "options": [
+    "גרותי",
+    "מגוריי הקבועים",
+    "פחדי"
+   ],
+   "en": {
+    "q": "What does \"meguray\" mean?",
+    "o": [
+     "My sojourning",
+     "My residence",
+     "My fears"
+    ]
+   }
+  },
+  "47:9.2#0": {
+   "qid": "47:9.2#0",
+   "q": "במה לא השיגו ימיו את ימי אבותיו?",
+   "options": [
+    "בטובה",
+    "באורך שנים",
+    "בעושר"
+   ],
+   "en": {
+    "q": "In what didn't his days match his fathers'?",
+    "o": [
+     "Goodness",
+     "Length of years",
+     "Wealth"
+    ]
+   }
+  },
+  "47:10.1#0": {
+   "qid": "47:10.1#0",
+   "q": "מדוע בירך יעקב את פרעה ביציאתו?",
+   "options": [
+    "נפטר ממנו",
+    "הודה על הארץ",
+    "ביקש רשות"
+   ],
+   "en": {
+    "q": "Why did Jacob bless Pharaoh upon leaving?",
+    "o": [
+     "Taking leave",
+     "Thanking for land",
+     "Requesting permission"
+    ]
+   }
+  },
+  "47:10.1#1": {
+   "qid": "47:10.1#1",
+   "q": "מה בירך יעקב את פרעה?",
+   "options": [
+    "שהנילוס יעלה לרגליו",
+    "שתרבה תבואתו",
+    "שימלוך לאורך ימים"
+   ],
+   "en": {
+    "q": "What did Jacob bless Pharaoh with?",
+    "o": [
+     "Nile rising at his feet",
+     "Abundant crops",
+     "Long reign"
+    ]
+   }
+  },
+  "47:11.1#0": {
+   "qid": "47:11.1#0",
+   "q": "מהי רעמסס לפי רש״י?",
+   "options": [
+    "מארץ גושן",
+    "בירת מצרים",
+    "מחוז נפרד"
+   ],
+   "en": {
+    "q": "What is Rameses according to Rashi?",
+    "o": [
+     "Part of Goshen",
+     "Egypt's capital",
+     "Separate district"
+    ]
+   }
+  }
+ },
+ "kept": {}
+}

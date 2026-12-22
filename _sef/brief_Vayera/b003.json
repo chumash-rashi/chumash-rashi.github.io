@@ -1,0 +1,209 @@
+{
+ "good": {
+  "18:10.4#0": {
+   "qid": "18:10.4#0",
+   "q": "מה היה אחרי המלאך לפי רש\"י?",
+   "options": [
+    "הפתח",
+    "שרה",
+    "אברהם"
+   ],
+   "en": {
+    "q": "What was behind the angel according to Rashi?",
+    "o": [
+     "The door",
+     "Sarah",
+     "Abraham"
+    ]
+   }
+  },
+  "18:11.1#0": {
+   "qid": "18:11.1#0",
+   "q": "מה פירוש \"חדל להיות\" לפי רש\"י?",
+   "options": [
+    "פסק",
+    "התחזק",
+    "התחיל"
+   ],
+   "en": {
+    "q": "What does \"ceased to be\" mean per Rashi?",
+    "o": [
+     "Stopped",
+     "Strengthened",
+     "Began"
+    ]
+   }
+  },
+  "18:11.2#0": {
+   "qid": "18:11.2#0",
+   "q": "מהו \"ארח כנשים\" לפי רש\"י?",
+   "options": [
+    "וסת",
+    "הכנסת אורחים",
+    "עבודת בית"
+   ],
+   "en": {
+    "q": "What is \"the way of women\" per Rashi?",
+    "o": [
+     "Menstruation",
+     "Hospitality",
+     "Housework"
+    ]
+   }
+  },
+  "18:12.1#0": {
+   "qid": "18:12.1#0",
+   "q": "מה עשתה שרה כש\"צחקה בקרבה\"?",
+   "options": [
+    "הסתכלה במעיה",
+    "לחשה למלאכים",
+    "עמדה בפתח"
+   ],
+   "en": {
+    "q": "What did Sarah do when she \"laughed within\"?",
+    "o": [
+     "Looked at her womb",
+     "Whispered to angels",
+     "Stood at the door"
+    ]
+   }
+  },
+  "18:12.2#0": {
+   "qid": "18:12.2#0",
+   "q": "מהו \"עדנה\" בפירוש הראשון ברש\"י?",
+   "options": [
+    "צחצוח בשר",
+    "שמחה",
+    "כוח"
+   ],
+   "en": {
+    "q": "What is \"edna\" in Rashi's first explanation?",
+    "o": [
+     "Smooth flesh",
+     "Joy",
+     "Strength"
+    ]
+   }
+  },
+  "18:13.1#0": {
+   "qid": "18:13.1#0",
+   "q": "מה פירוש \"האף אמנם\" לפי רש\"י?",
+   "options": [
+    "הגם באמת",
+    "בוודאי כן",
+    "גם אם כן"
+   ],
+   "en": {
+    "q": "What does \"ha'af umnam\" mean per Rashi?",
+    "o": [
+     "Is it really true",
+     "Certainly yes",
+     "Even if so"
+    ]
+   }
+  },
+  "18:13.2#0": {
+   "qid": "18:13.2#0",
+   "q": "למה שינה הכתוב ל\"ואני זקנתי\"?",
+   "options": [
+    "מפני השלום",
+    "מפני הדיוק",
+    "מפני הכבוד"
+   ],
+   "en": {
+    "q": "Why did Scripture change to \"I am old\"?",
+    "o": [
+     "For peace",
+     "For accuracy",
+     "For honor"
+    ]
+   }
+  },
+  "18:14.1#0": {
+   "qid": "18:14.1#0",
+   "q": "מה פירוש \"היפלא\" לפי רש\"י?",
+   "options": [
+    "היתכסי",
+    "הינפלא",
+    "היצדק"
+   ],
+   "en": {
+    "q": "What does \"is it wondrous\" mean per Rashi?",
+    "o": [
+     "Is it hidden",
+     "Is it miraculous",
+     "Is it just"
+    ]
+   }
+  },
+  "18:15.1#0": {
+   "qid": "18:15.1#0",
+   "q": "מה פירוש \"כי\" הראשון ב\"כי יראה\"?",
+   "options": [
+    "שהרי",
+    "אלא",
+    "אולי"
+   ],
+   "en": {
+    "q": "What does the first \"ki\" mean in \"ki yare'a\"?",
+    "o": [
+     "Because",
+     "Rather",
+     "Perhaps"
+    ]
+   }
+  },
+  "18:15.1#1": {
+   "qid": "18:15.1#1",
+   "q": "מה פירוש \"כי\" השני ב\"לא כי צחקת\"?",
+   "options": [
+    "אלא",
+    "שהרי",
+    "אם"
+   ],
+   "en": {
+    "q": "What does the second \"ki\" mean in \"lo ki tzachakt\"?",
+    "o": [
+     "Rather",
+     "Because",
+     "If"
+    ]
+   }
+  },
+  "18:12.2#1": {
+   "qid": "18:12.2#1",
+   "q": "מה פירוש \"עדנה\" לפי הפירוש השני?",
+   "options": [
+    "זמן וסת",
+    "צחצוח בשר",
+    "קבוצת נשים"
+   ],
+   "en": {
+    "q": "What does 'edna' mean per the second interpretation?",
+    "o": [
+     "Menstrual cycle",
+     "Smooth skin",
+     "Group of women"
+    ]
+   }
+  },
+  "18:14.2#0": {
+   "qid": "18:14.2#0",
+   "q": "מתי הוא \"למועד\" שה' ישוב?",
+   "options": [
+    "בשנה הבאה",
+    "בחג הפסח",
+    "בראש השנה"
+   ],
+   "en": {
+    "q": "When is the 'appointed time' God will return?",
+    "o": [
+     "Next year",
+     "On Passover",
+     "On Rosh Hashana"
+    ]
+   }
+  }
+ },
+ "kept": {}
+}

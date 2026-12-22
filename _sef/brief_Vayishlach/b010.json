@@ -1,0 +1,209 @@
+{
+ "good": {
+  "34:30.1#0": {
+   "qid": "34:30.1#0",
+   "q": "\"עכרתם\" לפי הפשט ברש\"י — לשון מה?",
+   "options": [
+    "מים עכורים",
+    "עקירה",
+    "עכבה"
+   ],
+   "en": {
+    "q": "\"You troubled\" — what imagery does Rashi use?",
+    "o": [
+     "Murky water",
+     "Uprooting",
+     "Delay"
+    ]
+   }
+  },
+  "34:30.2#0": {
+   "qid": "34:30.2#0",
+   "q": "כיצד מפרש רש\"י \"מתי מספר\"?",
+   "options": [
+    "מועטים",
+    "חסרי חשיבות",
+    "לא נספרו"
+   ],
+   "en": {
+    "q": "How does Rashi explain \"few in number\"?",
+    "o": [
+     "Few",
+     "Unimportant",
+     "Uncounted"
+    ]
+   }
+  },
+  "34:31.1#0": {
+   "qid": "34:31.1#0",
+   "q": "מהי \"זונה\" לפי רש\"י?",
+   "options": [
+    "הפקר",
+    "מקבלת תשלום",
+    "נטמאה בעבירה"
+   ],
+   "en": {
+    "q": "What does \"harlot\" mean per Rashi?",
+    "o": [
+     "Ownerless",
+     "Paid woman",
+     "Defiled by sin"
+    ]
+   }
+  },
+  "34:31.2#0": {
+   "qid": "34:31.2#0",
+   "q": "כיצד מתרגם אונקלוס \"את אחותנו\"?",
+   "options": [
+    "ית אחתנא",
+    "עם אחתנא",
+    "ברת אחתנא"
+   ],
+   "en": {
+    "q": "How does Onkelos translate \"our sister\"?",
+    "o": [
+     "Yas achsana",
+     "Im achsana",
+     "Bras achsana"
+    ]
+   }
+  },
+  "35:1.1#0": {
+   "qid": "35:1.1#0",
+   "q": "מדוע נענש יעקב במעשה דינה?",
+   "options": [
+    "איחר בדרך",
+    "לא חינך בניו",
+    "לא נפרד מעשו"
+   ],
+   "en": {
+    "q": "Why was Jacob punished with Dinah's incident?",
+    "o": [
+     "Delayed traveling",
+     "Didn't educate sons",
+     "Didn't part from Esau"
+    ]
+   }
+  },
+  "35:2.1#0": {
+   "qid": "35:2.1#0",
+   "q": "מהיכן היו אלהי הנכר לפי רש\"י?",
+   "options": [
+    "משלל שכם",
+    "מבית לבן",
+    "מעמי כנען"
+   ],
+   "en": {
+    "q": "Where did the foreign gods come from?",
+    "o": [
+     "Shechem's spoils",
+     "Laban's house",
+     "Canaanite trade"
+    ]
+   }
+  },
+  "35:2.2#0": {
+   "qid": "35:2.2#0",
+   "q": "\"והטהרו\" — ממה לפי רש\"י?",
+   "options": [
+    "עבודה זרה",
+    "טומאת מתים",
+    "טומאת הדרך"
+   ],
+   "en": {
+    "q": "\"Purify yourselves\" — from what per Rashi?",
+    "o": [
+     "Idolatry",
+     "Corpse impurity",
+     "Travel impurity"
+    ]
+   }
+  },
+  "35:2.3#0": {
+   "qid": "35:2.3#0",
+   "q": "מדוע ציווה יעקב להחליף שמלות?",
+   "options": [
+    "בגדי עבודה זרה",
+    "כבוד לבית אל",
+    "נטמאו בדם"
+   ],
+   "en": {
+    "q": "Why did Jacob command changing garments?",
+    "o": [
+     "Idolatrous clothing",
+     "Honor for Beit El",
+     "Bloodstained"
+    ]
+   }
+  },
+  "35:4.1#0": {
+   "qid": "35:4.1#0",
+   "q": "מהי \"האלה\" לפי רש\"י?",
+   "options": [
+    "אילן סרק",
+    "אלון גדול",
+    "שם מקום"
+   ],
+   "en": {
+    "q": "What is \"the terebinth\" per Rashi?",
+    "o": [
+     "Barren tree",
+     "Large oak",
+     "Place name"
+    ]
+   }
+  },
+  "35:4.2#0": {
+   "qid": "35:4.2#0",
+   "q": "\"עם שכם\" לפי רש\"י פירושו?",
+   "options": [
+    "אצל שכם",
+    "יחד עם אנשיה",
+    "בתוך העיר"
+   ],
+   "en": {
+    "q": "\"With Shechem\" means per Rashi?",
+    "o": [
+     "Near Shechem",
+     "Together with its people",
+     "Inside the city"
+    ]
+   }
+  },
+  "35:5.1#0": {
+   "qid": "35:5.1#0",
+   "q": "מהי \"חתת\" לפי רש\"י?",
+   "options": [
+    "פחד",
+    "מכה",
+    "שבר"
+   ],
+   "en": {
+    "q": "What does \"terror\" mean per Rashi?",
+    "o": [
+     "Fear",
+     "Plague",
+     "Destruction"
+    ]
+   }
+  },
+  "34:30.1#1": {
+   "qid": "34:30.1#1",
+   "q": "לפי האגדה, מדוע שתקו הכנענים?",
+   "options": [
+    "שיתרבו",
+    "שיחלשו",
+    "שיסתלקו"
+   ],
+   "en": {
+    "q": "According to the Aggadah, why were the Canaanites silent?",
+    "o": [
+     "They'd multiply",
+     "They'd weaken",
+     "They'd leave"
+    ]
+   }
+  }
+ },
+ "kept": {}
+}

@@ -1,0 +1,209 @@
+{
+ "good": {
+  "30:3.1#0": {
+   "qid": "30:3.1#0",
+   "q": "מה פירוש \"על ברכי\" לפי התרגום?",
+   "options": [
+    "אגדל",
+    "אלד",
+    "אניק"
+   ],
+   "en": {
+    "q": "What does 'on my knees' mean per Targum?",
+    "o": [
+     "I will raise",
+     "I will birth",
+     "I will nurse"
+    ]
+   }
+  },
+  "30:3.2#0": {
+   "qid": "30:3.2#0",
+   "q": "למה אמרה רחל \"גם\" אנכי?",
+   "options": [
+    "כשרה",
+    "כלאה",
+    "כרבקה"
+   ],
+   "en": {
+    "q": "Why did Rachel say 'also' I?",
+    "o": [
+     "Like Sarah",
+     "Like Leah",
+     "Like Rebecca"
+    ]
+   }
+  },
+  "30:3.3#0": {
+   "qid": "30:3.3#0",
+   "q": "רחל אמרה \"גם אנכי\" — כמו מי?",
+   "options": [
+    "שרה",
+    "לאה",
+    "רבקה"
+   ],
+   "en": {
+    "q": "Rachel said 'also I' — like whom?",
+    "o": [
+     "Sarah",
+     "Leah",
+     "Rebecca"
+    ]
+   }
+  },
+  "30:6.1#0": {
+   "qid": "30:6.1#0",
+   "q": "מה עשה ה' כשדן את רחל?",
+   "options": [
+    "חייבה וזיכה",
+    "חייבה בלבד",
+    "זיכה בלבד"
+   ],
+   "en": {
+    "q": "What did God do when He judged Rachel?",
+    "o": [
+     "Condemned then acquitted",
+     "Condemned only",
+     "Acquitted only"
+    ]
+   }
+  },
+  "30:8.1#0": {
+   "qid": "30:8.1#0",
+   "q": "רש\"י מפרש \"נפתולי\" מלשון?",
+   "options": [
+    "עקשות",
+    "חיבור",
+    "תפילה"
+   ],
+   "en": {
+    "q": "Rashi interprets 'naftulei' as?",
+    "o": [
+     "Stubbornness",
+     "Connection",
+     "Prayer"
+    ]
+   }
+  },
+  "30:8.1#1": {
+   "qid": "30:8.1#1",
+   "q": "מנחם בן סרוק מפרש \"נפתולי\" מלשון?",
+   "options": [
+    "חיבור",
+    "עקשות",
+    "מהירות"
+   ],
+   "en": {
+    "q": "Menachem ben Saruk interprets 'naftulei' as?",
+    "o": [
+     "Connection",
+     "Stubbornness",
+     "Swiftness"
+    ]
+   }
+  },
+  "30:8.2#0": {
+   "qid": "30:8.2#0",
+   "q": "מה פירוש \"יכלתי\" לפי רש\"י?",
+   "options": [
+    "הסכים",
+    "ניצחתי",
+    "הצלחתי"
+   ],
+   "en": {
+    "q": "What does 'yacholti' mean per Rashi?",
+    "o": [
+     "He agreed",
+     "I won",
+     "I succeeded"
+    ]
+   }
+  },
+  "30:8.2#1": {
+   "qid": "30:8.2#1",
+   "q": "אונקלוס מפרש \"נפתלתי\" מלשון?",
+   "options": [
+    "תפילה",
+    "מאבק",
+    "קשירה"
+   ],
+   "en": {
+    "q": "Onkelos interprets 'naftulei' as?",
+    "o": [
+     "Prayer",
+     "Struggle",
+     "Binding"
+    ]
+   }
+  },
+  "30:8.3#0": {
+   "qid": "30:8.3#0",
+   "q": "מה פירוש \"נפתלתי\" לפי הפשט?",
+   "options": [
+    "נתקבלה תפילתי",
+    "נפרדתי מאחותי",
+    "לא נעניתי"
+   ],
+   "en": {
+    "q": "What does 'niftalti' mean simply?",
+    "o": [
+     "My prayer accepted",
+     "Separated from sister",
+     "Not yet answered"
+    ]
+   }
+  },
+  "30:10.1#0": {
+   "qid": "30:10.1#0",
+   "q": "מדוע לא נזכר הריון אצל זלפה?",
+   "options": [
+    "צעירה מכולן",
+    "נס",
+    "אינה אשה"
+   ],
+   "en": {
+    "q": "Why is pregnancy not mentioned for Zilpah?",
+    "o": [
+     "Youngest of all",
+     "Miracle",
+     "Not a wife"
+    ]
+   }
+  },
+  "30:11.1#0": {
+   "qid": "30:11.1#0",
+   "q": "מה פירוש \"גד\" בפירוש הראשון?",
+   "options": [
+    "מזל טוב",
+    "גדוד",
+    "מילה"
+   ],
+   "en": {
+    "q": "What does 'Gad' mean in the first interpretation?",
+    "o": [
+     "Good fortune",
+     "Battalion",
+     "Circumcision"
+    ]
+   }
+  },
+  "30:10.1#1": {
+   "qid": "30:10.1#1",
+   "q": "למה נתן לבן את זלפה ללאה?",
+   "options": [
+    "לרמות",
+    "לשרת",
+    "לכבד"
+   ],
+   "en": {
+    "q": "Why did Lavan give Zilpah to Leah?",
+    "o": [
+     "To deceive",
+     "To serve",
+     "To honor"
+    ]
+   }
+  }
+ },
+ "kept": {}
+}

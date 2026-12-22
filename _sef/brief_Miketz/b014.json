@@ -1,0 +1,209 @@
+{
+ "good": {
+  "42:8.2#1": {
+   "qid": "42:8.2#1",
+   "q": "מקור חתימת זקן מאיזו מסכת?",
+   "options": [
+    "כתובות",
+    "יבמות",
+    "סנהדרין"
+   ],
+   "en": {
+    "q": "Which tractate is the source for beard growth?",
+    "o": [
+     "Ketubot",
+     "Yevamot",
+     "Sanhedrin"
+    ]
+   }
+  },
+  "42:8.3#0": {
+   "qid": "42:8.3#0",
+   "q": "לפי המדרש, כשנמסרו בידו יוסף נהג בהם?",
+   "options": [
+    "רחמים",
+    "נקמה",
+    "אדישות"
+   ],
+   "en": {
+    "q": "Per the midrash, how did Yosef treat them?",
+    "o": [
+     "Mercy",
+     "Revenge",
+     "Indifference"
+    ]
+   }
+  },
+  "42:8.3#2": {
+   "qid": "42:8.3#2",
+   "q": "לפי המדרש, \"לא הכירוהו\" פירושו?",
+   "options": [
+    "לא נהגו אחוה",
+    "לא זיהו פניו",
+    "לא ידעו זהותו"
+   ],
+   "en": {
+    "q": "Per the midrash, 'didn't recognize him' means?",
+    "o": [
+     "No brotherhood",
+     "Didn't identify",
+     "Didn't know identity"
+    ]
+   }
+  },
+  "42:9.1#0": {
+   "qid": "42:9.1#0",
+   "q": "כיצד ידע יוסף שחלומותיו התקיימו?",
+   "options": [
+    "השתחוו",
+    "קנו אוכל",
+    "לא הכירוהו"
+   ],
+   "en": {
+    "q": "How did Yosef know his dreams were fulfilled?",
+    "o": [
+     "Bowed",
+     "Bought food",
+     "Didn't recognize"
+    ]
+   }
+  },
+  "42:9.1#1": {
+   "qid": "42:9.1#1",
+   "q": "\"חלם להם\" - פירוש \"להם\"?",
+   "options": [
+    "עליהם",
+    "בשבילם",
+    "אליהם"
+   ],
+   "en": {
+    "q": "'Dreamed lahem' - meaning of 'lahem'?",
+    "o": [
+     "About them",
+     "For them",
+     "To them"
+    ]
+   }
+  },
+  "42:9.2#0": {
+   "qid": "42:9.2#0",
+   "q": "\"ערות הארץ\" - מקום נוח ל?",
+   "options": [
+    "כיבוש",
+    "מסחר",
+    "מגורים"
+   ],
+   "en": {
+    "q": "'Nakedness of the land' - easy spot to?",
+    "o": [
+     "Conquer",
+     "Trade",
+     "Settle"
+    ]
+   }
+  },
+  "42:9.2#2": {
+   "qid": "42:9.2#2",
+   "q": "ראיות ל\"ערוה\" לשון גילוי מאילו ספרים?",
+   "options": [
+    "ויקרא ויחזקאל",
+    "בראשית ודברים",
+    "שמות ובמדבר"
+   ],
+   "en": {
+    "q": "Proofs that 'erva' means exposure from which books?",
+    "o": [
+     "Leviticus & Ezekiel",
+     "Genesis & Deuteronomy",
+     "Exodus & Numbers"
+    ]
+   }
+  },
+  "42:9.2#3": {
+   "qid": "42:9.2#3",
+   "q": "כל \"ערוה\" במקרא לשון?",
+   "options": [
+    "גילוי",
+    "חולשה",
+    "חסרון"
+   ],
+   "en": {
+    "q": "Every 'erva' in Scripture means?",
+    "o": [
+     "Exposure",
+     "Weakness",
+     "Lack"
+    ]
+   }
+  },
+  "42:9.2#4": {
+   "qid": "42:9.2#4",
+   "q": "תרגום אונקלוס ל\"ערות הארץ\"?",
+   "options": [
+    "בדקא דארעא",
+    "גליא דארעא",
+    "תבירא דארעא"
+   ],
+   "en": {
+    "q": "Onkelos's translation of 'nakedness of the land'?",
+    "o": [
+     "Bidka d'ar'a",
+     "Galya d'ar'a",
+     "Tvira d'ar'a"
+    ]
+   }
+  },
+  "42:9.2#5": {
+   "qid": "42:9.2#5",
+   "q": "רש\"י משווה \"בדקא\" ל?",
+   "options": [
+    "בדק הבית",
+    "בודק ומחפש",
+    "בדיקה ומבחן"
+   ],
+   "en": {
+    "q": "Rashi compares 'bidka' to?",
+    "o": [
+     "House repair",
+     "Searching",
+     "Examination"
+    ]
+   }
+  },
+  "42:8.3#1": {
+   "qid": "42:8.3#1",
+   "q": "לפי מדרש אחר, כש\"נמסרו בידו\" יוסף?",
+   "options": [
+    "רחם",
+    "נקם",
+    "התעלם"
+   ],
+   "en": {
+    "q": "According to another midrash, when they were in his hands, Joseph?",
+    "o": [
+     "had mercy",
+     "took revenge",
+     "ignored them"
+    ]
+   }
+  },
+  "42:9.2#1": {
+   "qid": "42:9.2#1",
+   "q": "אונקלוס תרגם \"ערות הארץ\" בלשון?",
+   "options": [
+    "בדק",
+    "שבר",
+    "שממה"
+   ],
+   "en": {
+    "q": "Onkelos translated 'ערות הארץ' as?",
+    "o": [
+     "disrepair",
+     "destruction",
+     "desolation"
+    ]
+   }
+  }
+ },
+ "kept": {}
+}

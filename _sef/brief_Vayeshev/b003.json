@@ -1,0 +1,209 @@
+{
+ "good": {
+  "37:22.1#0": {
+   "qid": "37:22.1#0",
+   "q": "ראובן חשש שהסרחון ייתלה בו כי הוא ה...",
+   "options": [
+    "בכור",
+    "צעיר",
+    "חביב"
+   ],
+   "en": {
+    "q": "Reuben feared blame because he was the...",
+    "o": [
+     "Firstborn",
+     "Youngest",
+     "Favorite"
+    ]
+   }
+  },
+  "37:23.1#0": {
+   "qid": "37:23.1#0",
+   "q": "מהי \"כתנתו\" לפי רש\"י?",
+   "options": [
+    "חלוק",
+    "גלימה",
+    "מעיל"
+   ],
+   "en": {
+    "q": "What is \"his tunic\" per Rashi?",
+    "o": [
+     "Undergarment",
+     "Cloak",
+     "Coat"
+    ]
+   }
+  },
+  "37:23.2#0": {
+   "qid": "37:23.2#0",
+   "q": "מי נתן ליוסף את כתונת הפסים?",
+   "options": [
+    "אביו",
+    "אחיו",
+    "אמו"
+   ],
+   "en": {
+    "q": "Who gave Joseph the striped tunic?",
+    "o": [
+     "His father",
+     "His brothers",
+     "His mother"
+    ]
+   }
+  },
+  "37:24.1#0": {
+   "qid": "37:24.1#0",
+   "q": "מה היה בבור לפי רש\"י?",
+   "options": [
+    "נחשים ועקרבים",
+    "מים עמוקים",
+    "אבנים חדות"
+   ],
+   "en": {
+    "q": "What was in the pit per Rashi?",
+    "o": [
+     "Snakes and scorpions",
+     "Deep water",
+     "Sharp stones"
+    ]
+   }
+  },
+  "37:25.1#0": {
+   "qid": "37:25.1#0",
+   "q": "מהי \"ארחת\" לפי רש\"י?",
+   "options": [
+    "שיירה",
+    "משפחה",
+    "מחנה"
+   ],
+   "en": {
+    "q": "What is \"orhat\" per Rashi?",
+    "o": [
+     "Caravan",
+     "Family",
+     "Camp"
+    ]
+   }
+  },
+  "37:25.2#0": {
+   "qid": "37:25.2#0",
+   "q": "נזדמנו בשמים לישמעאלים שיוסף לא ייפגע מ...",
+   "options": [
+    "ריח רע",
+    "חום",
+    "צמא"
+   ],
+   "en": {
+    "q": "Spices were arranged so Joseph wouldn't suffer from...",
+    "o": [
+     "Bad smell",
+     "Heat",
+     "Thirst"
+    ]
+   }
+  },
+  "37:25.3#0": {
+   "qid": "37:25.3#0",
+   "q": "מהי \"נכאת\" לפי רש\"י?",
+   "options": [
+    "כינוס בשמים",
+    "בושם יחיד",
+    "שמן ריחני"
+   ],
+   "en": {
+    "q": "What is \"nekho't\" per Rashi?",
+    "o": [
+     "Spice collection",
+     "Single perfume",
+     "Fragrant oil"
+    ]
+   }
+  },
+  "37:25.4#0": {
+   "qid": "37:25.4#0",
+   "q": "\"צרי\" הוא סמן קטורת הנקרא...",
+   "options": [
+    "נטף",
+    "חלבנה",
+    "לבונה"
+   ],
+   "en": {
+    "q": "\"Tzori\" is the incense ingredient called...",
+    "o": [
+     "Nataf",
+     "Helbenah",
+     "Frankincense"
+    ]
+   }
+  },
+  "37:25.5#0": {
+   "qid": "37:25.5#0",
+   "q": "מהו \"לט\" לפי חכמים ברש\"י?",
+   "options": [
+    "שורש עשב",
+    "עלה ריחני",
+    "שרף עץ"
+   ],
+   "en": {
+    "q": "What is \"lot\" per the Sages in Rashi?",
+    "o": [
+     "Herb root",
+     "Fragrant leaf",
+     "Tree sap"
+    ]
+   }
+  },
+  "37:26.1#0": {
+   "qid": "37:26.1#0",
+   "q": "מה פירוש \"בצע\" לפי רש\"י?",
+   "options": [
+    "ממון",
+    "תועלת",
+    "חטא"
+   ],
+   "en": {
+    "q": "What does \"betza\" mean per Rashi?",
+    "o": [
+     "Money",
+     "Benefit",
+     "Sin"
+    ]
+   }
+  },
+  "37:26.2#0": {
+   "qid": "37:26.2#0",
+   "q": "\"וכסינו את דמו\" היינו נעלים את...",
+   "options": [
+    "מיתתו",
+    "בגדיו",
+    "שמו"
+   ],
+   "en": {
+    "q": "\"And cover his blood\" means conceal his...",
+    "o": [
+     "Death",
+     "Clothes",
+     "Name"
+    ]
+   }
+  },
+  "37:27.1#0": {
+   "qid": "37:27.1#0",
+   "q": "\"וישמעו אחיו\" כאן פירושו...",
+   "options": [
+    "הסכימו",
+    "התעלמו",
+    "נבהלו"
+   ],
+   "en": {
+    "q": "\"His brothers heard\" here means they...",
+    "o": [
+     "Agreed",
+     "Ignored",
+     "Were shocked"
+    ]
+   }
+  }
+ },
+ "kept": {}
+}

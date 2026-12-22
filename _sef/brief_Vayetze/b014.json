@@ -1,0 +1,209 @@
+{
+ "good": {
+  "31:16.1#0": {
+   "qid": "31:16.1#0",
+   "q": "באיזה לשון משמשת \"כי\" ב\"כי כלהעשר\"?",
+   "options": [
+    "אלא",
+    "מפני ש",
+    "אם"
+   ],
+   "en": {
+    "q": "What meaning does \"ki\" have in \"ki kol ha'osher\"?",
+    "o": [
+     "but/rather",
+     "because",
+     "if"
+    ]
+   }
+  },
+  "31:16.2#0": {
+   "qid": "31:16.2#0",
+   "q": "מה לשון \"הציל\" בפסוק?",
+   "options": [
+    "הפריש",
+    "הושיע",
+    "העניק"
+   ],
+   "en": {
+    "q": "What does \"hitzil\" mean in the verse?",
+    "o": [
+     "separated",
+     "rescued",
+     "granted"
+    ]
+   }
+  },
+  "31:17.1#0": {
+   "qid": "31:17.1#0",
+   "q": "מה נלמד מהקדמת \"בניו\" ל\"נשיו\"?",
+   "options": [
+    "הקדים זכרים לנקבות",
+    "הבנים רכבו לבדם",
+    "חשש לרדיפה"
+   ],
+   "en": {
+    "q": "What is learned from listing \"sons\" before \"wives\"?",
+    "o": [
+     "males before females",
+     "sons rode alone",
+     "feared pursuit"
+    ]
+   }
+  },
+  "31:18.1#0": {
+   "qid": "31:18.1#0",
+   "q": "מהו \"מקנה קנינו\"?",
+   "options": [
+    "קנה תמורת צאנו",
+    "צאן העקודים",
+    "מתנות מלבן"
+   ],
+   "en": {
+    "q": "What is \"mikneh kinyano\"?",
+    "o": [
+     "bought with flocks",
+     "speckled sheep",
+     "gifts from Lavan"
+    ]
+   }
+  },
+  "31:19.1#0": {
+   "qid": "31:19.1#0",
+   "q": "איזה צאן הלך לבן לגזוז?",
+   "options": [
+    "שביד בניו",
+    "שיעקב רעה",
+    "שקנה בעיר"
+   ],
+   "en": {
+    "q": "Which flock did Lavan go to shear?",
+    "o": [
+     "his sons'",
+     "Yaakov's",
+     "newly purchased"
+    ]
+   }
+  },
+  "31:19.2#0": {
+   "qid": "31:19.2#0",
+   "q": "לשם מה גנבה רחל את התרפים?",
+   "options": [
+    "להפריש אביה מעבודה-זרה",
+    "לעבוד אותם",
+    "למכור אותם"
+   ],
+   "en": {
+    "q": "Why did Rachel steal the terafim?",
+    "o": [
+     "distance father from idolatry",
+     "worship them",
+     "sell them"
+    ]
+   }
+  },
+  "31:22.1#0": {
+   "qid": "31:22.1#0",
+   "q": "מדוע הוגד ללבן רק ביום השלישי?",
+   "options": [
+    "מרחק שלושה ימים",
+    "יעקב ברח בלילה",
+    "בניו הסתירו"
+   ],
+   "en": {
+    "q": "Why was Lavan told only on the third day?",
+    "o": [
+     "three days' distance",
+     "Yaakov fled at night",
+     "sons concealed it"
+    ]
+   }
+  },
+  "31:23.1#0": {
+   "qid": "31:23.1#0",
+   "q": "מיהם \"אחיו\" שלקח לבן עמו?",
+   "options": [
+    "קרוביו",
+    "אחיו ממש",
+    "רועי צאנו"
+   ],
+   "en": {
+    "q": "Who are the \"brothers\" Lavan took?",
+    "o": [
+     "his relatives",
+     "literal brothers",
+     "his shepherds"
+    ]
+   }
+  },
+  "31:26.1#0": {
+   "qid": "31:26.1#0",
+   "q": "מה פירוש \"חרב\" ב\"שביות חרב\"?",
+   "options": [
+    "חיל מלחמה",
+    "כלי נשק",
+    "חורבן עיר"
+   ],
+   "en": {
+    "q": "What does \"cherev\" mean in \"shvuyot cherev\"?",
+    "o": [
+     "army",
+     "weapon",
+     "city destruction"
+    ]
+   }
+  },
+  "31:27.1#0": {
+   "qid": "31:27.1#0",
+   "q": "מה פירוש \"ותגנב אתי\"?",
+   "options": [
+    "גנבת דעתי",
+    "גנבת תרפים",
+    "גנבת צאני"
+   ],
+   "en": {
+    "q": "What does \"vatignov oti\" mean?",
+    "o": [
+     "deceived me",
+     "stole terafim",
+     "stole my flock"
+    ]
+   }
+  },
+  "31:23.2#0": {
+   "qid": "31:23.2#0",
+   "q": "בכמה ימים עבר לבן \"דרך שבעת ימים\"?",
+   "options": [
+    "אחד",
+    "שלושה",
+    "ששה"
+   ],
+   "en": {
+    "q": "In how many days did Lavan traverse 'a seven-day journey'?",
+    "o": [
+     "One",
+     "Three",
+     "Six"
+    ]
+   }
+  },
+  "31:24.1#0": {
+   "qid": "31:24.1#0",
+   "q": "טובת רשעים אצל צדיקים היא?",
+   "options": [
+    "רעה",
+    "מבורכת",
+    "שווה"
+   ],
+   "en": {
+    "q": "The good of the wicked to the righteous is?",
+    "o": [
+     "Bad",
+     "Blessed",
+     "Equal"
+    ]
+   }
+  }
+ },
+ "kept": {}
+}

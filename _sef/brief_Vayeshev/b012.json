@@ -1,0 +1,209 @@
+{
+ "good": {
+  "40:10.2#0": {
+   "qid": "40:10.2#0",
+   "q": "מה השלב שבין פריחה להבשלה בחלום?",
+   "options": [
+    "סמדר",
+    "נפילה",
+    "קמילה"
+   ],
+   "en": {
+    "q": "What stage is between flowering and ripening in the dream?",
+    "o": [
+     "Budding",
+     "Falling",
+     "Wilting"
+    ]
+   }
+  },
+  "40:11.1#0": {
+   "qid": "40:11.1#0",
+   "q": "\"ואשחט\" פירושו לפי רש״י —?",
+   "options": [
+    "סחטתי",
+    "חתכתי",
+    "ריסקתי"
+   ],
+   "en": {
+    "q": "What does 'va'eschat' mean per Rashi?",
+    "o": [
+     "Squeezed",
+     "Cut",
+     "Crushed"
+    ]
+   }
+  },
+  "40:12.1#0": {
+   "qid": "40:12.1#0",
+   "q": "שלושת השריגים סימן לשלושת —?",
+   "options": [
+    "ימים",
+    "שנים",
+    "משמרות"
+   ],
+   "en": {
+    "q": "The three tendrils symbolize three —?",
+    "o": [
+     "Days",
+     "Years",
+     "Watches"
+    ]
+   }
+  },
+  "40:13.1#0": {
+   "qid": "40:13.1#0",
+   "q": "\"ישא פרעה את ראשך\" הוא לשון —?",
+   "options": [
+    "חשבון",
+    "כבוד",
+    "סליחה"
+   ],
+   "en": {
+    "q": "'Pharaoh will lift your head' means —?",
+    "o": [
+     "Counting",
+     "Honor",
+     "Forgiveness"
+    ]
+   }
+  },
+  "40:13.2#0": {
+   "qid": "40:13.2#0",
+   "q": "\"כנך\" פירושו לפי רש״י —?",
+   "options": [
+    "מושב",
+    "כתר",
+    "כנף"
+   ],
+   "en": {
+    "q": "What does 'kanecha' mean per Rashi?",
+    "o": [
+     "Seat",
+     "Crown",
+     "Wing"
+    ]
+   }
+  },
+  "40:14.1#0": {
+   "qid": "40:14.1#0",
+   "q": "\"כי\" ב\"כי אם זכרתני\" פירושו —?",
+   "options": [
+    "אשר",
+    "בעת",
+    "מפני"
+   ],
+   "en": {
+    "q": "'Ki' in 'ki im zechartani' means —?",
+    "o": [
+     "That",
+     "When",
+     "Because"
+    ]
+   }
+  },
+  "40:14.2#0": {
+   "qid": "40:14.2#0",
+   "q": "\"נא\" היא לשון —?",
+   "options": [
+    "בקשה",
+    "ציווי",
+    "שבועה"
+   ],
+   "en": {
+    "q": "'Na' is an expression of —?",
+    "o": [
+     "Request",
+     "Command",
+     "Oath"
+    ]
+   }
+  },
+  "40:16.1#0": {
+   "qid": "40:16.1#0",
+   "q": "ממה עשויים \"סלי חרי\"?",
+   "options": [
+    "נצרים",
+    "חרס",
+    "עור"
+   ],
+   "en": {
+    "q": "What are 'salei chori' made of?",
+    "o": [
+     "Wicker",
+     "Clay",
+     "Leather"
+    ]
+   }
+  },
+  "40:20.1#0": {
+   "qid": "40:20.1#0",
+   "q": "\"הלדת\" ולא \"לידת\" כי הלידה בידי —?",
+   "options": [
+    "אחרים",
+    "הכוהנים",
+    "המלך"
+   ],
+   "en": {
+    "q": "'Huledet' not 'leidat' because birth is done by —?",
+    "o": [
+     "Others",
+     "Priests",
+     "The king"
+    ]
+   }
+  },
+  "40:20.2#0": {
+   "qid": "40:20.2#0",
+   "q": "\"וישא את ראש\" פירושו —?",
+   "options": [
+    "מנה",
+    "כיבד",
+    "שפט"
+   ],
+   "en": {
+    "q": "'He lifted the head' means —?",
+    "o": [
+     "Counted",
+     "Honored",
+     "Judged"
+    ]
+   }
+  },
+  "40:23.1#0": {
+   "qid": "40:23.1#0",
+   "q": "\"ולא זכר\" מתייחס לפי רש״י ל—?",
+   "options": [
+    "בו ביום",
+    "אחרי שנתיים",
+    "יום החלום"
+   ],
+   "en": {
+    "q": "'He did not remember' refers per Rashi to —?",
+    "o": [
+     "That day",
+     "After two years",
+     "Dream day"
+    ]
+   }
+  },
+  "40:23.2#0": {
+   "qid": "40:23.2#0",
+   "q": "יוסף נענש כי תלה ביטחונו ב—?",
+   "options": [
+    "שר המשקים",
+    "פוטיפר",
+    "פרעה"
+   ],
+   "en": {
+    "q": "Joseph was punished for relying on —?",
+    "o": [
+     "The butler",
+     "Potiphar",
+     "Pharaoh"
+    ]
+   }
+  }
+ },
+ "kept": {}
+}

@@ -1,0 +1,209 @@
+{
+ "good": {
+  "24:27.1#0": {
+   "qid": "24:27.1#0",
+   "q": "מה מציין הפתח ב\"בדרך\"?",
+   "options": [
+    "דרך מסוימת",
+    "כיוון כללי",
+    "תנועה"
+   ],
+   "en": {
+    "q": "What does the patach in \"baderech\" indicate?",
+    "o": [
+     "specific path",
+     "general direction",
+     "movement"
+    ]
+   }
+  },
+  "24:28.1#0": {
+   "qid": "24:28.1#0",
+   "q": "מדוע רצתה רבקה ל\"בית אמה\"?",
+   "options": [
+    "בת מספרת לאמה",
+    "אביה נפטר",
+    "אמה ראש המשפחה"
+   ],
+   "en": {
+    "q": "Why did Rivka run to \"her mother's house\"?",
+    "o": [
+     "daughter tells mother",
+     "father had died",
+     "mother led family"
+    ]
+   }
+  },
+  "24:29.1#0": {
+   "qid": "24:29.1#0",
+   "q": "מדוע רץ לבן אל העבד?",
+   "options": [
+    "בצע ממון",
+    "הכנסת אורחים",
+    "מסר אלהי"
+   ],
+   "en": {
+    "q": "Why did Lavan run to the servant?",
+    "o": [
+     "greed for money",
+     "hospitality",
+     "divine message"
+    ]
+   }
+  },
+  "24:30.1#0": {
+   "qid": "24:30.1#0",
+   "q": "מה פירוש \"על הגמלים\"?",
+   "options": [
+    "לשמרן",
+    "לרכב עליהם",
+    "להעמיס עליהם"
+   ],
+   "en": {
+    "q": "What does \"by the camels\" mean?",
+    "o": [
+     "to guard them",
+     "to ride them",
+     "to load them"
+    ]
+   }
+  },
+  "24:31.1#0": {
+   "qid": "24:31.1#0",
+   "q": "ממה פינה לבן את \"הבית\"?",
+   "options": [
+    "עבודה זרה",
+    "אבק ולכלוך",
+    "בני משפחה"
+   ],
+   "en": {
+    "q": "From what did Lavan clear \"the house\"?",
+    "o": [
+     "idolatry",
+     "dirt and dust",
+     "family members"
+    ]
+   }
+  },
+  "24:32.1#0": {
+   "qid": "24:32.1#0",
+   "q": "מה פירוש \"ויפתח הגמלים\"?",
+   "options": [
+    "הסיר זממים",
+    "פתח אמתחות",
+    "התיר חבלים"
+   ],
+   "en": {
+    "q": "What does \"he opened the camels\" mean?",
+    "o": [
+     "removed muzzles",
+     "opened saddlebags",
+     "untied ropes"
+    ]
+   }
+  },
+  "24:33.1#0": {
+   "qid": "24:33.1#0",
+   "q": "מה פירוש \"אם\" ב\"עד אם דברתי\"?",
+   "options": [
+    "אשר",
+    "תנאי",
+    "בבקשה"
+   ],
+   "en": {
+    "q": "What does \"im\" mean in \"until im I speak\"?",
+    "o": [
+     "that (asher)",
+     "if (condition)",
+     "please"
+    ]
+   }
+  },
+  "24:36.1#0": {
+   "qid": "24:36.1#0",
+   "q": "מה הראה אליעזר כהוכחה לנתינה?",
+   "options": [
+    "שטר מתנה",
+    "מטבעות זהב",
+    "רשימת מקנה"
+   ],
+   "en": {
+    "q": "What did Eliezer show as proof of gift?",
+    "o": [
+     "deed of gift",
+     "gold coins",
+     "livestock list"
+    ]
+   }
+  },
+  "24:37.1#0": {
+   "qid": "24:37.1#0",
+   "q": "מה צוה אברהם בנוסף ל\"לא מבנות הכנעני\"?",
+   "options": [
+    "לך לבית אבי",
+    "השאר בארץ",
+    "לך למצרים"
+   ],
+   "en": {
+    "q": "What else did Avraham command besides no Canaanite?",
+    "o": [
+     "go to my family",
+     "stay in the land",
+     "go to Egypt"
+    ]
+   }
+  },
+  "24:39.1#0": {
+   "qid": "24:39.1#0",
+   "q": "על מה רומז הכתיב החסר \"אלי\"?",
+   "options": [
+    "בת אליעזר",
+    "תכנית ה'",
+    "נסיון אמונה"
+   ],
+   "en": {
+    "q": "What does the deficient spelling \"elai\" hint?",
+    "o": [
+     "Eliezer's daughter",
+     "God's plan",
+     "test of faith"
+    ]
+   }
+  },
+  "24:42.1#0": {
+   "qid": "24:42.1#0",
+   "q": "איזה נס למד רש\"י מ\"ואבא היום\"?",
+   "options": [
+    "קפיצת הארץ",
+    "נשיאת מלאך",
+    "מהירות גמלים"
+   ],
+   "en": {
+    "q": "What miracle does Rashi learn from \"today\"?",
+    "o": [
+     "earth contracted",
+     "angel carried him",
+     "camels' speed"
+    ]
+   }
+  },
+  "24:42.1#1": {
+   "qid": "24:42.1#1",
+   "q": "שיחת עבדי אבות חשובה מ...?",
+   "options": [
+    "תורת בנים",
+    "הלכה למשה",
+    "נבואת נביאים"
+   ],
+   "en": {
+    "q": "Servants' conversation is greater than...?",
+    "o": [
+     "children's Torah",
+     "Moshe's law",
+     "prophets' prophecy"
+    ]
+   }
+  }
+ },
+ "kept": {}
+}

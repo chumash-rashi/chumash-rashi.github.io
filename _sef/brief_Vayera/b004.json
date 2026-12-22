@@ -1,0 +1,209 @@
+{
+ "good": {
+  "18:16.1#0": {
+   "qid": "18:16.1#0",
+   "q": "\"וישקפו\" - השקפה במקרא היא תמיד לרעה חוץ ממתנות מה?",
+   "options": [
+    "עניים",
+    "בכורות",
+    "מעשרות"
+   ],
+   "en": {
+    "q": "\"Vayashkifu\" - hashkafa is always bad except for gifts to?",
+    "o": [
+     "Poor",
+     "Firstborn",
+     "Tithes"
+    ]
+   }
+  },
+  "18:16.2#0": {
+   "qid": "18:16.2#0",
+   "q": "מה חשב אברהם על האנשים כשהלך \"לשלחם\"?",
+   "options": [
+    "אורחים",
+    "מלאכים",
+    "שליחים"
+   ],
+   "en": {
+    "q": "What did Avraham think the men were when escorting them?",
+    "o": [
+     "Guests",
+     "Angels",
+     "Messengers"
+    ]
+   }
+  },
+  "18:17.1#0": {
+   "qid": "18:17.1#0",
+   "q": "\"המכסה אני מאברהם\" נאמר בלשון מה?",
+   "options": [
+    "תמיהה",
+    "החלטה",
+    "התלבטות"
+   ],
+   "en": {
+    "q": "\"Hamechaseh ani\" is said in what tone?",
+    "o": [
+     "Rhetorical question",
+     "Decision",
+     "Deliberation"
+    ]
+   }
+  },
+  "18:17.2#0": {
+   "qid": "18:17.2#0",
+   "q": "למה סדום שייכת לאברהם לפי רש\"י?",
+   "options": [
+    "חמשת הכרכים שלו",
+    "לוט גר שם",
+    "התפלל עליה"
+   ],
+   "en": {
+    "q": "Why does Sedom belong to Avraham per Rashi?",
+    "o": [
+     "Five cities are his",
+     "Lot lives there",
+     "He prayed for it"
+    ]
+   }
+  },
+  "18:17.2#1": {
+   "qid": "18:17.2#1",
+   "q": "איך השם \"אברהם\" מחייב לספר לו?",
+   "options": [
+    "אב המון גוים",
+    "נביא גדול",
+    "אוהב חסד"
+   ],
+   "en": {
+    "q": "How does the name 'Avraham' obligate telling him?",
+    "o": [
+     "Father of nations",
+     "Great prophet",
+     "Lover of kindness"
+    ]
+   }
+  },
+  "18:18.1#0": {
+   "qid": "18:18.1#0",
+   "q": "למה הפסוק מברך את אברהם כאן לפי המדרש?",
+   "options": [
+    "זכר צדיק לברכה",
+    "עמד להתפלל",
+    "הבטחה חדשה"
+   ],
+   "en": {
+    "q": "Why does the verse bless Avraham here per Midrash?",
+    "o": [
+     "Mentioning a tzaddik",
+     "About to pray",
+     "New promise"
+    ]
+   }
+  },
+  "18:18.1#1": {
+   "qid": "18:18.1#1",
+   "q": "לפי הפשט, למה ה' לא יסתיר מאברהם?",
+   "options": [
+    "חביב",
+    "נביא",
+    "זקן"
+   ],
+   "en": {
+    "q": "Per pshat, why won't God hide from Avraham?",
+    "o": [
+     "Beloved",
+     "Prophet",
+     "Elder"
+    ]
+   }
+  },
+  "18:19.1#0": {
+   "qid": "18:19.1#0",
+   "q": "\"כי ידעתיו\" פירושו לשון מה?",
+   "options": [
+    "חיבה",
+    "נבואה",
+    "ציווי"
+   ],
+   "en": {
+    "q": "\"Ki yedativ\" means what kind of expression?",
+    "o": [
+     "Affection",
+     "Prophecy",
+     "Command"
+    ]
+   }
+  },
+  "18:19.2#0": {
+   "qid": "18:19.2#0",
+   "q": "\"למען אשר יצוה\" מסביר למה ה' מה לאברהם?",
+   "options": [
+    "מחבבו",
+    "מענישו",
+    "מצווהו"
+   ],
+   "en": {
+    "q": "\"Lema'an asher yetzaveh\" explains why God what to Avraham?",
+    "o": [
+     "Cherishes him",
+     "Punishes him",
+     "Commands him"
+    ]
+   }
+  },
+  "18:19.3#0": {
+   "qid": "18:19.3#0",
+   "q": "\"יצוה\" לפי רש\"י היא לשון מה?",
+   "options": [
+    "הווה",
+    "עתיד",
+    "עבר"
+   ],
+   "en": {
+    "q": "\"Yetzaveh\" according to Rashi is what tense?",
+    "o": [
+     "Present",
+     "Future",
+     "Past"
+    ]
+   }
+  },
+  "18:19.4#0": {
+   "qid": "18:19.4#0",
+   "q": "מה לומדים מ\"על אברהם\" ולא \"על בית אברהם\"?",
+   "options": [
+    "כאילו לא מת",
+    "הברכה לו בלבד",
+    "בניו לא יזכו"
+   ],
+   "en": {
+    "q": "What is learned from \"al Avraham\" not \"al beit Avraham\"?",
+    "o": [
+     "As if never died",
+     "Blessing only his",
+     "Sons won't merit"
+    ]
+   }
+  },
+  "18:20.1#0": {
+   "qid": "18:20.1#0",
+   "q": "אל מי אמר ה' \"זעקת סדם\"?",
+   "options": [
+    "אברהם",
+    "המלאכים",
+    "לוט"
+   ],
+   "en": {
+    "q": "To whom did God say \"the cry of Sedom\"?",
+    "o": [
+     "Avraham",
+     "The angels",
+     "Lot"
+    ]
+   }
+  }
+ },
+ "kept": {}
+}

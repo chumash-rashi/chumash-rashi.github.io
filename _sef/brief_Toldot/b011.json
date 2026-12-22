@@ -1,0 +1,209 @@
+{
+ "good": {
+  "27:35.1#0": {
+   "qid": "27:35.1#0",
+   "q": "מה פירוש \"במרמה\" לפי רש״י?",
+   "options": [
+    "בחכמה",
+    "בשקר",
+    "בחוצפה"
+   ],
+   "en": {
+    "q": "What does \"bemirma\" mean according to Rashi?",
+    "o": [
+     "wisdom",
+     "lying",
+     "audacity"
+    ]
+   }
+  },
+  "27:36.1#0": {
+   "qid": "27:36.1#0",
+   "q": "\"הכי קרא שמו\" היא לשון מה?",
+   "options": [
+    "תמיהה",
+    "קביעה",
+    "תלונה"
+   ],
+   "en": {
+    "q": "\"Haki kara shemo\" is an expression of what?",
+    "o": [
+     "wonder",
+     "statement",
+     "complaint"
+    ]
+   }
+  },
+  "27:36.2#0": {
+   "qid": "27:36.2#0",
+   "q": "מה פירוש \"ויעקבני\" בתרגום?",
+   "options": [
+    "ארב",
+    "הלך בעקבות",
+    "אחז בעקב"
+   ],
+   "en": {
+    "q": "What does \"vaya'kveni\" mean in the Targum?",
+    "o": [
+     "ambushed",
+     "followed",
+     "grabbed heel"
+    ]
+   }
+  },
+  "27:36.3#0": {
+   "qid": "27:36.3#0",
+   "q": "מה פירוש \"אצלת\" לפי רש״י?",
+   "options": [
+    "הפרשת",
+    "הבטחת",
+    "נתת"
+   ],
+   "en": {
+    "q": "What does \"atzalta\" mean according to Rashi?",
+    "o": [
+     "set aside",
+     "promised",
+     "gave"
+    ]
+   }
+  },
+  "27:38.1#0": {
+   "qid": "27:38.1#0",
+   "q": "הה״א ב\"הברכה\" היא לשון מה?",
+   "options": [
+    "תמיהה",
+    "ידיעה",
+    "מגמה"
+   ],
+   "en": {
+    "q": "The \"heh\" in \"habracha\" expresses what?",
+    "o": [
+     "questioning",
+     "definite article",
+     "direction"
+    ]
+   }
+  },
+  "27:39.1#0": {
+   "qid": "27:39.1#0",
+   "q": "\"משמני הארץ\" מכוונת לאיזה מקום?",
+   "options": [
+    "איטליה של יוון",
+    "הר שעיר",
+    "ארץ כנען"
+   ],
+   "en": {
+    "q": "\"The fat of the land\" refers to where?",
+    "o": [
+     "Italy of Greece",
+     "Mount Seir",
+     "Land of Canaan"
+    ]
+   }
+  },
+  "27:40.1#0": {
+   "qid": "27:40.1#0",
+   "q": "מה פירוש \"על\" ב\"ועל חרבך\"?",
+   "options": [
+    "באמצעות",
+    "בשביל",
+    "מעל"
+   ],
+   "en": {
+    "q": "What does \"al\" mean in \"by your sword\"?",
+    "o": [
+     "by means of",
+     "for the sake of",
+     "above"
+    ]
+   }
+  },
+  "27:40.2#0": {
+   "qid": "27:40.2#0",
+   "q": "\"תריד\" היא לשון מה?",
+   "options": [
+    "צער",
+    "ירידה",
+    "שלטון"
+   ],
+   "en": {
+    "q": "\"Tarid\" is an expression of what?",
+    "o": [
+     "anguish",
+     "descent",
+     "dominion"
+    ]
+   }
+  },
+  "27:40.2#1": {
+   "qid": "27:40.2#1",
+   "q": "מתי יפרוק עשו עול יעקב?",
+   "options": [
+    "כשיעברו על התורה",
+    "כשיתגבר בחרבו",
+    "כשיקבל ברכה נוספת"
+   ],
+   "en": {
+    "q": "When will Esav cast off Yaakov's yoke?",
+    "o": [
+     "when they violate Torah",
+     "when he overpowers by sword",
+     "when he gets another blessing"
+    ]
+   }
+  },
+  "27:36.1#1": {
+   "qid": "27:36.1#1",
+   "q": "מה הרגיע את יצחק מחרדתו?",
+   "options": [
+    "הבכורה",
+    "התפילה",
+    "הברכה"
+   ],
+   "en": {
+    "q": "What calmed Yitzchak from his worry?",
+    "o": [
+     "birthright",
+     "prayer",
+     "blessing"
+    ]
+   }
+  },
+  "27:37.1#0": {
+   "qid": "27:37.1#0",
+   "q": "יצחק הקדים \"הן גביר\" כי קנין עבד ל___",
+   "options": [
+    "רבו",
+    "עצמו",
+    "אביו"
+   ],
+   "en": {
+    "q": "Yitzchak led with 'hen gevir' because a slave's property goes to his___",
+    "o": [
+     "master",
+     "himself",
+     "father"
+    ]
+   }
+  },
+  "27:37.2#0": {
+   "qid": "27:37.2#0",
+   "q": "פירוש \"אפוא\" ב\"ולכה אפוא מה אעשה\"?",
+   "options": [
+    "איפה",
+    "אכן",
+    "מדוע"
+   ],
+   "en": {
+    "q": "Meaning of 'efo' in 'what shall I do for you'?",
+    "o": [
+     "where",
+     "indeed",
+     "why"
+    ]
+   }
+  }
+ },
+ "kept": {}
+}

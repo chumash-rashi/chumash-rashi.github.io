@@ -1,0 +1,209 @@
+{
+ "good": {
+  "43:16.2#2": {
+   "qid": "43:16.2#2",
+   "q": "תרגום \"צהרים\" בארמית לפי רש\"י?",
+   "options": [
+    "טיהרא",
+    "שירותא",
+    "רמשא"
+   ],
+   "en": {
+    "q": "Aramaic translation of \"noon\" per Rashi?",
+    "o": [
+     "Tihara",
+     "Shiruta",
+     "Ramsha"
+    ]
+   }
+  },
+  "43:18.1#0": {
+   "qid": "43:18.1#0",
+   "q": "\"וייראו\" בשני יודי\"ן מוכיחה שפירושה?",
+   "options": [
+    "פחד",
+    "ראייה",
+    "שמחה"
+   ],
+   "en": {
+    "q": "\"Vayyiru\" with two yods proves it means?",
+    "o": [
+     "Fear",
+     "Seeing",
+     "Joy"
+    ]
+   }
+  },
+  "43:18.1#1": {
+   "qid": "43:18.1#1",
+   "q": "תרגום \"וייראו\" לפי רש\"י?",
+   "options": [
+    "ודחילו",
+    "וחזו",
+    "ואסתכלו"
+   ],
+   "en": {
+    "q": "Translation of \"vayyiru\" per Rashi?",
+    "o": [
+     "Vedahilu",
+     "Vahazu",
+     "Ve'istaklu"
+    ]
+   }
+  },
+  "43:18.2#0": {
+   "qid": "43:18.2#0",
+   "q": "היכן לנו שאר באי שבר?",
+   "options": [
+    "בפונדקאות",
+    "בבית יוסף",
+    "בבית פרעה"
+   ],
+   "en": {
+    "q": "Where did other grain buyers lodge?",
+    "o": [
+     "Inns",
+     "Joseph's house",
+     "Pharaoh's house"
+    ]
+   }
+  },
+  "43:18.2#1": {
+   "qid": "43:18.2#1",
+   "q": "לפי רש\"י, חששו האחים שיאספום אל?",
+   "options": [
+    "משמר",
+    "עבדות",
+    "גלות"
+   ],
+   "en": {
+    "q": "Brothers feared being gathered to?",
+    "o": [
+     "Prison",
+     "Slavery",
+     "Exile"
+    ]
+   }
+  },
+  "43:18.3#0": {
+   "qid": "43:18.3#0",
+   "q": "\"אנחנו מובאים\" — לאן לפי רש\"י?",
+   "options": [
+    "הבית",
+    "הסוהר",
+    "המשפט"
+   ],
+   "en": {
+    "q": "\"We are brought\" — where per Rashi?",
+    "o": [
+     "The house",
+     "The prison",
+     "The trial"
+    ]
+   }
+  },
+  "43:18.4#0": {
+   "qid": "43:18.4#0",
+   "q": "\"להתגלל\" לפי רש\"י — מה יתגלגל?",
+   "options": [
+    "עלילת הכסף",
+    "כוח יוסף",
+    "גזירת גלות"
+   ],
+   "en": {
+    "q": "\"Lehitgalel\" per Rashi — what rolls?",
+    "o": [
+     "Money accusation",
+     "Joseph's force",
+     "Exile decree"
+    ]
+   }
+  },
+  "43:18.4#1": {
+   "qid": "43:18.4#1",
+   "q": "\"לאתרברבא\" הוא לשון?",
+   "options": [
+    "מלכות",
+    "גלילה",
+    "גלות"
+   ],
+   "en": {
+    "q": "\"Le'itravrava\" is an expression of?",
+    "o": [
+     "Royalty",
+     "Rolling",
+     "Exile"
+    ]
+   }
+  },
+  "43:18.4#2": {
+   "qid": "43:18.4#2",
+   "q": "תרגום אונקלוס של \"להתגלל\"?",
+   "options": [
+    "לאסתקפא",
+    "לאתרברבא",
+    "לאתגלגלא"
+   ],
+   "en": {
+    "q": "Onkelos's translation of \"lehitgalel\"?",
+    "o": [
+     "Le'istakfa",
+     "Le'itravrava",
+     "Le'itgalgela"
+    ]
+   }
+  },
+  "43:18.4#3": {
+   "qid": "43:18.4#3",
+   "q": "\"לאסתקפא\" היא לשון?",
+   "options": [
+    "להתעולל",
+    "להתגולל",
+    "להתנפל"
+   ],
+   "en": {
+    "q": "\"Le'istakfa\" is an expression of?",
+    "o": [
+     "Fabricating charges",
+     "Domineering",
+     "Attacking"
+    ]
+   }
+  },
+  "43:18.4#4": {
+   "qid": "43:18.4#4",
+   "q": "הראיה ש\"לאסתקפא\" היא לשון התעוללות?",
+   "options": [
+    "תסקופי מלין",
+    "תסקופי גברא",
+    "סקפנותא דשקרא"
+   ],
+   "en": {
+    "q": "Proof that \"le'istakfa\" means fabrication?",
+    "o": [
+     "Tiskufei milin",
+     "Tiskufei gavra",
+     "Sakfanuta deshikra"
+    ]
+   }
+  },
+  "43:18.4#5": {
+   "qid": "43:18.4#5",
+   "q": "ראיית רש\"י מנחום ללשון מלכות?",
+   "options": [
+    "והצב גלתה העלתה",
+    "גלתה שומרון",
+    "גלה יהודה"
+   ],
+   "en": {
+    "q": "Rashi's proof from Nahum for royalty?",
+    "o": [
+     "Vehutzav galta hu'ala",
+     "Galta Shomron",
+     "Gala Yehuda"
+    ]
+   }
+  }
+ },
+ "kept": {}
+}

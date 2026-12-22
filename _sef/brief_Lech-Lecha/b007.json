@@ -1,0 +1,209 @@
+{
+ "good": {
+  "14:7.2#0": {
+   "qid": "14:7.2#0",
+   "q": "למה \"שדה העמלקי\" קשה?",
+   "options": [
+    "לא נולד עדיין",
+    "לא גר שם",
+    "לא היה מלך"
+   ],
+   "en": {
+    "q": "Why is \"the field of the Amalekite\" problematic?",
+    "o": [
+     "Not yet born",
+     "Never lived there",
+     "Not a king"
+    ]
+   }
+  },
+  "14:7.3#0": {
+   "qid": "14:7.3#0",
+   "q": "\"חצצון תמר\" הוא?",
+   "options": [
+    "עין גדי",
+    "עמק השדים",
+    "קדש ברנע"
+   ],
+   "en": {
+    "q": "What is \"Chatzatzon Tamar\"?",
+    "o": [
+     "Ein Gedi",
+     "Valley of Siddim",
+     "Kadesh Barnea"
+    ]
+   }
+  },
+  "14:9.1#0": {
+   "qid": "14:9.1#0",
+   "q": "למה הודגש \"ארבעה מלכים את החמשה\"?",
+   "options": [
+    "גבורת המעטים",
+    "חולשת החמישה",
+    "כניעה ללא קרב"
+   ],
+   "en": {
+    "q": "Why stress \"four kings against five\"?",
+    "o": [
+     "The few's might",
+     "The five's weakness",
+     "Surrender without battle"
+    ]
+   }
+  },
+  "14:10.1#0": {
+   "qid": "14:10.1#0",
+   "q": "מה היו \"בארת חמר\" לפי הפשט?",
+   "options": [
+    "בורות אדמה לבניין",
+    "בורות מים לשתיה",
+    "מלכודות לאויבים"
+   ],
+   "en": {
+    "q": "What were \"tar pits\" according to pshat?",
+    "o": [
+     "Clay pits for building",
+     "Water wells for drinking",
+     "Traps for enemies"
+    ]
+   }
+  },
+  "14:10.1#1": {
+   "qid": "14:10.1#1",
+   "q": "למה ניצל מלך סדום מהחמר?",
+   "options": [
+    "להאמין באברהם",
+    "לחזור בתשובה",
+    "לנצח המלכים"
+   ],
+   "en": {
+    "q": "Why was the king of Sodom saved from the tar?",
+    "o": [
+     "To believe in Avraham",
+     "To repent",
+     "To defeat the kings"
+    ]
+   }
+  },
+  "14:10.2#0": {
+   "qid": "14:10.2#0",
+   "q": "מה פירוש \"הרה\" ב\"הרה נסו\"?",
+   "options": [
+    "להר",
+    "מההר",
+    "במהירות"
+   ],
+   "en": {
+    "q": "What does \"harah\" mean in \"harah nasu\"?",
+    "o": [
+     "To the mountain",
+     "From the mountain",
+     "Quickly"
+    ]
+   }
+  },
+  "14:10.2#1": {
+   "qid": "14:10.2#1",
+   "q": "\"הרה\" מורה על הר מאיזה סוג?",
+   "options": [
+    "כלשהו",
+    "ידוע",
+    "גבוה"
+   ],
+   "en": {
+    "q": "Does \"harah\" indicate what kind of mountain?",
+    "o": [
+     "Any mountain",
+     "A known one",
+     "A tall one"
+    ]
+   }
+  },
+  "14:12.1#0": {
+   "qid": "14:12.1#0",
+   "q": "\"והוא ישב בסדם\" מלמד שישיבתו גרמה ל...?",
+   "options": [
+    "שביו",
+    "עושרו",
+    "מנהיגותו"
+   ],
+   "en": {
+    "q": "\"And he dwelt in Sodom\" teaches his dwelling caused his...?",
+    "o": [
+     "Capture",
+     "Wealth",
+     "Leadership"
+    ]
+   }
+  },
+  "14:13.1#0": {
+   "qid": "14:13.1#0",
+   "q": "מיהו \"הפליט\" לפי הפשט?",
+   "options": [
+    "עוג",
+    "לוט",
+    "מלך סדום"
+   ],
+   "en": {
+    "q": "Who was \"the fugitive\" according to pshat?",
+    "o": [
+     "Og",
+     "Lot",
+     "King of Sodom"
+    ]
+   }
+  },
+  "14:13.1#1": {
+   "qid": "14:13.1#1",
+   "q": "מה כוונת עוג בהגדתו לאברם?",
+   "options": [
+    "לשאת שרה",
+    "להציל לוט",
+    "להילחם יחד"
+   ],
+   "en": {
+    "q": "What was Og's intention in telling Avram?",
+    "o": [
+     "To marry Sarah",
+     "To save Lot",
+     "To fight together"
+    ]
+   }
+  },
+  "14:13.2#0": {
+   "qid": "14:13.2#0",
+   "q": "למה נקרא אברם \"העברי\"?",
+   "options": [
+    "מעבר הנהר",
+    "מצאצאי עבר",
+    "נדד בארץ"
+   ],
+   "en": {
+    "q": "Why was Avram called \"the Hebrew\"?",
+    "o": [
+     "From across the river",
+     "Descended from Ever",
+     "Wandered the land"
+    ]
+   }
+  },
+  "14:13.3#0": {
+   "qid": "14:13.3#0",
+   "q": "מה פירוש \"בעלי ברית אברם\"?",
+   "options": [
+    "כרתו ברית",
+    "נימולו עמו",
+    "קרובי משפחה"
+   ],
+   "en": {
+    "q": "What does \"Avram's allies\" mean?",
+    "o": [
+     "Made a covenant",
+     "Circumcised with him",
+     "Family relatives"
+    ]
+   }
+  }
+ },
+ "kept": {}
+}

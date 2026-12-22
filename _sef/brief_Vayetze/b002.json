@@ -1,0 +1,209 @@
+{
+ "good": {
+  "28:17.2#0": {
+   "qid": "28:17.2#0",
+   "q": "\"דחילו\" בתרגום היא:",
+   "options": [
+    "שם דבר",
+    "פועל",
+    "רבים"
+   ],
+   "en": {
+    "q": "\"dachilu\" in Targum is a:",
+    "o": [
+     "noun",
+     "verb",
+     "plural"
+    ]
+   }
+  },
+  "28:17.3#0": {
+   "qid": "28:17.3#0",
+   "q": "לפי הפשט, \"שער השמים\" כי משם עולות:",
+   "options": [
+    "תפילות",
+    "מלאכים",
+    "נבואות"
+   ],
+   "en": {
+    "q": "In pshat, \"gate of heaven\" because from there rise:",
+    "o": [
+     "prayers",
+     "angels",
+     "prophecies"
+    ]
+   }
+  },
+  "28:20.1#0": {
+   "qid": "28:20.1#0",
+   "q": "\"אם יהיה אלהים עמדי\" פירושו שה' יקיים:",
+   "options": [
+    "הבטחותיו",
+    "ניסים",
+    "ברכות"
+   ],
+   "en": {
+    "q": "\"If God will be with me\" means God will fulfill:",
+    "o": [
+     "His promises",
+     "miracles",
+     "blessings"
+    ]
+   }
+  },
+  "28:20.2#0": {
+   "qid": "28:20.2#0",
+   "q": "\"ושמרני\" מבוססת על הבטחת:",
+   "options": [
+    "ה'",
+    "יצחק",
+    "אברהם"
+   ],
+   "en": {
+    "q": "\"And guard me\" is based on the promise of:",
+    "o": [
+     "God",
+     "Isaac",
+     "Abraham"
+    ]
+   }
+  },
+  "28:20.3#0": {
+   "qid": "28:20.3#0",
+   "q": "\"ונתן לי לחם\" מבוססת על \"כי לא:",
+   "options": [
+    "אעזבך\"",
+    "אשכחך\"",
+    "אעזרך\""
+   ],
+   "en": {
+    "q": "\"Give me bread\" is based on \"I will not:",
+    "o": [
+     "forsake you\"",
+     "forget you\"",
+     "help you\""
+    ]
+   }
+  },
+  "28:21.1#0": {
+   "qid": "28:21.1#0",
+   "q": "\"ושבתי\" מבוסס על הבטחת ה':",
+   "options": [
+    "והשבתיך",
+    "ושמרתיך",
+    "וברכתיך"
+   ],
+   "en": {
+    "q": "\"And I return\" is based on God's promise:",
+    "o": [
+     "I will bring you back",
+     "I will guard you",
+     "I will bless you"
+    ]
+   }
+  },
+  "28:21.2#0": {
+   "qid": "28:21.2#0",
+   "q": "\"בשלום\" היינו שלם מן:",
+   "options": [
+    "החטא",
+    "המלחמה",
+    "המחלה"
+   ],
+   "en": {
+    "q": "\"In peace\" means whole from:",
+    "o": [
+     "sin",
+     "war",
+     "illness"
+    ]
+   }
+  },
+  "28:21.3#0": {
+   "qid": "28:21.3#0",
+   "q": "\"והיה ה' לי לאלהים\" — שלא יימצא בזרעו:",
+   "options": [
+    "פסול",
+    "עוני",
+    "מחלוקת"
+   ],
+   "en": {
+    "q": "\"God will be my Lord\" — that in his seed won't be found:",
+    "o": [
+     "disqualification",
+     "poverty",
+     "dispute"
+    ]
+   }
+  },
+  "28:22.1#0": {
+   "qid": "28:22.1#0",
+   "q": "הוי\"ו של \"והאבן\" פירושה:",
+   "options": [
+    "תנאי",
+    "חיבור",
+    "המשך"
+   ],
+   "en": {
+    "q": "The vav of \"and the stone\" means:",
+    "o": [
+     "condition",
+     "conjunction",
+     "continuation"
+    ]
+   }
+  },
+  "28:22.2#0": {
+   "qid": "28:22.2#0",
+   "q": "\"יהיה בית אלהים\" — כוונתו לעבוד שם את ה' כפי:",
+   "options": [
+    "התרגום",
+    "המדרש",
+    "הפשט"
+   ],
+   "en": {
+    "q": "\"Will be God's house\" — he intends to worship God per:",
+    "o": [
+     "Targum",
+     "Midrash",
+     "pshat"
+    ]
+   }
+  },
+  "28:22.2#1": {
+   "qid": "28:22.2#1",
+   "q": "מתי קיים יעקב נדרו על האבן?",
+   "options": [
+    "בשובו מפדן ארם",
+    "באותו בוקר",
+    "בפגישת עשו"
+   ],
+   "en": {
+    "q": "When did Jacob fulfill his vow about the stone?",
+    "o": [
+     "returning from Padan Aram",
+     "that morning",
+     "meeting Esau"
+    ]
+   }
+  },
+  "28:17.3#1": {
+   "qid": "28:17.3#1",
+   "q": "לפי המדרש, מקדש של מעלה מכוון כנגד מה?",
+   "options": [
+    "מקדש של מטה",
+    "שער השמים",
+    "הר סיני"
+   ],
+   "en": {
+    "q": "According to Midrash, the upper Temple is aligned with what?",
+    "o": [
+     "lower Temple",
+     "heavenly gate",
+     "Mount Sinai"
+    ]
+   }
+  }
+ },
+ "kept": {}
+}

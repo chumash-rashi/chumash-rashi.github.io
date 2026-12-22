@@ -1,0 +1,209 @@
+{
+ "good": {
+  "27:41.1#0": {
+   "qid": "27:41.1#0",
+   "q": "את מי חשש עשו לצער בהריגת יעקב?",
+   "options": [
+    "אביו",
+    "אמו",
+    "לבן"
+   ],
+   "en": {
+    "q": "Who did Esav fear upsetting by killing Yaakov?",
+    "o": [
+     "His father",
+     "His mother",
+     "Lavan"
+    ]
+   }
+  },
+  "27:42.1#0": {
+   "qid": "27:42.1#0",
+   "q": "כיצד נודע לרבקה מה עשו מהרהר?",
+   "options": [
+    "ברוח הקודש",
+    "מאנשי הבית",
+    "מיצחק"
+   ],
+   "en": {
+    "q": "How did Rivka learn of Esav's thoughts?",
+    "o": [
+     "Divine inspiration",
+     "From household",
+     "From Yitzchak"
+    ]
+   }
+  },
+  "27:42.2#0": {
+   "qid": "27:42.2#0",
+   "q": "על מה \"נחם\" עשו לפי הפירוש הראשון?",
+   "options": [
+    "האחווה",
+    "הבכורה",
+    "הנישואין"
+   ],
+   "en": {
+    "q": "What did Esav regret per the first interpretation?",
+    "o": [
+     "Brotherhood",
+     "Birthright",
+     "Marriage"
+    ]
+   }
+  },
+  "27:42.2#1": {
+   "qid": "27:42.2#1",
+   "q": "לפי הפשט, במה יתנחם עשו על הברכות?",
+   "options": [
+    "הריגת יעקב",
+    "ברכת אביו",
+    "נישואיו"
+   ],
+   "en": {
+    "q": "Per pshat, how is Esav consoled for the blessings?",
+    "o": [
+     "Killing Yaakov",
+     "Father's blessing",
+     "His marriage"
+    ]
+   }
+  },
+  "27:44.1#0": {
+   "qid": "27:44.1#0",
+   "q": "מה פירוש \"אחדים\" לפי רש״י?",
+   "options": [
+    "מעטים",
+    "רצופים",
+    "רבים"
+   ],
+   "en": {
+    "q": "What does 'achadim' mean per Rashi?",
+    "o": [
+     "Few",
+     "Consecutive",
+     "Many"
+    ]
+   }
+  },
+  "27:45.1#0": {
+   "qid": "27:45.1#0",
+   "q": "מהו לשון \"אשכל\" לפי רש״י?",
+   "options": [
+    "שכולה",
+    "בודדה",
+    "אבודה"
+   ],
+   "en": {
+    "q": "What does 'eshkal' mean per Rashi?",
+    "o": [
+     "Bereaved",
+     "Lonely",
+     "Lost"
+    ]
+   }
+  },
+  "27:45.2#0": {
+   "qid": "27:45.2#0",
+   "q": "מי יהרוג את יעקב אם יהרוג את עשו?",
+   "options": [
+    "בני עשו",
+    "אנשי חרן",
+    "בני ישמעאל"
+   ],
+   "en": {
+    "q": "Who would kill Yaakov if he killed Esav?",
+    "o": [
+     "Esav's sons",
+     "Men of Charan",
+     "Yishmael's sons"
+    ]
+   }
+  },
+  "27:45.2#1": {
+   "qid": "27:45.2#1",
+   "q": "על מה ניבאה רבקה ב\"יום אחד\"?",
+   "options": [
+    "מותם",
+    "שובו",
+    "סליחתו"
+   ],
+   "en": {
+    "q": "What did Rivka prophesy with 'one day'?",
+    "o": [
+     "Their death",
+     "His return",
+     "His forgiveness"
+    ]
+   }
+  },
+  "27:46.1#0": {
+   "qid": "27:46.1#0",
+   "q": "מה פירוש \"קצתי\" לפי רש״י?",
+   "options": [
+    "מאסתי",
+    "קיצרתי",
+    "סיימתי"
+   ],
+   "en": {
+    "q": "What does 'katzti' mean per Rashi?",
+    "o": [
+     "I loathed",
+     "I shortened",
+     "I finished"
+    ]
+   }
+  },
+  "28:2.1#0": {
+   "qid": "28:2.1#0",
+   "q": "מה פירוש \"פדנה\" לפי רש״י?",
+   "options": [
+    "לפדן",
+    "בפדן",
+    "מפדן"
+   ],
+   "en": {
+    "q": "What does 'Padena' mean per Rashi?",
+    "o": [
+     "To Padan",
+     "In Padan",
+     "From Padan"
+    ]
+   }
+  },
+  "28:2.2#0": {
+   "qid": "28:2.2#0",
+   "q": "הה״א ב\"ביתה\" באה במקום איזו אות?",
+   "options": [
+    "למ״ד",
+    "בי״ת",
+    "מ״ם"
+   ],
+   "en": {
+    "q": "Which letter does the heh in 'beita' replace?",
+    "o": [
+     "Lamed",
+     "Bet",
+     "Mem"
+    ]
+   }
+  },
+  "28:3.1#0": {
+   "qid": "28:3.1#0",
+   "q": "מהו לשון \"שדי\" לפי רש״י?",
+   "options": [
+    "די",
+    "שליטה",
+    "השמדה"
+   ],
+   "en": {
+    "q": "What does 'Shakai' mean per Rashi?",
+    "o": [
+     "Sufficient",
+     "Dominion",
+     "Destruction"
+    ]
+   }
+  }
+ },
+ "kept": {}
+}

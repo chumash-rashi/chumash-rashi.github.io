@@ -1,0 +1,209 @@
+{
+ "good": {
+  "41:6.2#0": {
+   "qid": "41:6.2#0",
+   "q": "מהי \"קדים\" לפי רש\"י?",
+   "options": [
+    "מזרחית",
+    "דרומית",
+    "צפונית"
+   ],
+   "en": {
+    "q": "What is \"kadim\" according to Rashi?",
+    "o": [
+     "East wind",
+     "South wind",
+     "North wind"
+    ]
+   }
+  },
+  "41:7.1#0": {
+   "qid": "41:7.1#0",
+   "q": "מה פירוש \"הבריאות\" לפי רש\"י?",
+   "options": [
+    "שלמות",
+    "גבוהות",
+    "רחבות"
+   ],
+   "en": {
+    "q": "What does \"healthy\" mean per Rashi?",
+    "o": [
+     "Whole",
+     "Tall",
+     "Wide"
+    ]
+   }
+  },
+  "41:7.2#0": {
+   "qid": "41:7.2#0",
+   "q": "מה מסביר רש\"י ב\"והנה חלום\"?",
+   "options": [
+    "נשלם",
+    "נשכח",
+    "נפסק"
+   ],
+   "en": {
+    "q": "What does Rashi explain about \"behold a dream\"?",
+    "o": [
+     "Completed",
+     "Forgotten",
+     "Interrupted"
+    ]
+   }
+  },
+  "41:8.1#0": {
+   "qid": "41:8.1#0",
+   "q": "מדוע בנבוכדנצר נאמר \"ותתפעם\" בשני תווי\"ן?",
+   "options": [
+    "שתי פעימות",
+    "שני חלומות",
+    "שני לילות"
+   ],
+   "en": {
+    "q": "Why does Nebuchadnezzar's verse say \"vatitpa'em\" with double tav?",
+    "o": [
+     "Two agitations",
+     "Two dreams",
+     "Two nights"
+    ]
+   }
+  },
+  "41:8.1#1": {
+   "qid": "41:8.1#1",
+   "q": "מהו תרגום \"ותפעם רוחו\" לפי רש\"י?",
+   "options": [
+    "ומטרפא רוחיה",
+    "ואתבהלת רוחיה",
+    "ואתרגשת רוחיה"
+   ],
+   "en": {
+    "q": "What is Rashi's Aramaic translation of \"vatipa'em rucho\"?",
+    "o": [
+     "Umitrefa ruchei",
+     "Ve'itbahalet ruchei",
+     "Ve'itregeshat ruchei"
+    ]
+   }
+  },
+  "41:8.1#2": {
+   "qid": "41:8.1#2",
+   "q": "רש\"י מדמה \"ותפעם\" למה?",
+   "options": [
+    "פעמון",
+    "רוח",
+    "מקבת"
+   ],
+   "en": {
+    "q": "Rashi compares \"vatipa'em\" to what?",
+    "o": [
+     "Bell",
+     "Wind",
+     "Hammer"
+    ]
+   }
+  },
+  "41:8.1#3": {
+   "qid": "41:8.1#3",
+   "q": "מהיכן \"ותתפעם רוחו\" על נבוכדנצר?",
+   "options": [
+    "דניאל ב׳",
+    "דניאל ד׳",
+    "ישעיה מ״ה"
+   ],
+   "en": {
+    "q": "Where is \"vatitpa'em\" about Nebuchadnezzar from?",
+    "o": [
+     "Daniel 2",
+     "Daniel 4",
+     "Isaiah 45"
+    ]
+   }
+  },
+  "41:8.1#4": {
+   "qid": "41:8.1#4",
+   "q": "מהן שתי הפעימות של נבוכדנצר?",
+   "options": [
+    "שכחה והעלמת פתרון",
+    "בהלה וחוסר פותרים",
+    "שכחה ושכחת פותרים"
+   ],
+   "en": {
+    "q": "What are Nebuchadnezzar's two agitations?",
+    "o": [
+     "Forgetting and hidden interpretation",
+     "Terror and no interpreters",
+     "Forgetting and forgetting interpreters"
+    ]
+   }
+  },
+  "41:8.1#5": {
+   "qid": "41:8.1#5",
+   "q": "מקור המדרש לשתי הפעימות?",
+   "options": [
+    "בראשית רבה",
+    "תנחומא",
+    "מדרש תהלים"
+   ],
+   "en": {
+    "q": "Source of the midrash on the two agitations?",
+    "o": [
+     "Bereishit Rabbah",
+     "Tanchuma",
+     "Midrash Tehillim"
+    ]
+   }
+  },
+  "41:8.2#0": {
+   "qid": "41:8.2#0",
+   "q": "מה פירוש \"חרטמי\" לפי רש\"י?",
+   "options": [
+    "שואלי עצמות",
+    "מכשפים",
+    "חוקקי סימנים"
+   ],
+   "en": {
+    "q": "What does \"chartumei\" mean per Rashi?",
+    "o": [
+     "Bone consulters",
+     "Sorcerers",
+     "Symbol engravers"
+    ]
+   }
+  },
+  "41:8.2#1": {
+   "qid": "41:8.2#1",
+   "q": "מהי \"טימי\" ובאיזו לשון?",
+   "options": [
+    "עצמות בארמית",
+    "גולגולות במצרית",
+    "רוחות ביוונית"
+   ],
+   "en": {
+    "q": "What does \"timei\" mean and in what language?",
+    "o": [
+     "Bones in Aramaic",
+     "Skulls in Egyptian",
+     "Spirits in Greek"
+    ]
+   }
+  },
+  "41:8.2#2": {
+   "qid": "41:8.2#2",
+   "q": "מאיזו מסכת הראיה ל\"טימי\"?",
+   "options": [
+    "אהלות י״ז",
+    "כלים י״ב",
+    "נגעים י״ד"
+   ],
+   "en": {
+    "q": "From which tractate is the proof for \"timei\"?",
+    "o": [
+     "Ohalot 17",
+     "Kelim 12",
+     "Negaim 14"
+    ]
+   }
+  }
+ },
+ "kept": {}
+}

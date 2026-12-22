@@ -1,0 +1,209 @@
+{
+ "good": {
+  "31:29.1#0": {
+   "qid": "31:29.1#0",
+   "q": "מה פירוש \"אל\" בדברי לבן?",
+   "options": [
+    "כוח",
+    "רצון",
+    "חסד"
+   ],
+   "en": {
+    "q": "What does 'el' mean in Laban's words?",
+    "o": [
+     "Strength",
+     "Will",
+     "Grace"
+    ]
+   }
+  },
+  "31:29.1#1": {
+   "qid": "31:29.1#1",
+   "q": "על שם מה נקרא ה' \"אל\"?",
+   "options": [
+    "עזוז",
+    "חסד",
+    "דין"
+   ],
+   "en": {
+    "q": "Why is God called 'El'?",
+    "o": [
+     "Might",
+     "Kindness",
+     "Judgment"
+    ]
+   }
+  },
+  "31:30.1#0": {
+   "qid": "31:30.1#0",
+   "q": "מה פירוש \"נכספתה\"?",
+   "options": [
+    "חמדת",
+    "בכית",
+    "נשבעת"
+   ],
+   "en": {
+    "q": "What does 'nichsafta' mean?",
+    "o": [
+     "Desired",
+     "Wept",
+     "Swore"
+    ]
+   }
+  },
+  "31:32.1#0": {
+   "qid": "31:32.1#0",
+   "q": "מי מתה בגלל קללת \"לא יחיה\"?",
+   "options": [
+    "רחל",
+    "לאה",
+    "בלהה"
+   ],
+   "en": {
+    "q": "Who died because of the curse 'lo yichye'?",
+    "o": [
+     "Rachel",
+     "Leah",
+     "Bilhah"
+    ]
+   }
+  },
+  "31:32.2#0": {
+   "qid": "31:32.2#0",
+   "q": "מה פירוש \"מה עמדי\"?",
+   "options": [
+    "משלך",
+    "מרכושי",
+    "מאנשי"
+   ],
+   "en": {
+    "q": "What does 'mah imadi' mean?",
+    "o": [
+     "Of yours",
+     "Of my wealth",
+     "Of my men"
+    ]
+   }
+  },
+  "31:33.1#0": {
+   "qid": "31:33.1#0",
+   "q": "\"אהל יעקב\" הוא אהל של:",
+   "options": [
+    "רחל",
+    "יעקב עצמו",
+    "לאה"
+   ],
+   "en": {
+    "q": "'Jacob's tent' is actually the tent of:",
+    "o": [
+     "Rachel",
+     "Jacob himself",
+     "Leah"
+    ]
+   }
+  },
+  "31:33.2#0": {
+   "qid": "31:33.2#0",
+   "q": "מדוע חזר לבן לאהל רחל תחילה?",
+   "options": [
+    "משמשנית",
+    "ראה סימנים",
+    "היה קרוב"
+   ],
+   "en": {
+    "q": "Why did Laban return to Rachel's tent first?",
+    "o": [
+     "She was meddlesome",
+     "He saw signs",
+     "It was closest"
+    ]
+   }
+  },
+  "31:34.1#0": {
+   "qid": "31:34.1#0",
+   "q": "מהו \"כר הגמל\"?",
+   "options": [
+    "מרדעת",
+    "מרעה",
+    "שק"
+   ],
+   "en": {
+    "q": "What is 'kar hagamal'?",
+    "o": [
+     "Saddle-cushion",
+     "Pasture",
+     "Sack"
+    ]
+   }
+  },
+  "31:36.1#0": {
+   "qid": "31:36.1#0",
+   "q": "מה פירוש \"דלקת\"?",
+   "options": [
+    "רדפת",
+    "הבערת",
+    "כעסת"
+   ],
+   "en": {
+    "q": "What does 'dalakta' mean?",
+    "o": [
+     "Pursued",
+     "Ignited",
+     "Raged"
+    ]
+   }
+  },
+  "31:37.1#0": {
+   "qid": "31:37.1#0",
+   "q": "מה פירוש \"ויוכיחו\"?",
+   "options": [
+    "יבררו",
+    "יענישו",
+    "יגערו"
+   ],
+   "en": {
+    "q": "What does 'veyochichu' mean?",
+    "o": [
+     "Clarify",
+     "Punish",
+     "Rebuke"
+    ]
+   }
+  },
+  "31:38.1#0": {
+   "qid": "31:38.1#0",
+   "q": "מה פירוש \"לא שכלו\"?",
+   "options": [
+    "לא הפילו",
+    "לא מתו",
+    "לא נטרפו"
+   ],
+   "en": {
+    "q": "What does 'lo shikelu' mean?",
+    "o": [
+     "Did not miscarry",
+     "Did not die",
+     "Were not devoured"
+    ]
+   }
+  },
+  "31:31.1#0": {
+   "qid": "31:31.1#0",
+   "q": "\"כי יראתי\" השיב על טענת לבן ה...?",
+   "options": [
+    "ראשונה",
+    "אחרונה",
+    "שניה"
+   ],
+   "en": {
+    "q": "\"Because I feared\" responds to which of Laban's claims?",
+    "o": [
+     "first",
+     "last",
+     "second"
+    ]
+   }
+  }
+ },
+ "kept": {}
+}

@@ -1,0 +1,209 @@
+{
+ "good": {
+  "23:1.1#0": {
+   "qid": "23:1.1#0",
+   "q": "מדוע נכתב \"שנה\" בכל כלל?",
+   "options": [
+    "לדרוש בנפרד",
+    "להדגיש אריכות",
+    "לסגנון אחיד"
+   ],
+   "en": {
+    "q": "Why is 'year' written after each group?",
+    "o": [
+     "Expound separately",
+     "Emphasize longevity",
+     "Uniform style"
+    ]
+   }
+  },
+  "23:1.2#0": {
+   "qid": "23:1.2#0",
+   "q": "מה מלמד \"שני חיי שרה\"?",
+   "options": [
+    "כולן שוות לטובה",
+    "חיתה בלי סבל",
+    "לא הזדקנה"
+   ],
+   "en": {
+    "q": "What does 'the years of Sarah's life' teach?",
+    "o": [
+     "All equally good",
+     "Lived without suffering",
+     "Never aged"
+    ]
+   }
+  },
+  "23:2.2#0": {
+   "qid": "23:2.2#0",
+   "q": "מאין בא אברהם לספד לשרה?",
+   "options": [
+    "מבאר שבע",
+    "מהר המוריה",
+    "מחרן"
+   ],
+   "en": {
+    "q": "Where did Avraham come from to eulogize Sarah?",
+    "o": [
+     "Beer Sheva",
+     "Mount Moriah",
+     "Haran"
+    ]
+   }
+  },
+  "23:2.3#0": {
+   "qid": "23:2.3#0",
+   "q": "למה מיתת שרה סמוכה לעקדה?",
+   "options": [
+    "פרחה נשמתה מהבשורה",
+    "אברהם התאבל מיד",
+    "קרו באותה שנה"
+   ],
+   "en": {
+    "q": "Why is Sarah's death juxtaposed to the Akeda?",
+    "o": [
+     "She died from the news",
+     "Avraham mourned immediately",
+     "Same year events"
+    ]
+   }
+  },
+  "23:4.2#0": {
+   "qid": "23:4.2#0",
+   "q": "מה פירוש \"אחזת קבר\"?",
+   "options": [
+    "קרקע לקבורה",
+    "מנוחה זמנית",
+    "נחלת משפחה"
+   ],
+   "en": {
+    "q": "What does 'burial estate' mean?",
+    "o": [
+     "Land for burial",
+     "Temporary resting place",
+     "Family inheritance"
+    ]
+   }
+  },
+  "23:6.1#0": {
+   "qid": "23:6.1#0",
+   "q": "מה פירוש \"לא יכלה\" כאן?",
+   "options": [
+    "לא ימנע",
+    "לא יוכל",
+    "לא יסיים"
+   ],
+   "en": {
+    "q": "What does 'lo yikhleh' mean here?",
+    "o": [
+     "Will not withhold",
+     "Will not be able",
+     "Will not finish"
+    ]
+   }
+  },
+  "23:8.1#0": {
+   "qid": "23:8.1#0",
+   "q": "מה פירוש \"נפשכם\" כאן?",
+   "options": [
+    "רצונכם",
+    "נשמתכם",
+    "חייכם"
+   ],
+   "en": {
+    "q": "What does 'nafshekhem' mean here?",
+    "o": [
+     "Your will",
+     "Your soul",
+     "Your life"
+    ]
+   }
+  },
+  "23:8.2#0": {
+   "qid": "23:8.2#0",
+   "q": "מה פירוש \"ופגעו לי\"?",
+   "options": [
+    "בקשה",
+    "עימות",
+    "פגישה מקרית"
+   ],
+   "en": {
+    "q": "What does 'ufig'u li' mean?",
+    "o": [
+     "Entreaty",
+     "Confrontation",
+     "Chance encounter"
+    ]
+   }
+  },
+  "23:9.2#0": {
+   "qid": "23:9.2#0",
+   "q": "מה פירוש \"בכסף מלא\"?",
+   "options": [
+    "שווי מלא",
+    "כלי מלא מטבעות",
+    "מעל לשווי"
+   ],
+   "en": {
+    "q": "What does 'full price' mean?",
+    "o": [
+     "Full value",
+     "Vessel full of coins",
+     "Above value"
+    ]
+   }
+  },
+  "23:2.1#0": {
+   "qid": "23:2.1#0",
+   "q": "\"קרית ארבע\" על שם מה?",
+   "options": [
+    "ענקים או זוגות",
+    "שערים",
+    "רבעים"
+   ],
+   "en": {
+    "q": "\"Kiryat Arba\" named after what?",
+    "o": [
+     "Giants or couples",
+     "Gates",
+     "Quarters"
+    ]
+   }
+  },
+  "23:4.1#0": {
+   "qid": "23:4.1#0",
+   "q": "\"גר ותושב\" — אם לא תרצו?",
+   "options": [
+    "אתבע כתושב",
+    "אלך משם",
+    "אתפלל לה'"
+   ],
+   "en": {
+    "q": "\"Stranger and resident\" — if they refuse?",
+    "o": [
+     "Claim as resident",
+     "Leave there",
+     "Pray to God"
+    ]
+   }
+  },
+  "23:9.1#0": {
+   "qid": "23:9.1#0",
+   "q": "למה נקראת \"המכפלה\"?",
+   "options": [
+    "קומות או זוגות",
+    "גבעה כפולה",
+    "מחיר כפול"
+   ],
+   "en": {
+    "q": "Why is it called \"Hamachpelah\"?",
+    "o": [
+     "Stories or couples",
+     "Double hill",
+     "Double price"
+    ]
+   }
+  }
+ },
+ "kept": {}
+}

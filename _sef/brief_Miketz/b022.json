@@ -1,0 +1,209 @@
+{
+ "good": {
+  "43:7.4#1": {
+   "qid": "43:7.4#1",
+   "q": "כמה לשונות למילה \"כי\" לפי רש\"י?",
+   "options": [
+    "ארבע",
+    "שלוש",
+    "שתיים"
+   ],
+   "en": {
+    "q": "How many meanings does \"כי\" have per Rashi?",
+    "o": [
+     "Four",
+     "Three",
+     "Two"
+    ]
+   }
+  },
+  "43:8.1#0": {
+   "qid": "43:8.1#0",
+   "q": "מה נצנצה ביהודה כשאמר \"ונחיה\"?",
+   "options": [
+    "רוח הקודש",
+    "חכמה",
+    "גבורה"
+   ],
+   "en": {
+    "q": "What sparked in Yehuda when he said \"ונחיה\"?",
+    "o": [
+     "Holy spirit",
+     "Wisdom",
+     "Courage"
+    ]
+   }
+  },
+  "43:8.2#0": {
+   "qid": "43:8.2#0",
+   "q": "לפי רש\"י, תפיסת בנימין היא בגדר?",
+   "options": [
+    "ספק",
+    "ודאי",
+    "חובה"
+   ],
+   "en": {
+    "q": "Per Rashi, Binyamin's capture is classified as?",
+    "o": [
+     "Uncertain",
+     "Certain",
+     "Obligatory"
+    ]
+   }
+  },
+  "43:8.2#1": {
+   "qid": "43:8.2#1",
+   "q": "ממה ימותו אם לא ירדו למצרים?",
+   "options": [
+    "רעב",
+    "דבר",
+    "חרב"
+   ],
+   "en": {
+    "q": "From what will they die without going to Egypt?",
+    "o": [
+     "Famine",
+     "Plague",
+     "Sword"
+    ]
+   }
+  },
+  "43:8.2#2": {
+   "qid": "43:8.2#2",
+   "q": "לפי רש\"י, יהודה טוען להעדיף את ה?",
+   "options": [
+    "ודאי",
+    "ספק",
+    "קל"
+   ],
+   "en": {
+    "q": "Per Rashi, Yehuda argues to choose the?",
+    "o": [
+     "Certain",
+     "Doubtful",
+     "Minor"
+    ]
+   }
+  },
+  "43:9.1#0": {
+   "qid": "43:9.1#0",
+   "q": "\"והצגתיו\" מוסיפה שיחזירנו?",
+   "options": [
+    "חי",
+    "מיד",
+    "לבדו"
+   ],
+   "en": {
+    "q": "\"והצגתיו\" adds he'll return him?",
+    "o": [
+     "Alive",
+     "Immediately",
+     "Alone"
+    ]
+   }
+  },
+  "43:9.2#0": {
+   "qid": "43:9.2#0",
+   "q": "\"כל הימים\" לפי רש\"י היינו?",
+   "options": [
+    "לעולם הבא",
+    "כל חייו",
+    "ימי הרעב"
+   ],
+   "en": {
+    "q": "\"כל הימים\" per Rashi means?",
+    "o": [
+     "World to come",
+     "His lifetime",
+     "Famine years"
+    ]
+   }
+  },
+  "43:10.1#0": {
+   "qid": "43:10.1#0",
+   "q": "לפי רש\"י, מי גרם להתמהמהות?",
+   "options": [
+    "יעקב",
+    "יוסף",
+    "האחים"
+   ],
+   "en": {
+    "q": "Per Rashi, who caused the delay?",
+    "o": [
+     "Yaakov",
+     "Yosef",
+     "The brothers"
+    ]
+   }
+  },
+  "43:10.1#1": {
+   "qid": "43:10.1#1",
+   "q": "עם מי היו חוזרים לולא התמהמהו?",
+   "options": [
+    "שמעון",
+    "בנימין",
+    "יוסף"
+   ],
+   "en": {
+    "q": "With whom would they have returned?",
+    "o": [
+     "Shimon",
+     "Binyamin",
+     "Yosef"
+    ]
+   }
+  },
+  "43:10.1#2": {
+   "qid": "43:10.1#2",
+   "q": "מה היה נמנע מיעקב לולא ההתמהמהות?",
+   "options": [
+    "צער",
+    "רעב",
+    "בושה"
+   ],
+   "en": {
+    "q": "What would Yaakov have been spared?",
+    "o": [
+     "Grief",
+     "Hunger",
+     "Shame"
+    ]
+   }
+  },
+  "43:7.4#2": {
+   "qid": "43:7.4#2",
+   "q": "רש\"י מביא \"עד אם דברתי דברי\" להוכיח ש\"אם\" בלשון?",
+   "options": [
+    "אשר",
+    "כי",
+    "הלואי"
+   ],
+   "en": {
+    "q": "Rashi cites 'ad im dibarti' to prove 'im' means?",
+    "o": [
+     "that/which",
+     "because",
+     "if only"
+    ]
+   }
+  },
+  "43:8.1#1": {
+   "qid": "43:8.1#1",
+   "q": "\"ונחיה\" - מה נצנצה ביהודה?",
+   "options": [
+    "רוח הקודש",
+    "נבואה",
+    "תשובה"
+   ],
+   "en": {
+    "q": "'And we will live' — what stirred in Yehuda?",
+    "o": [
+     "holy spirit",
+     "prophecy",
+     "repentance"
+    ]
+   }
+  }
+ },
+ "kept": {}
+}

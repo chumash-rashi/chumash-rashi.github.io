@@ -1,0 +1,209 @@
+{
+ "good": {
+  "21:14.3#0": {
+   "qid": "21:14.3#0",
+   "q": "\"ותלך ותתע\" — לאן חזרה הגר?",
+   "options": [
+    "לגילולים",
+    "למצרים",
+    "לאברהם"
+   ],
+   "en": {
+    "q": "\"And she wandered\" — where did Hagar return?",
+    "o": [
+     "Idolatry",
+     "Egypt",
+     "Abraham"
+    ]
+   }
+  },
+  "21:15.1#0": {
+   "qid": "21:15.1#0",
+   "q": "מדוע כלו המים מהחמת?",
+   "options": [
+    "חולים",
+    "שפיכה",
+    "חום"
+   ],
+   "en": {
+    "q": "Why did the water run out?",
+    "o": [
+     "Illness",
+     "Spillage",
+     "Heat"
+    ]
+   }
+  },
+  "21:16.1#0": {
+   "qid": "21:16.1#0",
+   "q": "מה פירוש \"מנגד\"?",
+   "options": [
+    "מרחוק",
+    "מלפנים",
+    "מאחור"
+   ],
+   "en": {
+    "q": "What does \"mineged\" mean?",
+    "o": [
+     "Far away",
+     "In front",
+     "Behind"
+    ]
+   }
+  },
+  "21:16.2#0": {
+   "qid": "21:16.2#0",
+   "q": "\"כמטחוי קשת\" — כמה יריות חץ?",
+   "options": [
+    "שתיים",
+    "אחת",
+    "עשר"
+   ],
+   "en": {
+    "q": "\"Like bowshots\" — how many shots?",
+    "o": [
+     "Two",
+     "One",
+     "Ten"
+    ]
+   }
+  },
+  "21:16.2#1": {
+   "qid": "21:16.2#1",
+   "q": "הוי\"ו ב\"כמטחוי\" דומה לאיזו מילה?",
+   "options": [
+    "בחגוי",
+    "בגבורי",
+    "בעמודי"
+   ],
+   "en": {
+    "q": "The vav in \"kimtachavei\" resembles which word?",
+    "o": [
+     "Chagvei",
+     "Gibborei",
+     "Ammudei"
+    ]
+   }
+  },
+  "21:16.3#0": {
+   "qid": "21:16.3#0",
+   "q": "מדוע נאמר \"ותשב מנגד\" פעם שניה?",
+   "options": [
+    "התרחקה",
+    "התקרבה",
+    "נרדמה"
+   ],
+   "en": {
+    "q": "Why is \"sat apart\" repeated?",
+    "o": [
+     "Distanced more",
+     "Approached",
+     "Fell asleep"
+    ]
+   }
+  },
+  "21:17.1#0": {
+   "qid": "21:17.1#0",
+   "q": "נשמע קול הנער ולא הגר כי תפילת מי עדיפה?",
+   "options": [
+    "החולה",
+    "האם",
+    "הצדיק"
+   ],
+   "en": {
+    "q": "The boy's voice was heard — whose prayer is preferable?",
+    "o": [
+     "The sick",
+     "The mother",
+     "The righteous"
+    ]
+   }
+  },
+  "21:17.2#0": {
+   "qid": "21:17.2#0",
+   "q": "\"באשר הוא שם\" — נדון לפי מתי?",
+   "options": [
+    "עכשיו",
+    "העתיד",
+    "העבר"
+   ],
+   "en": {
+    "q": "\"As he is there\" — judged by when?",
+    "o": [
+     "Now",
+     "Future",
+     "Past"
+    ]
+   }
+  },
+  "21:17.2#1": {
+   "qid": "21:17.2#1",
+   "q": "בני ישמעאל הביאו לישראל נודות מלאות מה?",
+   "options": [
+    "אוויר",
+    "מים",
+    "יין"
+   ],
+   "en": {
+    "q": "Ishmaelites brought Israel sacks full of what?",
+    "o": [
+     "Air",
+     "Water",
+     "Wine"
+    ]
+   }
+  },
+  "21:20.1#0": {
+   "qid": "21:20.1#0",
+   "q": "מה עושה \"רבה קשת\"?",
+   "options": [
+    "יורה חצים",
+    "מוכר קשתות",
+    "רועה צאן"
+   ],
+   "en": {
+    "q": "What does a \"roveh keshet\" do?",
+    "o": [
+     "Shoots arrows",
+     "Sells bows",
+     "Shepherds flocks"
+    ]
+   }
+  },
+  "21:20.2#0": {
+   "qid": "21:20.2#0",
+   "q": "השי\"ן ב\"קשת\" דגושה כי זה שם של מה?",
+   "options": [
+    "אומנות",
+    "כלי",
+    "מקום"
+   ],
+   "en": {
+    "q": "The shin in \"kashat\" is stressed because it's a name of what?",
+    "o": [
+     "Profession",
+     "Weapon",
+     "Place"
+    ]
+   }
+  },
+  "21:20.2#1": {
+   "qid": "21:20.2#1",
+   "q": "במה עסק ישמעאל במדבר?",
+   "options": [
+    "ליסטות",
+    "ציד",
+    "מסחר"
+   ],
+   "en": {
+    "q": "What did Ishmael do in the desert?",
+    "o": [
+     "Robbery",
+     "Hunting",
+     "Trade"
+    ]
+   }
+  }
+ },
+ "kept": {}
+}

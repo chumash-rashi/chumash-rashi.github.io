@@ -1,0 +1,209 @@
+{
+ "good": {
+  "20:18.1#0": {
+   "qid": "20:18.1#0",
+   "q": "מה פירוש \"רחם\" לפי רש\"י?",
+   "options": [
+    "פתח",
+    "רחם",
+    "בית"
+   ],
+   "en": {
+    "q": "What does \"womb\" mean according to Rashi?",
+    "o": [
+     "Opening",
+     "Womb",
+     "House"
+    ]
+   }
+  },
+  "20:18.2#0": {
+   "qid": "20:18.2#0",
+   "q": "\"על דבר שרה\" - על פי מה?",
+   "options": [
+    "דיבורה",
+    "חטיפתה",
+    "שתיקתה"
+   ],
+   "en": {
+    "q": "\"On account of Sarah\" - by what?",
+    "o": [
+     "Her speech",
+     "Her abduction",
+     "Her silence"
+    ]
+   }
+  },
+  "21:1.1#0": {
+   "qid": "21:1.1#0",
+   "q": "מה לומדים מסמיכות פקידת שרה לתפילת אברהם?",
+   "options": [
+    "נענה תחילה",
+    "מתכפר עוונו",
+    "מתבטל עונשו"
+   ],
+   "en": {
+    "q": "What is learned from juxtaposition of Sarah's remembrance to Abraham's prayer?",
+    "o": [
+     "Answered first",
+     "Atoned",
+     "Punishment canceled"
+    ]
+   }
+  },
+  "21:1.2#0": {
+   "qid": "21:1.2#0",
+   "q": "\"כאשר אמר\" מתייחס למה?",
+   "options": [
+    "הריון",
+    "לידה",
+    "מילה"
+   ],
+   "en": {
+    "q": "\"As He said\" refers to what?",
+    "o": [
+     "Pregnancy",
+     "Birth",
+     "Circumcision"
+    ]
+   }
+  },
+  "21:1.3#0": {
+   "qid": "21:1.3#0",
+   "q": "\"כאשר דבר\" מתייחס למה?",
+   "options": [
+    "לידה",
+    "הריון",
+    "שם"
+   ],
+   "en": {
+    "q": "\"As He spoke\" refers to what?",
+    "o": [
+     "Birth",
+     "Pregnancy",
+     "Name"
+    ]
+   }
+  },
+  "21:1.3#1": {
+   "qid": "21:1.3#1",
+   "q": "היכן נאמר ה\"דיבור\" של \"כאשר דבר\"?",
+   "options": [
+    "ברית הבתרים",
+    "אוהל אברהם",
+    "ברית המילה"
+   ],
+   "en": {
+    "q": "Where was the \"speech\" of \"as He spoke\" said?",
+    "o": [
+     "Covenant of Parts",
+     "Abraham's tent",
+     "Covenant of circumcision"
+    ]
+   }
+  },
+  "21:1.4#0": {
+   "qid": "21:1.4#0",
+   "q": "\"כאשר דבר\" - אל מי דיבר ה'?",
+   "options": [
+    "אברהם",
+    "שרה",
+    "המלאכים"
+   ],
+   "en": {
+    "q": "\"As He spoke\" - to whom did God speak?",
+    "o": [
+     "Abraham",
+     "Sarah",
+     "The angels"
+    ]
+   }
+  },
+  "21:2.1#0": {
+   "qid": "21:2.1#0",
+   "q": "כיצד קבע ה' את מועד הלידה?",
+   "options": [
+    "שריטה בכותל",
+    "חג הפסח",
+    "ברית המילה"
+   ],
+   "en": {
+    "q": "How did God set the time of birth?",
+    "o": [
+     "Scratch on wall",
+     "Passover festival",
+     "Circumcision covenant"
+    ]
+   }
+  },
+  "21:2.2#0": {
+   "qid": "21:2.2#0",
+   "q": "מה מלמדת המילה \"לזקניו\"?",
+   "options": [
+    "דמה לאברהם",
+    "נולד בזקנה",
+    "חכם כזקן"
+   ],
+   "en": {
+    "q": "What does \"in his old age\" teach?",
+    "o": [
+     "Resembled Abraham",
+     "Born in old age",
+     "Wise as elder"
+    ]
+   }
+  },
+  "21:6.1#0": {
+   "qid": "21:6.1#0",
+   "q": "מה פירוש \"יצחק לי\" לפי רש\"י?",
+   "options": [
+    "ישמח",
+    "ילעג",
+    "יקרא"
+   ],
+   "en": {
+    "q": "What does \"will laugh for me\" mean per Rashi?",
+    "o": [
+     "Rejoice",
+     "Mock",
+     "Call"
+    ]
+   }
+  },
+  "21:6.1#1": {
+   "qid": "21:6.1#1",
+   "q": "לפי המדרש, מה קרה עם לידת יצחק?",
+   "options": [
+    "עקרות וחולים נושעו",
+    "המשיך דרך אברהם",
+    "אבימלך נרפא"
+   ],
+   "en": {
+    "q": "Per Midrash, what happened with Isaac's birth?",
+    "o": [
+     "Barren and sick saved",
+     "Continued Abraham's path",
+     "Abimelech healed"
+    ]
+   }
+  },
+  "21:7.1#0": {
+   "qid": "21:7.1#0",
+   "q": "מה כוונת \"מי מלל לאברהם\"?",
+   "options": [
+    "שבח לה'",
+    "תמיהה",
+    "תלונה"
+   ],
+   "en": {
+    "q": "What does \"who would have said to Abraham\" mean?",
+    "o": [
+     "Praise of God",
+     "Wonder",
+     "Complaint"
+    ]
+   }
+  }
+ },
+ "kept": {}
+}

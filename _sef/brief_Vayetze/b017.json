@@ -1,0 +1,209 @@
+{
+ "good": {
+  "31:42.2#0": {
+   "qid": "31:42.2#0",
+   "q": "\"ויוכח\" – תוכחה או הוכחה?",
+   "options": [
+    "תוכחה",
+    "הוכחה",
+    "עדות"
+   ],
+   "en": {
+    "q": "\"vayokhach\" – rebuke or proof?",
+    "o": [
+     "Rebuke",
+     "Proof",
+     "Testimony"
+    ]
+   }
+  },
+  "31:43.1#0": {
+   "qid": "31:43.1#0",
+   "q": "מה כוונת לבן ב\"מה אעשה לאלה\"?",
+   "options": [
+    "להרע",
+    "לתת מתנה",
+    "להחזיר"
+   ],
+   "en": {
+    "q": "What did Lavan mean by 'what can I do to these'?",
+    "o": [
+     "To harm",
+     "To give a gift",
+     "To take back"
+    ]
+   }
+  },
+  "31:44.1#0": {
+   "qid": "31:44.1#0",
+   "q": "מיהו \"והיה לעד\" לפי רש\"י?",
+   "options": [
+    "הקב\"ה",
+    "הגל",
+    "יעקב"
+   ],
+   "en": {
+    "q": "Who is the witness in 'and it shall be a witness'?",
+    "o": [
+     "God",
+     "The stone heap",
+     "Jacob"
+    ]
+   }
+  },
+  "31:46.1#0": {
+   "qid": "31:46.1#0",
+   "q": "מי הם \"אחיו\" של יעקב?",
+   "options": [
+    "בניו",
+    "עשו ובניו",
+    "אנשי לבן"
+   ],
+   "en": {
+    "q": "Who are Jacob's 'brothers'?",
+    "o": [
+     "His sons",
+     "Esau and sons",
+     "Lavan's men"
+    ]
+   }
+  },
+  "31:47.1#0": {
+   "qid": "31:47.1#0",
+   "q": "מהו \"יגר שהדותא\"?",
+   "options": [
+    "תרגום גלעד",
+    "מקום סמוך",
+    "שם אליל"
+   ],
+   "en": {
+    "q": "What is 'Yegar Sahaduta'?",
+    "o": [
+     "Aramaic for Gal'ed",
+     "A nearby place",
+     "An idol's name"
+    ]
+   }
+  },
+  "31:47.2#0": {
+   "qid": "31:47.2#0",
+   "q": "מה פירוש ״גלעד״?",
+   "options": [
+    "גל עד",
+    "הר גבוה",
+    "מקום מעיינות"
+   ],
+   "en": {
+    "q": "What does 'Gal'ed' mean?",
+    "o": [
+     "Witness heap",
+     "High mountain",
+     "Place of springs"
+    ]
+   }
+  },
+  "31:50.2#0": {
+   "qid": "31:50.2#0",
+   "q": "מהו \"תענה את בנתי\" לפי רש\"י?",
+   "options": [
+    "מניעת תשמיש",
+    "עבודה קשה",
+    "מניעת מזון"
+   ],
+   "en": {
+    "q": "What affliction did Lavan fear per Rashi?",
+    "o": [
+     "Withholding intimacy",
+     "Hard labor",
+     "Withholding food"
+    ]
+   }
+  },
+  "31:51.1#0": {
+   "qid": "31:51.1#0",
+   "q": "מה פירוש \"יריתי\" לפי רש\"י?",
+   "options": [
+    "השלכתי",
+    "הוריתי",
+    "יראתי"
+   ],
+   "en": {
+    "q": "What does 'yariti' mean per Rashi?",
+    "o": [
+     "Cast/threw",
+     "Taught",
+     "Feared"
+    ]
+   }
+  },
+  "31:52.1#0": {
+   "qid": "31:52.1#0",
+   "q": "מה משמעות \"אם\" ב\"אם אני לא אעבר\"?",
+   "options": [
+    "אשר",
+    "תנאי",
+    "שאלה"
+   ],
+   "en": {
+    "q": "What does 'im' mean in 'if I will not pass'?",
+    "o": [
+     "That (asher)",
+     "Conditional if",
+     "A question"
+    ]
+   }
+  },
+  "31:49.1#0": {
+   "qid": "31:49.1#0",
+   "q": "למה נקרא המקום \"מצפה\"?",
+   "options": [
+    "אמרו \"יצף ה'\"",
+    "נראה משם למרחוק",
+    "בנו שם מגדל"
+   ],
+   "en": {
+    "q": "Why is the place called 'Mitzpah'?",
+    "o": [
+     "They said 'God watch'",
+     "Visible from afar",
+     "Built a tower there"
+    ]
+   }
+  },
+  "31:49.2#0": {
+   "qid": "31:49.2#0",
+   "q": "\"כי נסתר\" פירושו לא נראה איש את?",
+   "options": [
+    "רעהו",
+    "אויבו",
+    "אחיו"
+   ],
+   "en": {
+    "q": "'Ki nistar' means not seeing one's?",
+    "o": [
+     "Fellow",
+     "Enemy",
+     "Brother"
+    ]
+   }
+  },
+  "31:50.1#0": {
+   "qid": "31:50.1#0",
+   "q": "\"בנתי\" פעמיים כולל גם?",
+   "options": [
+    "בלהה וזלפה",
+    "רחל בלבד",
+    "נכדותיו"
+   ],
+   "en": {
+    "q": "'My daughters' twice includes also?",
+    "o": [
+     "Bilhah and Zilpah",
+     "Rachel only",
+     "Granddaughters"
+    ]
+   }
+  }
+ },
+ "kept": {}
+}

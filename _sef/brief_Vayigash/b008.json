@@ -1,0 +1,209 @@
+{
+ "good": {
+  "47:21.1#0": {
+   "qid": "47:21.1#0",
+   "q": "מדוע העביר יוסף את העם מעיר לעיר?",
+   "options": [
+    "להסיר חרפה",
+    "לחלק קרקעות",
+    "לרכז אוכלוסייה"
+   ],
+   "en": {
+    "q": "Why did Joseph move the people between cities?",
+    "o": [
+     "Remove disgrace",
+     "Distribute land",
+     "Concentrate population"
+    ]
+   }
+  },
+  "47:21.1#1": {
+   "qid": "47:21.1#1",
+   "q": "מדוע הכתוב מספר על העברת העם?",
+   "options": [
+    "לשבח יוסף",
+    "לתאר הרעב",
+    "לפרט חוקים"
+   ],
+   "en": {
+    "q": "Why does the Torah mention moving the people?",
+    "o": [
+     "Praise Joseph",
+     "Describe famine",
+     "Detail laws"
+    ]
+   }
+  },
+  "47:21.2#0": {
+   "qid": "47:21.2#0",
+   "q": "מה היקף העברת התושבים?",
+   "options": [
+    "כל מצרים",
+    "הגבול בלבד",
+    "המרכז בלבד"
+   ],
+   "en": {
+    "q": "What was the scope of relocating residents?",
+    "o": [
+     "All Egypt",
+     "Border only",
+     "Center only"
+    ]
+   }
+  },
+  "47:22.1#0": {
+   "qid": "47:22.1#0",
+   "q": "מה פירוש \"הכהנים\" בפסוק?",
+   "options": [
+    "כומרים",
+    "שרים",
+    "בכורות"
+   ],
+   "en": {
+    "q": "What does \"the priests\" mean here?",
+    "o": [
+     "Idolatrous priests",
+     "Ministers",
+     "Firstborns"
+    ]
+   }
+  },
+  "47:22.2#0": {
+   "qid": "47:22.2#0",
+   "q": "מהו ה\"חק\" שהיה לכהנים?",
+   "options": [
+    "לחם יומי",
+    "פטור ממס",
+    "קרקע מיוחדת"
+   ],
+   "en": {
+    "q": "What was the priests' \"allotment\"?",
+    "o": [
+     "Daily bread",
+     "Tax exemption",
+     "Special land"
+    ]
+   }
+  },
+  "47:23.1#0": {
+   "qid": "47:23.1#0",
+   "q": "מהי המילה \"הא\" לפי רש\"י?",
+   "options": [
+    "הנה",
+    "קחו",
+    "האם"
+   ],
+   "en": {
+    "q": "What does \"ha\" mean according to Rashi?",
+    "o": [
+     "Behold",
+     "Take",
+     "Whether"
+    ]
+   }
+  },
+  "47:24.1#0": {
+   "qid": "47:24.1#0",
+   "q": "\"לזרע השדה\" — לכמה שנים?",
+   "options": [
+    "כל שנה",
+    "שנה ראשונה",
+    "שבע שנים"
+   ],
+   "en": {
+    "q": "\"For field seed\" — for how many years?",
+    "o": [
+     "Every year",
+     "First year",
+     "Seven years"
+    ]
+   }
+  },
+  "47:24.2#0": {
+   "qid": "47:24.2#0",
+   "q": "מי הם \"אשר בבתיכם\"?",
+   "options": [
+    "עבדים ושפחות",
+    "בני משפחה",
+    "אורחים"
+   ],
+   "en": {
+    "q": "Who are \"those in your homes\"?",
+    "o": [
+     "Slaves and maids",
+     "Family members",
+     "Guests"
+    ]
+   }
+  },
+  "47:24.3#0": {
+   "qid": "47:24.3#0",
+   "q": "מהם \"טפכם\"?",
+   "options": [
+    "בנים קטנים",
+    "כלל המשפחה",
+    "עבדים ושפחות"
+   ],
+   "en": {
+    "q": "What are \"your little ones\"?",
+    "o": [
+     "Small children",
+     "Whole family",
+     "Slaves and maids"
+    ]
+   }
+  },
+  "47:25.1#0": {
+   "qid": "47:25.1#0",
+   "q": "מה ביקשו באמרם \"נמצאחן\"?",
+   "options": [
+    "שיעשה כדבריו",
+    "שיפטרם ממס",
+    "שיחזיר אדמתם"
+   ],
+   "en": {
+    "q": "What did they request saying \"find favor\"?",
+    "o": [
+     "Do as he said",
+     "Exempt from tax",
+     "Return their land"
+    ]
+   }
+  },
+  "47:25.2#0": {
+   "qid": "47:25.2#0",
+   "q": "מהי \"עבדות\" לפרעה כאן?",
+   "options": [
+    "מס שנתי",
+    "עבודת כפייה",
+    "עיבוד שדותיו"
+   ],
+   "en": {
+    "q": "What is \"servitude\" to Pharaoh here?",
+    "o": [
+     "Annual tax",
+     "Forced labor",
+     "Tilling his fields"
+    ]
+   }
+  },
+  "47:26.1#0": {
+   "qid": "47:26.1#0",
+   "q": "מה פירוש \"לחק\"?",
+   "options": [
+    "שלא יעבר",
+    "זמני",
+    "מנהג"
+   ],
+   "en": {
+    "q": "What does \"as a statute\" mean?",
+    "o": [
+     "Not to be violated",
+     "Temporary",
+     "Custom"
+    ]
+   }
+  }
+ },
+ "kept": {}
+}

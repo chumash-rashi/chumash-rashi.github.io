@@ -1,0 +1,209 @@
+{
+ "good": {
+  "42:35.1#0": {
+   "qid": "42:35.1#0",
+   "q": "מה פירוש \"צרור\" בפסוק?",
+   "options": [
+    "קשר",
+    "שק",
+    "ערימה"
+   ],
+   "en": {
+    "q": "What does \"tzror\" mean?",
+    "o": [
+     "Tied",
+     "Sack",
+     "Pile"
+    ]
+   }
+  },
+  "42:36.1#0": {
+   "qid": "42:36.1#0",
+   "q": "במה חשד יעקב את האחים לגבי שמעון?",
+   "options": [
+    "הרגוהו או מכרוהו",
+    "נשאר מרצונו",
+    "התרשלו בשחרורו"
+   ],
+   "en": {
+    "q": "What did Jacob suspect about Shimon?",
+    "o": [
+     "Killed or sold him",
+     "Stayed willingly",
+     "Neglected his release"
+    ]
+   }
+  },
+  "42:36.2#0": {
+   "qid": "42:36.2#0",
+   "q": "מי נקרא \"שכול\" לפי רש״י?",
+   "options": [
+    "מי שבניו אבודים",
+    "מי שבניו מתו",
+    "מי שנפרד מבניו"
+   ],
+   "en": {
+    "q": "Who is called \"bereaved\" per Rashi?",
+    "o": [
+     "One whose sons are lost",
+     "One whose sons died",
+     "One separated from sons"
+    ]
+   }
+  },
+  "42:38.1#1": {
+   "qid": "42:38.1#1",
+   "q": "כיצד כינה יעקב את ראובן?",
+   "options": [
+    "בכור שוטה",
+    "בכור פזיז",
+    "בכור רשע"
+   ],
+   "en": {
+    "q": "How did Jacob call Reuben?",
+    "o": [
+     "Foolish firstborn",
+     "Reckless firstborn",
+     "Wicked firstborn"
+    ]
+   }
+  },
+  "42:38.1#2": {
+   "qid": "42:38.1#2",
+   "q": "מהו מקור דברי יעקב על ראובן?",
+   "options": [
+    "בראשית רבה",
+    "תנחומא",
+    "פרקי דרבי אליעזר"
+   ],
+   "en": {
+    "q": "What is the source for Jacob's words about Reuben?",
+    "o": [
+     "Bereishit Rabbah",
+     "Tanchuma",
+     "Pirkei D'Rabbi Eliezer"
+    ]
+   }
+  },
+  "43:2.1#0": {
+   "qid": "43:2.1#0",
+   "q": "מי אמר להמתין עד שתכלה הפת?",
+   "options": [
+    "יהודה",
+    "יעקב",
+    "ראובן"
+   ],
+   "en": {
+    "q": "Who said to wait until the bread runs out?",
+    "o": [
+     "Judah",
+     "Jacob",
+     "Reuben"
+    ]
+   }
+  },
+  "43:2.2#0": {
+   "qid": "43:2.2#0",
+   "q": "מה פירוש \"כד ספיקו\"?",
+   "options": [
+    "שתו די צורכם",
+    "הדבר תם לגמרי",
+    "הפסיקו מרצונם"
+   ],
+   "en": {
+    "q": "What does \"kad sefiku\" mean?",
+    "o": [
+     "Drank their fill",
+     "Completely finished",
+     "Stopped willingly"
+    ]
+   }
+  },
+  "43:2.2#1": {
+   "qid": "43:2.2#1",
+   "q": "התרגום הנכון ל\"כאשר כלו לאכל\"?",
+   "options": [
+    "כד שציאו",
+    "כד ספיקו",
+    "כד גמרו"
+   ],
+   "en": {
+    "q": "Correct translation of \"ka'asher kilu le'ekhol\"?",
+    "o": [
+     "Kad shetzio",
+     "Kad sefiku",
+     "Kad gamru"
+    ]
+   }
+  },
+  "43:2.2#2": {
+   "qid": "43:2.2#2",
+   "q": "היכן התרגום \"כד ספיקו\" נכון?",
+   "options": [
+    "כלו הגמלים לשתות",
+    "כלה לדבר אתו",
+    "כלו ימי המשתה"
+   ],
+   "en": {
+    "q": "Where is \"kad sefiku\" correct?",
+    "o": [
+     "Camels finished drinking",
+     "Finished speaking",
+     "Feast days ended"
+    ]
+   }
+  },
+  "43:2.2#3": {
+   "qid": "43:2.2#3",
+   "q": "מה פירוש \"כאשר כלו לאכל\"?",
+   "options": [
+    "תם האוכל",
+    "אכלו די צורכם",
+    "סיימו סעודתם"
+   ],
+   "en": {
+    "q": "What does \"ka'asher kilu le'ekhol\" mean?",
+    "o": [
+     "Food ran out",
+     "Ate their fill",
+     "Finished their meal"
+    ]
+   }
+  },
+  "43:2.2#4": {
+   "qid": "43:2.2#4",
+   "q": "המתרגם \"כאשר כלו לאכל\" כ\"כד ספיקו\" הוא:",
+   "options": [
+    "טועה",
+    "צודק",
+    "מדייק"
+   ],
+   "en": {
+    "q": "One who translates \"kilu le'ekhol\" as \"kad sefiku\" is:",
+    "o": [
+     "Wrong",
+     "Right",
+     "Precise"
+    ]
+   }
+  },
+  "42:38.1#0": {
+   "qid": "42:38.1#0",
+   "q": "מה אמר יעקב על הצעת ראובן?",
+   "options": [
+    "בכור שוטה",
+    "נאמן מדי",
+    "צעיר מדי"
+   ],
+   "en": {
+    "q": "What did Jacob say about Reuben's offer?",
+    "o": [
+     "Foolish firstborn",
+     "Too loyal",
+     "Too young"
+    ]
+   }
+  }
+ },
+ "kept": {}
+}

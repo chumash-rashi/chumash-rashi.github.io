@@ -1,0 +1,209 @@
+{
+ "good": {
+  "19:2.3#0": {
+   "qid": "19:2.3#0",
+   "q": "לוט הקדים \"ולינו\" ל\"ורחצו\" כדי שייראו כאילו",
+   "options": [
+    "הגיעו עכשיו",
+    "הגיעו מרחוק",
+    "הוזמנו מראש"
+   ],
+   "en": {
+    "q": "Lot put 'lodge' before 'wash' so they'd seem as if they",
+    "o": [
+     "just arrived",
+     "came from afar",
+     "were pre-invited"
+    ]
+   }
+  },
+  "19:2.4#0": {
+   "qid": "19:2.4#0",
+   "q": "המלאכים סירבו ללוט ולא לאברהם כי מסרבים ל...",
+   "options": [
+    "קטן",
+    "רשע",
+    "עני"
+   ],
+   "en": {
+    "q": "Angels refused Lot but not Abraham because one refuses a...",
+    "o": [
+     "lesser person",
+     "wicked person",
+     "poor person"
+    ]
+   }
+  },
+  "19:2.5#0": {
+   "qid": "19:2.5#0",
+   "q": "מה פירוש \"כי\" ב\"כי ברחוב נלין\"?",
+   "options": [
+    "אלא",
+    "משום",
+    "כאשר"
+   ],
+   "en": {
+    "q": "What does \"ki\" mean in \"ki in the street we'll lodge\"?",
+    "o": [
+     "but rather",
+     "because",
+     "when"
+    ]
+   }
+  },
+  "19:3.1#0": {
+   "qid": "19:3.1#0",
+   "q": "\"ויסרו אליו\" פירושו שהמלאכים",
+   "options": [
+    "עקמו דרכם",
+    "שינו דעתם",
+    "עזבו העיר"
+   ],
+   "en": {
+    "q": "\"Vayasuru elav\" means the angels",
+    "o": [
+     "detoured his way",
+     "changed mind",
+     "left the city"
+    ]
+   }
+  },
+  "19:3.2#0": {
+   "qid": "19:3.2#0",
+   "q": "לוט אפה מצות כי היה חג",
+   "options": [
+    "הפסח",
+    "הסוכות",
+    "השבועות"
+   ],
+   "en": {
+    "q": "Lot baked matzot because it was",
+    "o": [
+     "Passover",
+     "Sukkot",
+     "Shavuot"
+    ]
+   }
+  },
+  "19:4.1#0": {
+   "qid": "19:4.1#0",
+   "q": "לפי המדרש, מה אמר לוט למלאכים על אנשי העיר?",
+   "options": [
+    "רובם רשעים",
+    "כולם צדיקים",
+    "מעטים הם"
+   ],
+   "en": {
+    "q": "Per the Midrash, what did Lot tell the angels about the townspeople?",
+    "o": [
+     "mostly wicked",
+     "all righteous",
+     "few in number"
+    ]
+   }
+  },
+  "19:4.1#1": {
+   "qid": "19:4.1#1",
+   "q": "לפי הפשט, \"אנשי סדם\" מודגש כי היו",
+   "options": [
+    "רשעים",
+    "מפורסמים",
+    "עשירים"
+   ],
+   "en": {
+    "q": "Per pshat, \"men of Sodom\" is stressed because they were",
+    "o": [
+     "wicked",
+     "famous",
+     "wealthy"
+    ]
+   }
+  },
+  "19:4.2#0": {
+   "qid": "19:4.2#0",
+   "q": "\"כל העם מקצה\" מלמד שלא היה ביניהם",
+   "options": [
+    "צדיק",
+    "חכם",
+    "נביא"
+   ],
+   "en": {
+    "q": "\"All the people from every quarter\" teaches there wasn't among them a",
+    "o": [
+     "righteous person",
+     "wise person",
+     "prophet"
+    ]
+   }
+  },
+  "19:5.1#0": {
+   "qid": "19:5.1#0",
+   "q": "מה רצו אנשי סדום ב\"ונדעה אתם\"?",
+   "options": [
+    "משכב זכר",
+    "סחורה",
+    "מלחמה"
+   ],
+   "en": {
+    "q": "What did the Sodomites want by \"and we will know them\"?",
+    "o": [
+     "homosexual act",
+     "commerce",
+     "war"
+    ]
+   }
+  },
+  "19:8.1#0": {
+   "qid": "19:8.1#0",
+   "q": "מה פירוש \"האל\" בפסוק?",
+   "options": [
+    "האלה",
+    "האלוהים",
+    "החזקים"
+   ],
+   "en": {
+    "q": "What does \"ha'el\" mean in the verse?",
+    "o": [
+     "these",
+     "God",
+     "the strong"
+    ]
+   }
+  },
+  "19:8.2#0": {
+   "qid": "19:8.2#0",
+   "q": "\"בצל קרתי\" פירושו בצל",
+   "options": [
+    "קורתי",
+    "חומתי",
+    "עירי"
+   ],
+   "en": {
+    "q": "\"In the shadow of my kerati\" means under my",
+    "o": [
+     "roof-beam",
+     "wall",
+     "city"
+    ]
+   }
+  },
+  "19:9.1#0": {
+   "qid": "19:9.1#0",
+   "q": "מה פירוש \"גש הלאה\"?",
+   "options": [
+    "התרחק",
+    "התקרב",
+    "ברח"
+   ],
+   "en": {
+    "q": "What does \"gesh hal'ah\" mean?",
+    "o": [
+     "move away",
+     "come closer",
+     "flee"
+    ]
+   }
+  }
+ },
+ "kept": {}
+}

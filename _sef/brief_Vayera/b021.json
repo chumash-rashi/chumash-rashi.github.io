@@ -1,0 +1,209 @@
+{
+ "good": {
+  "22:3.3#0": {
+   "qid": "22:3.3#0",
+   "q": "כמה מלווים צריך אדם חשוב לדרך?",
+   "options": [
+    "שניים",
+    "שלושה",
+    "ארבעה"
+   ],
+   "en": {
+    "q": "How many companions does an important person need for travel?",
+    "o": [
+     "Two",
+     "Three",
+     "Four"
+    ]
+   }
+  },
+  "22:3.4#0": {
+   "qid": "22:3.4#0",
+   "q": "מה פירוש \"ויבקע\" עצי עולה?",
+   "options": [
+    "פילח",
+    "אסף",
+    "קשר"
+   ],
+   "en": {
+    "q": "What does \"vayevaka\" mean regarding the wood?",
+    "o": [
+     "Split",
+     "Gathered",
+     "Tied"
+    ]
+   }
+  },
+  "22:4.1#0": {
+   "qid": "22:4.1#0",
+   "q": "למה לא הראה ה' את המקום מיד?",
+   "options": [
+    "טענת טירוף",
+    "מרחק הדרך",
+    "הכנת יצחק"
+   ],
+   "en": {
+    "q": "Why didn't God show the place immediately?",
+    "o": [
+     "Claim of confusion",
+     "Distance of journey",
+     "Yitzchak's preparation"
+    ]
+   }
+  },
+  "22:4.2#0": {
+   "qid": "22:4.2#0",
+   "q": "מה ראה אברהם על ההר מרחוק?",
+   "options": [
+    "ענן",
+    "מזבח",
+    "מלאך"
+   ],
+   "en": {
+    "q": "What did Avraham see on the mountain from afar?",
+    "o": [
+     "Cloud",
+     "Altar",
+     "Angel"
+    ]
+   }
+  },
+  "22:5.1#0": {
+   "qid": "22:5.1#0",
+   "q": "מה פירוש \"עד כה\" בפשט?",
+   "options": [
+    "מרחק קצר",
+    "עד הלילה",
+    "סוף הדרך"
+   ],
+   "en": {
+    "q": "What does \"ad koh\" mean in the plain sense?",
+    "o": [
+     "Short distance",
+     "Until nightfall",
+     "End of road"
+    ]
+   }
+  },
+  "22:5.1#1": {
+   "qid": "22:5.1#1",
+   "q": "\"כה\" במדרש רומז להבטחת מה?",
+   "options": [
+    "זרעו",
+    "ארצו",
+    "שמו"
+   ],
+   "en": {
+    "q": "\"Koh\" in the Midrash alludes to a promise about what?",
+    "o": [
+     "His offspring",
+     "His land",
+     "His name"
+    ]
+   }
+  },
+  "22:5.2#0": {
+   "qid": "22:5.2#0",
+   "q": "למה אמר אברהם \"ונשובה\" ברבים?",
+   "options": [
+    "נתנבא",
+    "הרגיע",
+    "טעה"
+   ],
+   "en": {
+    "q": "Why did Avraham say \"we will return\" in plural?",
+    "o": [
+     "Prophesied",
+     "Reassured",
+     "Erred"
+    ]
+   }
+  },
+  "22:6.1#0": {
+   "qid": "22:6.1#0",
+   "q": "\"מאכלת\" נקראה כך כי היא מה לבשר?",
+   "options": [
+    "אוכלת",
+    "מבשלת",
+    "מנקה"
+   ],
+   "en": {
+    "q": "\"Ma'akhelet\" is so called because it does what to flesh?",
+    "o": [
+     "Consumes",
+     "Cooks",
+     "Cleans"
+    ]
+   }
+  },
+  "22:6.1#1": {
+   "qid": "22:6.1#1",
+   "q": "לפי דבר אחר, מי אוכלים שכר \"מאכלת\"?",
+   "options": [
+    "ישראל",
+    "המלאכים",
+    "האבות"
+   ],
+   "en": {
+    "q": "Per the alternate explanation, who eats the reward of the ma'akhelet?",
+    "o": [
+     "Israel",
+     "The angels",
+     "The patriarchs"
+    ]
+   }
+  },
+  "22:6.2#0": {
+   "qid": "22:6.2#0",
+   "q": "\"וילכו שניהם יחדו\" - אברהם הלך כיצחק ב...?",
+   "options": [
+    "רצון ושמחה",
+    "פחד ודאגה",
+    "שתיקה וצער"
+   ],
+   "en": {
+    "q": "\"They walked together\" - Avraham walked like Yitzchak with...?",
+    "o": [
+     "Willingness and joy",
+     "Fear and worry",
+     "Silence and grief"
+    ]
+   }
+  },
+  "22:8.1#0": {
+   "qid": "22:8.1#0",
+   "q": "לפי אברהם, אם אין שה מי העולה?",
+   "options": [
+    "בני",
+    "איל",
+    "שור"
+   ],
+   "en": {
+    "q": "According to Avraham, if there's no lamb, who is the offering?",
+    "o": [
+     "My son",
+     "A ram",
+     "An ox"
+    ]
+   }
+  },
+  "22:8.2#0": {
+   "qid": "22:8.2#0",
+   "q": "\"שניהם יחדו\" השני מלמד שהלכו ב...?",
+   "options": [
+    "לב שווה",
+    "שתיקה גמורה",
+    "צעדים מהירים"
+   ],
+   "en": {
+    "q": "The second \"both together\" teaches they walked with...?",
+    "o": [
+     "Equal heart",
+     "Complete silence",
+     "Quick steps"
+    ]
+   }
+  }
+ },
+ "kept": {}
+}

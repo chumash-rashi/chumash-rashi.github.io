@@ -1,0 +1,209 @@
+{
+ "good": {
+  "24:20.1#0": {
+   "qid": "24:20.1#0",
+   "q": "מה פרוש \"ותער\" לפי רש\"י?",
+   "options": [
+    "שפיכה",
+    "מהירות",
+    "עירבוב"
+   ],
+   "en": {
+    "q": "What does \"vatear\" mean per Rashi?",
+    "o": [
+     "Pouring",
+     "Speed",
+     "Mixing"
+    ]
+   }
+  },
+  "24:20.2#0": {
+   "qid": "24:20.2#0",
+   "q": "מהי שקת לפי רש\"י?",
+   "options": [
+    "אבן חלולה",
+    "דלי עור",
+    "אבוס עץ"
+   ],
+   "en": {
+    "q": "What is a \"shoket\" per Rashi?",
+    "o": [
+     "Hollow stone",
+     "Leather bucket",
+     "Wooden trough"
+    ]
+   }
+  },
+  "24:21.1#0": {
+   "qid": "24:21.1#0",
+   "q": "\"משתאה\" מאיזה לשון?",
+   "options": [
+    "שממה",
+    "שמחה",
+    "חשד"
+   ],
+   "en": {
+    "q": "\"Mishtaeh\" derives from what root?",
+    "o": [
+     "Desolation",
+     "Joy",
+     "Suspicion"
+    ]
+   }
+  },
+  "24:21.3#0": {
+   "qid": "24:21.3#0",
+   "q": "מה פרוש הלמ\"ד ב\"לה\"?",
+   "options": [
+    "על אודותיה",
+    "בשבילה",
+    "אליה"
+   ],
+   "en": {
+    "q": "What does the lamed in \"lah\" mean?",
+    "o": [
+     "About her",
+     "For her sake",
+     "Toward her"
+    ]
+   }
+  },
+  "24:22.1#0": {
+   "qid": "24:22.1#0",
+   "q": "הנזם במשקל בקע רומז למה?",
+   "options": [
+    "מחצית השקל",
+    "חצי מנת המן",
+    "חצי נשמה"
+   ],
+   "en": {
+    "q": "The beka-weight ring alludes to what?",
+    "o": [
+     "Half-shekel",
+     "Half portion of manna",
+     "Half a soul"
+    ]
+   }
+  },
+  "24:22.2#0": {
+   "qid": "24:22.2#0",
+   "q": "שני הצמידים רומזים למה?",
+   "options": [
+    "לוחות הברית",
+    "שתי בריתות",
+    "רחל ולאה"
+   ],
+   "en": {
+    "q": "The two bracelets allude to what?",
+    "o": [
+     "Tablets of covenant",
+     "Two covenants",
+     "Rachel and Leah"
+    ]
+   }
+  },
+  "24:22.3#0": {
+   "qid": "24:22.3#0",
+   "q": "עשרה זהב משקלם רומז למה?",
+   "options": [
+    "עשרת הדברות",
+    "עשרה דורות",
+    "עשרה נסיונות"
+   ],
+   "en": {
+    "q": "Ten gold weight alludes to what?",
+    "o": [
+     "Ten Commandments",
+     "Ten generations",
+     "Ten trials"
+    ]
+   }
+  },
+  "24:23.1#0": {
+   "qid": "24:23.1#0",
+   "q": "מדוע נתן מתנות לפני ששאל מי היא?",
+   "options": [
+    "בטח בזכות אברהם",
+    "שכח מרב התרגשות",
+    "כך היה המנהג"
+   ],
+   "en": {
+    "q": "Why give gifts before asking her identity?",
+    "o": [
+     "Trusted Abraham's merit",
+     "Forgot from excitement",
+     "It was custom"
+    ]
+   }
+  },
+  "24:25.1#0": {
+   "qid": "24:25.1#0",
+   "q": "מה כולל \"מספוא\" לפי רש\"י?",
+   "options": [
+    "כל מאכל גמלים",
+    "רק עשב יבש",
+    "תבואה מיחדת"
+   ],
+   "en": {
+    "q": "What does \"mispo\" include per Rashi?",
+    "o": [
+     "All camel food",
+     "Only dry grass",
+     "Designated grain"
+    ]
+   }
+  },
+  "24:21.2#0": {
+   "qid": "24:21.2#0",
+   "q": "מדוע היה העבד משתאה?",
+   "options": [
+    "קרוב להצלחה",
+    "חוסר מים",
+    "נס בגמלים"
+   ],
+   "en": {
+    "q": "Why was the servant astounded?",
+    "o": [
+     "Near success",
+     "Lack of water",
+     "Camel miracle"
+    ]
+   }
+  },
+  "24:23.2#0": {
+   "qid": "24:23.2#0",
+   "q": "\"ללין\" מורה על כמה לילות?",
+   "options": [
+    "אחד",
+    "שלושה",
+    "שבעה"
+   ],
+   "en": {
+    "q": "How many nights does 'lalin' indicate?",
+    "o": [
+     "One",
+     "Three",
+     "Seven"
+    ]
+   }
+  },
+  "24:24.1#0": {
+   "qid": "24:24.1#0",
+   "q": "באיזה סדר ענתה רבקה?",
+   "options": [
+    "ראשון ראשון",
+    "אחרון ראשון",
+    "מעורב"
+   ],
+   "en": {
+    "q": "In what order did Rivka answer?",
+    "o": [
+     "First first",
+     "Last first",
+     "Mixed"
+    ]
+   }
+  }
+ },
+ "kept": {}
+}

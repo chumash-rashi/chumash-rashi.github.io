@@ -1,0 +1,209 @@
+{
+ "good": {
+  "42:14.1#2": {
+   "qid": "42:14.1#2",
+   "q": "במדרש, מה שאל יוסף אם יפסקו ממון על אחיהם?",
+   "options": [
+    "תפדוהו",
+    "תעזבוהו",
+    "תחפשוהו"
+   ],
+   "en": {
+    "q": "In the Midrash, what did Joseph ask if money is demanded for their brother?",
+    "o": [
+     "Ransom him",
+     "Abandon him",
+     "Search him"
+    ]
+   }
+  },
+  "42:14.1#3": {
+   "qid": "42:14.1#3",
+   "q": "מה ענו האחים כשנשאלו אם יפדו אחיהם בממון?",
+   "options": [
+    "הן",
+    "לאו",
+    "נראה"
+   ],
+   "en": {
+    "q": "What did the brothers answer when asked if they'd ransom their brother?",
+    "o": [
+     "Yes",
+     "No",
+     "We'll see"
+    ]
+   }
+  },
+  "42:14.1#4": {
+   "qid": "42:14.1#4",
+   "q": "מה שאל יוסף אם לא יחזירוהו בשום ממון?",
+   "options": [
+    "מה תעשו",
+    "לאן תלכו",
+    "למי תפנו"
+   ],
+   "en": {
+    "q": "What did Joseph ask if he won't be returned for any money?",
+    "o": [
+     "What will you do",
+     "Where will you go",
+     "Whom will you ask"
+    ]
+   }
+  },
+  "42:14.1#5": {
+   "qid": "42:14.1#5",
+   "q": "מה ענו האחים אם לא יוחזר בממון?",
+   "options": [
+    "להרג או להרג",
+    "לעזוב ולחזור",
+    "לפנות למלך"
+   ],
+   "en": {
+    "q": "What did the brothers answer if he won't be returned for money?",
+    "o": [
+     "To kill or be killed",
+     "Leave and return",
+     "Appeal to the king"
+    ]
+   }
+  },
+  "42:14.1#6": {
+   "qid": "42:14.1#6",
+   "q": "כיצד ידע יוסף על החרבת שכם?",
+   "options": [
+    "ניחוש בגביע",
+    "שמועה מסוחרים",
+    "חלום בלילה"
+   ],
+   "en": {
+    "q": "How did Joseph know about the destruction of Shechem?",
+    "o": [
+     "Divination by goblet",
+     "Rumor from merchants",
+     "Dream at night"
+    ]
+   }
+  },
+  "42:14.1#7": {
+   "qid": "42:14.1#7",
+   "q": "כמה אחים החריבו את שכם לפי יוסף?",
+   "options": [
+    "שנים",
+    "חמישה",
+    "שלושה"
+   ],
+   "en": {
+    "q": "How many brothers destroyed Shechem according to Joseph?",
+    "o": [
+     "Two",
+     "Five",
+     "Three"
+    ]
+   }
+  },
+  "42:14.1#8": {
+   "qid": "42:14.1#8",
+   "q": "כיצד מכנה יוסף את שכם במדרש?",
+   "options": [
+    "כרך גדול",
+    "עיר מבצר",
+    "כפר קטן"
+   ],
+   "en": {
+    "q": "How does Joseph refer to Shechem in the Midrash?",
+    "o": [
+     "Great city",
+     "Fortress city",
+     "Small village"
+    ]
+   }
+  },
+  "42:15.1#0": {
+   "qid": "42:15.1#0",
+   "q": "מתי היה יוסף נשבע בחיי פרעה?",
+   "options": [
+    "כשנשבע לשקר",
+    "כשדיבר לפרעה",
+    "כשבירך אורחים"
+   ],
+   "en": {
+    "q": "When did Joseph swear by Pharaoh's life?",
+    "o": [
+     "When swearing falsely",
+     "When speaking to Pharaoh",
+     "When blessing guests"
+    ]
+   }
+  },
+  "42:15.1#1": {
+   "qid": "42:15.1#1",
+   "q": "מה פירוש \"חי פרעה\" לפי רש״י?",
+   "options": [
+    "אם יחיה פרעה",
+    "בכבוד פרעה",
+    "לזכר פרעה"
+   ],
+   "en": {
+    "q": "What does \"chei Par'oh\" mean per Rashi?",
+    "o": [
+     "If Pharaoh lives",
+     "By Pharaoh's honor",
+     "In Pharaoh's memory"
+    ]
+   }
+  },
+  "42:15.2#0": {
+   "qid": "42:15.2#0",
+   "q": "\"מזה\" פירושו מן ה...?",
+   "options": [
+    "מקום הזה",
+    "עונש הזה",
+    "דין הזה"
+   ],
+   "en": {
+    "q": "\"From this\" means from the...?",
+    "o": [
+     "This place",
+     "This punishment",
+     "This judgment"
+    ]
+   }
+  },
+  "42:16.1#0": {
+   "qid": "42:16.1#0",
+   "q": "מדוע ה\"א של \"האמת\" בפתח?",
+   "options": [
+    "ה\"א שאלה",
+    "ה\"א ידיעה",
+    "ה\"א ציווי"
+   ],
+   "en": {
+    "q": "Why is the heh of \"ha'emet\" voweled with patach?",
+    "o": [
+     "Interrogative heh",
+     "Definite article heh",
+     "Imperative heh"
+    ]
+   }
+  },
+  "42:16.1#1": {
+   "qid": "42:16.1#1",
+   "q": "מה כוונת \"ואם לא\" לפי רש״י?",
+   "options": [
+    "לא תביאוהו",
+    "לא תשובו",
+    "לא תודו"
+   ],
+   "en": {
+    "q": "What does \"and if not\" mean per Rashi?",
+    "o": [
+     "Won't bring him",
+     "Won't return",
+     "Won't confess"
+    ]
+   }
+  }
+ },
+ "kept": {}
+}

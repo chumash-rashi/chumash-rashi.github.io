@@ -1,0 +1,209 @@
+{
+ "good": {
+  "41:1.1#0": {
+   "qid": "41:1.1#0",
+   "q": "מה פירוש \"מקץ\"?",
+   "options": [
+    "סוף",
+    "תחילה",
+    "אמצע"
+   ],
+   "en": {
+    "q": "What does \"miketz\" mean?",
+    "o": [
+     "End",
+     "Beginning",
+     "Middle"
+    ]
+   }
+  },
+  "41:1.1#1": {
+   "qid": "41:1.1#1",
+   "q": "ממי למד רש״י ש\"מקץ\" היינו סוף?",
+   "options": [
+    "אונקלוס",
+    "מדרש רבה",
+    "תלמוד בבלי"
+   ],
+   "en": {
+    "q": "From whom did Rashi learn that \"miketz\" means end?",
+    "o": [
+     "Onkelos",
+     "Midrash Rabbah",
+     "Babylonian Talmud"
+    ]
+   }
+  },
+  "41:1.2#0": {
+   "qid": "41:1.2#0",
+   "q": "מדוע רק הנילוס נקרא \"יאור\"?",
+   "options": [
+    "משקה תעלות",
+    "הגדול בעולם",
+    "מילה מצרית"
+   ],
+   "en": {
+    "q": "Why is only the Nile called \"ye'or\"?",
+    "o": [
+     "Irrigates canals",
+     "Largest in world",
+     "Egyptian word"
+    ]
+   }
+  },
+  "41:1.2#1": {
+   "qid": "41:1.2#1",
+   "q": "מדוע מצרים צריכה השקיה מהנילוס?",
+   "options": [
+    "אין גשמים",
+    "קרקע חולית",
+    "נהר רחוק"
+   ],
+   "en": {
+    "q": "Why does Egypt need irrigation from the Nile?",
+    "o": [
+     "No rain",
+     "Sandy soil",
+     "River distant"
+    ]
+   }
+  },
+  "41:1.2#2": {
+   "qid": "41:1.2#2",
+   "q": "מי חפר את התעלות במצרים?",
+   "options": [
+    "אדם",
+    "הנילוס",
+    "שמים"
+   ],
+   "en": {
+    "q": "Who dug the canals in Egypt?",
+    "o": [
+     "Man",
+     "The Nile",
+     "Heaven"
+    ]
+   }
+  },
+  "41:2.1#0": {
+   "qid": "41:2.1#0",
+   "q": "מה מסמלות פרות \"יפות מראה\"?",
+   "options": [
+    "שבע",
+    "עושר",
+    "בריאות"
+   ],
+   "en": {
+    "q": "What do \"beautiful\" cows symbolize?",
+    "o": [
+     "Plenty",
+     "Wealth",
+     "Health"
+    ]
+   }
+  },
+  "41:2.2#0": {
+   "qid": "41:2.2#0",
+   "q": "מהו \"אחו\" לפי רש״י?",
+   "options": [
+    "אגם",
+    "מרעה",
+    "גן"
+   ],
+   "en": {
+    "q": "What is \"achu\" according to Rashi?",
+    "o": [
+     "Marsh",
+     "Pasture",
+     "Garden"
+    ]
+   }
+  },
+  "41:3.1#0": {
+   "qid": "41:3.1#0",
+   "q": "מה פירוש \"דקות בשר\"?",
+   "options": [
+    "רזות",
+    "חלשות",
+    "יבשות"
+   ],
+   "en": {
+    "q": "What does \"thin of flesh\" mean?",
+    "o": [
+     "Lean",
+     "Weak",
+     "Dry"
+    ]
+   }
+  },
+  "41:4.1#0": {
+   "qid": "41:4.1#0",
+   "q": "מה מסמלת אכילת הפרות הרעות את היפות?",
+   "options": [
+    "שכחת השובע",
+    "אריכות הרעב",
+    "כליון היבול"
+   ],
+   "en": {
+    "q": "What does the bad cows eating the good symbolize?",
+    "o": [
+     "Forgetting plenty",
+     "Longer famine",
+     "Crop destruction"
+    ]
+   }
+  },
+  "41:5.1#0": {
+   "qid": "41:5.1#0",
+   "q": "מהו \"קנה\" שעליו עלו השיבולים?",
+   "options": [
+    "גבעול",
+    "שורש",
+    "ענף"
+   ],
+   "en": {
+    "q": "What is the \"stalk\" on which ears grew?",
+    "o": [
+     "Stem",
+     "Root",
+     "Branch"
+    ]
+   }
+  },
+  "41:6.1#0": {
+   "qid": "41:6.1#0",
+   "q": "מה פירוש \"שדופות\" לפי רש״י?",
+   "options": [
+    "חבוטות",
+    "יבשות",
+    "כפופות"
+   ],
+   "en": {
+    "q": "What does \"shedufot\" mean according to Rashi?",
+    "o": [
+     "Beaten",
+     "Dried",
+     "Bent"
+    ]
+   }
+  },
+  "41:5.2#0": {
+   "qid": "41:5.2#0",
+   "q": "מה פירוש \"בריאות\" לגבי השיבולים?",
+   "options": [
+    "בריאות",
+    "גבוהות",
+    "ירוקות"
+   ],
+   "en": {
+    "q": "What does \"healthy\" mean regarding the ears?",
+    "o": [
+     "healthy",
+     "tall",
+     "green"
+    ]
+   }
+  }
+ },
+ "kept": {}
+}

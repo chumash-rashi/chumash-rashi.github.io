@@ -1,0 +1,209 @@
+{
+ "good": {
+  "24:67.2#0": {
+   "qid": "24:67.2#0",
+   "q": "כשאמו חיה אדם כרוך אצלה; משמתה מתנחם ב...?",
+   "options": [
+    "אשתו",
+    "אביו",
+    "בנו"
+   ],
+   "en": {
+    "q": "While his mother lives he clings to her; after she dies he's comforted by...?",
+    "o": [
+     "His wife",
+     "His father",
+     "His son"
+    ]
+   }
+  },
+  "25:1.1#0": {
+   "qid": "25:1.1#0",
+   "q": "מי היתה קטורה לפי רש\"י?",
+   "options": [
+    "הגר",
+    "אשה כנענית",
+    "בת לוט"
+   ],
+   "en": {
+    "q": "Who was Keturah according to Rashi?",
+    "o": [
+     "Hagar",
+     "A Canaanite woman",
+     "Lot's daughter"
+    ]
+   }
+  },
+  "25:3.1#0": {
+   "qid": "25:3.1#0",
+   "q": "מה הם אשורם, לטושם ולאמים?",
+   "options": [
+    "שמות ראשי אומות",
+    "שמות ערים",
+    "שמות מלאכות"
+   ],
+   "en": {
+    "q": "What are Ashurim, Letushim, and Le'umim?",
+    "o": [
+     "Names of tribal heads",
+     "Names of cities",
+     "Names of crafts"
+    ]
+   }
+  },
+  "25:3.2#0": {
+   "qid": "25:3.2#0",
+   "q": "מה מאפיין את הלטושים לפי רש\"י?",
+   "options": [
+    "נוסעים מתפזרים באהלים",
+    "צורפי מתכות",
+    "חקלאים"
+   ],
+   "en": {
+    "q": "What characterizes the Letushim according to Rashi?",
+    "o": [
+     "Scattered tent-dwelling nomads",
+     "Metalworkers",
+     "Farmers"
+    ]
+   }
+  },
+  "25:5.1#0": {
+   "qid": "25:5.1#0",
+   "q": "לפי ר' נחמיה, מה מסר אברהם ליצחק?",
+   "options": [
+    "כח הברכה",
+    "כל רכושו",
+    "מערת המכפלה"
+   ],
+   "en": {
+    "q": "Per R. Nechemia, what did Avraham give Yitzchak?",
+    "o": [
+     "Power of blessing",
+     "All his wealth",
+     "Cave of Machpelah"
+    ]
+   }
+  },
+  "25:6.2#0": {
+   "qid": "25:6.2#0",
+   "q": "מה נתן אברהם לבני הפילגשים?",
+   "options": [
+    "שם טומאה",
+    "עדרי צאן",
+    "חלקות אדמה"
+   ],
+   "en": {
+    "q": "What did Avraham give the concubines' sons?",
+    "o": [
+     "Name of impurity",
+     "Flocks of sheep",
+     "Plots of land"
+    ]
+   }
+  },
+  "25:13.1#0": {
+   "qid": "25:13.1#0",
+   "q": "באיזה סדר רשומים בני ישמעאל?",
+   "options": [
+    "סדר לידתם",
+    "סדר חשיבותם",
+    "סדר אלף-בית"
+   ],
+   "en": {
+    "q": "In what order are Yishmael's sons listed?",
+    "o": [
+     "Birth order",
+     "Order of importance",
+     "Alphabetical order"
+    ]
+   }
+  },
+  "24:67.1#0": {
+   "qid": "24:67.1#0",
+   "q": "מה חזר לאהל עם בוא רבקה?",
+   "options": [
+    "נר, ברכה, ענן",
+    "גשם, אש, מן",
+    "מעין, קטרת, הרחבה"
+   ],
+   "en": {
+    "q": "What returned to the tent when Rivka arrived?",
+    "o": [
+     "Candle, blessing, cloud",
+     "Rain, fire, manna",
+     "Spring, incense, expansion"
+    ]
+   }
+  },
+  "25:6.1#0": {
+   "qid": "25:6.1#0",
+   "q": "\"הפילגשם\" חסר כי הפילגש היתה רק:",
+   "options": [
+    "אחת",
+    "שתיים",
+    "שלוש"
+   ],
+   "en": {
+    "q": "\"Pilagshim\" is spelled deficient because there was only:",
+    "o": [
+     "One",
+     "Two",
+     "Three"
+    ]
+   }
+  },
+  "25:7.1#0": {
+   "qid": "25:7.1#0",
+   "q": "בן מאה כבן שבעים, ובן שבעים כבן חמש ב:",
+   "options": [
+    "חטא",
+    "חכמה",
+    "עושר"
+   ],
+   "en": {
+    "q": "100 like 70, and 70 like 5 regarding:",
+    "o": [
+     "Sin",
+     "Wisdom",
+     "Wealth"
+    ]
+   }
+  },
+  "25:9.1#0": {
+   "qid": "25:9.1#0",
+   "q": "מה לומדים מהקדמת יצחק לישמעאל בקבורה?",
+   "options": [
+    "ישמעאל עשה תשובה",
+    "יצחק הגיע ראשון",
+    "ישמעאל היה חולה"
+   ],
+   "en": {
+    "q": "What do we learn from Yitzchak preceding Yishmael at the burial?",
+    "o": [
+     "Yishmael repented",
+     "Yitzchak arrived first",
+     "Yishmael was ill"
+    ]
+   }
+  },
+  "25:11.1#0": {
+   "qid": "25:11.1#0",
+   "q": "מדוע אברהם לא ברך את יצחק בעצמו?",
+   "options": [
+    "צפה את עשו",
+    "שכח לברכו",
+    "יצחק סירב"
+   ],
+   "en": {
+    "q": "Why didn't Avraham bless Yitzchak himself?",
+    "o": [
+     "Foresaw Esav",
+     "Forgot to bless",
+     "Yitzchak refused"
+    ]
+   }
+  }
+ },
+ "kept": {}
+}

@@ -1,0 +1,209 @@
+{
+ "good": {
+  "13:13.3#0": {
+   "qid": "13:13.3#0",
+   "q": "במה היו אנשי סדום \"חטאים\"?",
+   "options": [
+    "בממונם",
+    "בגופם",
+    "בדיבורם"
+   ],
+   "en": {
+    "q": "In what were the people of Sodom \"sinners\"?",
+    "o": [
+     "Money",
+     "Body",
+     "Speech"
+    ]
+   }
+  },
+  "13:14.1#0": {
+   "qid": "13:14.1#0",
+   "q": "מדוע פרש הדיבור מאברם לפני הפרד לוט?",
+   "options": [
+    "הרשע עמו",
+    "אברם התאבל",
+    "לוט מנע נבואה"
+   ],
+   "en": {
+    "q": "Why did God's speech depart from Abram before Lot left?",
+    "o": [
+     "The wicked was with him",
+     "Abram was mourning",
+     "Lot prevented prophecy"
+    ]
+   }
+  },
+  "13:16.1#0": {
+   "qid": "13:16.1#0",
+   "q": "למה נמשל זרע אברם לעפר?",
+   "options": [
+    "שלא יימנה",
+    "שיהיה חכם",
+    "שיתפזר"
+   ],
+   "en": {
+    "q": "Why is Abram's seed compared to dust?",
+    "o": [
+     "Cannot be counted",
+     "Will be wise",
+     "Will be scattered"
+    ]
+   }
+  },
+  "13:18.1#0": {
+   "qid": "13:18.1#0",
+   "q": "\"ממרא\" באלני ממרא הוא שם של?",
+   "options": [
+    "אדם",
+    "עיר",
+    "הר"
+   ],
+   "en": {
+    "q": "\"Mamre\" in Elonei Mamre is the name of a?",
+    "o": [
+     "Person",
+     "City",
+     "Mountain"
+    ]
+   }
+  },
+  "14:1.1#0": {
+   "qid": "14:1.1#0",
+   "q": "\"אמרפל\" הוא נמרוד, ומה אמר לאברהם?",
+   "options": [
+    "פול לכבשן",
+    "ברח מכאן",
+    "עבוד אלילים"
+   ],
+   "en": {
+    "q": "\"Amraphel\" is Nimrod — what did he tell Abraham?",
+    "o": [
+     "Fall into the furnace",
+     "Flee from here",
+     "Worship idols"
+    ]
+   }
+  },
+  "14:2.1#0": {
+   "qid": "14:2.1#0",
+   "q": "\"ברע\" — רע לשמים ורע ל...?",
+   "options": [
+    "בריות",
+    "עצמו",
+    "משפחתו"
+   ],
+   "en": {
+    "q": "\"Bera\" — evil to Heaven and evil to...?",
+    "o": [
+     "People",
+     "Himself",
+     "His family"
+    ]
+   }
+  },
+  "14:2.2#0": {
+   "qid": "14:2.2#0",
+   "q": "\"ברשע\" — מה עשה ברשעותו?",
+   "options": [
+    "נתעלה",
+    "נפל",
+    "נחבא"
+   ],
+   "en": {
+    "q": "\"Birsha\" — what did he do through his wickedness?",
+    "o": [
+     "Rose to power",
+     "Fell",
+     "Hid"
+    ]
+   }
+  },
+  "14:2.3#0": {
+   "qid": "14:2.3#0",
+   "q": "\"שנאב\" — את מי שנא?",
+   "options": [
+    "אביו שבשמים",
+    "אביו הגשמי",
+    "שכניו"
+   ],
+   "en": {
+    "q": "\"Shinav\" — whom did he hate?",
+    "o": [
+     "His Father in Heaven",
+     "His earthly father",
+     "His neighbors"
+    ]
+   }
+  },
+  "14:2.4#0": {
+   "qid": "14:2.4#0",
+   "q": "\"שמאבר\" — שם אבר כדי ל...?",
+   "options": [
+    "למרוד בה'",
+    "להילחם באברם",
+    "לברוח מכדרלעמר"
+   ],
+   "en": {
+    "q": "\"Shemever\" — made wings in order to...?",
+    "o": [
+     "Rebel against God",
+     "Fight Abram",
+     "Flee from Chedorlaomer"
+    ]
+   }
+  },
+  "14:2.5#0": {
+   "qid": "14:2.5#0",
+   "q": "\"בלע\" בפסוק הוא שם של?",
+   "options": [
+    "עיר",
+    "מלך",
+    "כינוי"
+   ],
+   "en": {
+    "q": "\"Bela\" in the verse is the name of a?",
+    "o": [
+     "City",
+     "King",
+     "Nickname"
+    ]
+   }
+  },
+  "13:13.4#0": {
+   "qid": "13:13.4#0",
+   "q": "מה ידעו אנשי סדום כשחטאו?",
+   "options": [
+    "רבונם",
+    "התורה",
+    "העונש"
+   ],
+   "en": {
+    "q": "What did the people of Sodom know when they sinned?",
+    "o": [
+     "Their Master",
+     "The Torah",
+     "The punishment"
+    ]
+   }
+  },
+  "14:1.2#0": {
+   "qid": "14:1.2#0",
+   "q": "\"גוים\" הוא שם של מה?",
+   "options": [
+    "מקום",
+    "שבט",
+    "מלחמה"
+   ],
+   "en": {
+    "q": "\"Goyim\" is the name of what?",
+    "o": [
+     "A place",
+     "A tribe",
+     "A war"
+    ]
+   }
+  }
+ },
+ "kept": {}
+}

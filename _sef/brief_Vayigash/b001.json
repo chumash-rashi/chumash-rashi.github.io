@@ -1,0 +1,209 @@
+{
+ "good": {
+  "44:32.1#0": {
+   "qid": "44:32.1#0",
+   "q": "במה נתקשר יהודה יותר מאחיו?",
+   "options": [
+    "ערבות",
+    "בכורה",
+    "אהבה"
+   ],
+   "en": {
+    "q": "What bound Judah more than his brothers?",
+    "o": [
+     "Surety",
+     "Birthright",
+     "Love"
+    ]
+   }
+  },
+  "44:33.1#0": {
+   "qid": "44:33.1#0",
+   "q": "במה יהודה עדיף על בנימין?",
+   "options": [
+    "גבורה ומלחמה",
+    "חכמה ובינה",
+    "עושר וכבוד"
+   ],
+   "en": {
+    "q": "In what is Judah superior to Benjamin?",
+    "o": [
+     "Strength and war",
+     "Wisdom and insight",
+     "Wealth and honor"
+    ]
+   }
+  },
+  "45:1.1#0": {
+   "qid": "45:1.1#0",
+   "q": "מדוע הוציא יוסף את כולם?",
+   "options": [
+    "בושת אחיו",
+    "שמירת זהותו",
+    "שקט לשיחה"
+   ],
+   "en": {
+    "q": "Why did Joseph send everyone out?",
+    "o": [
+     "Brothers' shame",
+     "Protecting identity",
+     "Quiet for talk"
+    ]
+   }
+  },
+  "45:2.1#0": {
+   "qid": "45:2.1#0",
+   "q": "\"בית פרעה\" הם לפי רש״י?",
+   "options": [
+    "עבדיו ובני ביתו",
+    "ארמון המלוכה",
+    "שומרי הסף"
+   ],
+   "en": {
+    "q": "Who is 'house of Pharaoh' per Rashi?",
+    "o": [
+     "Servants and household",
+     "Royal palace",
+     "Gatekeepers"
+    ]
+   }
+  },
+  "45:3.1#0": {
+   "qid": "45:3.1#0",
+   "q": "מדוע נבהלו האחים?",
+   "options": [
+    "בושה",
+    "פחד",
+    "הפתעה"
+   ],
+   "en": {
+    "q": "Why were the brothers terrified?",
+    "o": [
+     "Shame",
+     "Fear",
+     "Surprise"
+    ]
+   }
+  },
+  "45:4.1#0": {
+   "qid": "45:4.1#0",
+   "q": "למה ביקש יוסף \"גשו נא אלי\"?",
+   "options": [
+    "נסוגו מבושה",
+    "לא שמעוהו",
+    "רצה לחבקם"
+   ],
+   "en": {
+    "q": "Why did Joseph say 'come close to me'?",
+    "o": [
+     "Retreated in shame",
+     "Couldn't hear him",
+     "Wanted to hug them"
+    ]
+   }
+  },
+  "45:4.1#1": {
+   "qid": "45:4.1#1",
+   "q": "מה הראה יוסף לאחיו?",
+   "options": [
+    "שהוא מהול",
+    "טבעת פרעה",
+    "גביע הכסף"
+   ],
+   "en": {
+    "q": "What did Joseph show his brothers?",
+    "o": [
+     "His circumcision",
+     "Pharaoh's ring",
+     "Silver goblet"
+    ]
+   }
+  },
+  "45:5.1#0": {
+   "qid": "45:5.1#0",
+   "q": "\"למחיה\" פירושו להיות מחיה למי?",
+   "options": [
+    "לאחיו",
+    "למצרים",
+    "לפרעה"
+   ],
+   "en": {
+    "q": "'For sustenance' — sustenance for whom?",
+    "o": [
+     "His brothers",
+     "Egypt",
+     "Pharaoh"
+    ]
+   }
+  },
+  "45:6.1#0": {
+   "qid": "45:6.1#0",
+   "q": "\"זה שנתים\" פירושו?",
+   "options": [
+    "כבר עברו",
+    "עוד נותרו",
+    "סך הכול"
+   ],
+   "en": {
+    "q": "What does 'these two years' mean?",
+    "o": [
+     "Already passed",
+     "Still remain",
+     "Total amount"
+    ]
+   }
+  },
+  "45:8.1#0": {
+   "qid": "45:8.1#0",
+   "q": "\"לאב לפרעה\" פירושו?",
+   "options": [
+    "חבר ופטרון",
+    "אב מאמץ",
+    "יועץ בכיר"
+   ],
+   "en": {
+    "q": "What does 'father to Pharaoh' mean?",
+    "o": [
+     "Friend and patron",
+     "Adoptive father",
+     "Senior advisor"
+    ]
+   }
+  },
+  "45:9.1#0": {
+   "qid": "45:9.1#0",
+   "q": "למה נאמר \"ועלו\" אל אבי?",
+   "options": [
+    "ארץ ישראל גבוהה",
+    "יעקב גר בהר",
+    "דרך כבוד"
+   ],
+   "en": {
+    "q": "Why does it say 'go up' to my father?",
+    "o": [
+     "Israel is highest",
+     "Jacob lived on mountain",
+     "Sign of respect"
+    ]
+   }
+  },
+  "45:11.1#0": {
+   "qid": "45:11.1#0",
+   "q": "מה פירוש \"פן תורש\"?",
+   "options": [
+    "תתמסכן",
+    "תגורש",
+    "תיהרג"
+   ],
+   "en": {
+    "q": "What does 'lest you become poor' mean?",
+    "o": [
+     "Become poor",
+     "Be exiled",
+     "Be killed"
+    ]
+   }
+  }
+ },
+ "kept": {}
+}

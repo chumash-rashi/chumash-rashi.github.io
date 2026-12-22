@@ -1,0 +1,198 @@
+{
+ "good": {
+  "37:3.2#0": {
+   "qid": "37:3.2#0",
+   "q": "\"כתנת פסים\" היא בגד עשוי מ...?",
+   "options": [
+    "צמר משובח",
+    "פשתן צבעוני",
+    "משי מצרי"
+   ],
+   "en": {
+    "q": "What is \"ketonet passim\" made of?",
+    "o": [
+     "Fine wool",
+     "Colored linen",
+     "Egyptian silk"
+    ]
+   }
+  },
+  "37:3.2#1": {
+   "qid": "37:3.2#1",
+   "q": "לפי המדרש, \"פסים\" על שם מה?",
+   "options": [
+    "צרותיו",
+    "צבעיו",
+    "שבטיו"
+   ],
+   "en": {
+    "q": "Per the Midrash, \"passim\" alludes to what?",
+    "o": [
+     "His troubles",
+     "His colors",
+     "His tribes"
+    ]
+   }
+  },
+  "37:4.1#0": {
+   "qid": "37:4.1#0",
+   "q": "מה השבח שבאחים מתוך גנותם?",
+   "options": [
+    "לא צבעו פנים",
+    "לא שמרו טינה",
+    "לא קנאו בגלוי"
+   ],
+   "en": {
+    "q": "What praise is found in the brothers' disgrace?",
+    "o": [
+     "No hypocrisy",
+     "No grudge-keeping",
+     "No open envy"
+    ]
+   }
+  },
+  "37:4.2#0": {
+   "qid": "37:4.2#0",
+   "q": "\"דברו\" לפי רש\"י הוא שם פעולה או...?",
+   "options": [
+    "שם פעולה",
+    "לשון עבר",
+    "לשון ציווי"
+   ],
+   "en": {
+    "q": "Is \"dabro\" per Rashi an infinitive or...?",
+    "o": [
+     "Infinitive",
+     "Past tense",
+     "Imperative"
+    ]
+   }
+  },
+  "37:7.1#0": {
+   "qid": "37:7.1#0",
+   "q": "\"מאלמים אלמים\" היינו אוסרים...?",
+   "options": [
+    "אלומות",
+    "גדרות",
+    "ערימות"
+   ],
+   "en": {
+    "q": "\"Me'almim alumim\" means binding...?",
+    "o": [
+     "Sheaves",
+     "Fences",
+     "Heaps"
+    ]
+   }
+  },
+  "37:7.2#0": {
+   "qid": "37:7.2#0",
+   "q": "\"קמה\" אלמתי פירושו לפי רש\"י?",
+   "options": [
+    "נזקפה",
+    "התרוממה באוויר",
+    "התגלגלה"
+   ],
+   "en": {
+    "q": "What does \"kamah\" mean per Rashi?",
+    "o": [
+     "Stood upright",
+     "Rose in air",
+     "Rolled"
+    ]
+   }
+  },
+  "37:7.3#0": {
+   "qid": "37:7.3#0",
+   "q": "מה מוסיפה \"נצבה\" על \"קמה\" לפי רש\"י?",
+   "options": [
+    "יציבות",
+    "תנועה",
+    "גדילה"
+   ],
+   "en": {
+    "q": "What does \"nitzva\" add beyond \"kamah\"?",
+    "o": [
+     "Stability",
+     "Movement",
+     "Growth"
+    ]
+   }
+  },
+  "37:8.1#0": {
+   "qid": "37:8.1#0",
+   "q": "\"ועל דבריו\" מתייחס לפי רש\"י ל...?",
+   "options": [
+    "דיבה רעה",
+    "דברי החלום",
+    "גערת אביהם"
+   ],
+   "en": {
+    "q": "\"Ve'al devarav\" refers per Rashi to...?",
+    "o": [
+     "Evil report",
+     "Dream words",
+     "Father's rebuke"
+    ]
+   }
+  },
+  "37:10.1#0": {
+   "qid": "37:10.1#0",
+   "q": "למי סיפר יוסף את החלום קודם?",
+   "options": [
+    "לאחיו",
+    "לאביו",
+    "לשניהם יחד"
+   ],
+   "en": {
+    "q": "To whom did Yosef tell the dream first?",
+    "o": [
+     "His brothers",
+     "His father",
+     "Both together"
+    ]
+   }
+  },
+  "37:10.2#0": {
+   "qid": "37:10.2#0",
+   "q": "מדוע גער יעקב ביוסף לפי רש\"י?",
+   "options": [
+    "מטיל שנאה",
+    "החלום שקרי",
+    "אסור לספר"
+   ],
+   "en": {
+    "q": "Why did Yaakov rebuke Yosef per Rashi?",
+    "o": [
+     "Inciting hatred",
+     "Dream was false",
+     "Forbidden to tell"
+    ]
+   }
+  },
+  "37:10.3#0": {
+   "qid": "37:10.3#0",
+   "q": "מה הקשה יעקב באמרו \"אני ואמך\"?",
+   "options": [
+    "רחל מתה",
+    "בלהה אינה אם",
+    "יעקב זקן"
+   ],
+   "en": {
+    "q": "What did Yaakov challenge with \"I and your mother\"?",
+    "o": [
+     "Rachel died",
+     "Bilhah isn't mother",
+     "Yaakov too old"
+    ]
+   }
+  }
+ },
+ "kept": {
+  "37:10.3#1": {
+   "q": null,
+   "options": null,
+   "why": "too long or malformed: one or two words per answer"
+  }
+ }
+}

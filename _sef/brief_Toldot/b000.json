@@ -1,0 +1,209 @@
+{
+ "good": {
+  "25:19.1#0": {
+   "qid": "25:19.1#0",
+   "q": "מיהם \"תולדת יצחק\"?",
+   "options": [
+    "יעקב ועשו",
+    "מאורעות חייו",
+    "כל צאצאיו"
+   ],
+   "en": {
+    "q": "Who are the 'generations of Isaac'?",
+    "o": [
+     "Jacob and Esau",
+     "life events",
+     "all descendants"
+    ]
+   }
+  },
+  "25:19.2#0": {
+   "qid": "25:19.2#0",
+   "q": "מדוע נאמר \"אברהם הוליד את יצחק\"?",
+   "options": [
+    "בגלל ליצני הדור",
+    "בגלל זקנת אברהם",
+    "להבדיל מישמעאל"
+   ],
+   "en": {
+    "q": "Why does it say 'Abraham begot Isaac'?",
+    "o": [
+     "because of scoffers",
+     "because of Abraham's age",
+     "to distinguish from Ishmael"
+    ]
+   }
+  },
+  "25:19.2#1": {
+   "qid": "25:19.2#1",
+   "q": "כיצד הוכח שאברהם אבי יצחק?",
+   "options": [
+    "פניו דמו לאברהם",
+    "אבימלך העיד",
+    "המלאכים הבטיחו"
+   ],
+   "en": {
+    "q": "How was it proven Abraham fathered Isaac?",
+    "o": [
+     "face resembled Abraham",
+     "Abimelech testified",
+     "angels promised"
+    ]
+   }
+  },
+  "25:20.1#0": {
+   "qid": "25:20.1#0",
+   "q": "בן כמה היה יצחק בעקדה?",
+   "options": [
+    "שלושים ושבע",
+    "ארבעים",
+    "עשרים וחמש"
+   ],
+   "en": {
+    "q": "How old was Isaac at the Akeidah?",
+    "o": [
+     "thirty-seven",
+     "forty",
+     "twenty-five"
+    ]
+   }
+  },
+  "25:20.2#0": {
+   "qid": "25:20.2#0",
+   "q": "מדוע חוזר הכתוב על משפחת רבקה?",
+   "options": [
+    "לשבחה",
+    "לציין קרבת משפחה",
+    "להסביר בריחת יעקב"
+   ],
+   "en": {
+    "q": "Why repeat Rebecca's family details?",
+    "o": [
+     "to praise her",
+     "to note kinship",
+     "to explain Jacob's flight"
+    ]
+   }
+  },
+  "25:20.3#0": {
+   "qid": "25:20.3#0",
+   "q": "מה פירוש \"פדן\" לפי הפירוש הראשון?",
+   "options": [
+    "צמד",
+    "גבול",
+    "נהר"
+   ],
+   "en": {
+    "q": "What does 'Padan' mean per the first explanation?",
+    "o": [
+     "pair",
+     "border",
+     "river"
+    ]
+   }
+  },
+  "25:20.3#1": {
+   "qid": "25:20.3#1",
+   "q": "מהו הפירוש השני ל\"פדן ארם\"?",
+   "options": [
+    "שדה ארם",
+    "עיר ארם",
+    "הר ארם"
+   ],
+   "en": {
+    "q": "What is the second meaning of 'Padan Aram'?",
+    "o": [
+     "field of Aram",
+     "city of Aram",
+     "mountain of Aram"
+    ]
+   }
+  },
+  "25:21.1#0": {
+   "qid": "25:21.1#0",
+   "q": "מה פירוש \"ויעתר\" על יצחק?",
+   "options": [
+    "הרבה והפציר",
+    "צעק בקול",
+    "התפלל בקצרה"
+   ],
+   "en": {
+    "q": "What does 'vaye'etar' mean regarding Isaac?",
+    "o": [
+     "pleaded intensely",
+     "cried aloud",
+     "prayed briefly"
+    ]
+   }
+  },
+  "25:21.2#0": {
+   "qid": "25:21.2#0",
+   "q": "מה פירוש \"ויעתר לו\" על הקב\"ה?",
+   "options": [
+    "נתפצר ונתפתה",
+    "ענה מיד",
+    "הבטיח בנים"
+   ],
+   "en": {
+    "q": "What does 'vaye'ater lo' mean about God?",
+    "o": [
+     "was persuaded",
+     "answered immediately",
+     "promised children"
+    ]
+   }
+  },
+  "25:21.2#1": {
+   "qid": "25:21.2#1",
+   "q": "מהי משמעות שורש 'עתר' לפי רש\"י?",
+   "options": [
+    "הפצרה וריבוי",
+    "לחש ושקט",
+    "עמידה במקום"
+   ],
+   "en": {
+    "q": "What does the root 'atar' mean per Rashi?",
+    "o": [
+     "entreaty and abundance",
+     "whisper and quiet",
+     "standing in place"
+    ]
+   }
+  },
+  "25:21.3#0": {
+   "qid": "25:21.3#0",
+   "q": "מה פירוש \"לנכח אשתו\"?",
+   "options": [
+    "כל אחד בזוויתו",
+    "בלי ידיעתה",
+    "היא שתקה לידו"
+   ],
+   "en": {
+    "q": "What does 'opposite his wife' mean?",
+    "o": [
+     "each in a corner",
+     "without her knowledge",
+     "she stood silent beside him"
+    ]
+   }
+  },
+  "25:21.4#0": {
+   "qid": "25:21.4#0",
+   "q": "מדוע נענה יצחק ולא רבקה?",
+   "options": [
+    "צדיק בן צדיק",
+    "היא לא התפללה",
+    "הוא התפלל יותר"
+   ],
+   "en": {
+    "q": "Why was Isaac answered, not Rebecca?",
+    "o": [
+     "righteous son of righteous",
+     "she didn't pray",
+     "he prayed longer"
+    ]
+   }
+  }
+ },
+ "kept": {}
+}

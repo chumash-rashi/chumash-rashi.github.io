@@ -1,0 +1,209 @@
+{
+ "good": {
+  "18:3.1#0": {
+   "qid": "18:3.1#0",
+   "q": "למי אמר אברהם \"אל נא תעבר\"?",
+   "options": [
+    "לגדול שבהם",
+    "למבשר שרה",
+    "למשרת"
+   ],
+   "en": {
+    "q": "To whom did Avraham say 'please don't pass'?",
+    "o": [
+     "The greatest one",
+     "Sara's herald",
+     "The servant"
+    ]
+   }
+  },
+  "18:3.1#1": {
+   "qid": "18:3.1#1",
+   "q": "לפי הדעה השניה, למי אמר \"אדני\"?",
+   "options": [
+    "להקב\"ה",
+    "לגדול שבמלאכים",
+    "לשלושתם"
+   ],
+   "en": {
+    "q": "Per the second view, to whom did he say 'my Lord'?",
+    "o": [
+     "To God",
+     "To the chief angel",
+     "To all three"
+    ]
+   }
+  },
+  "18:4.1#0": {
+   "qid": "18:4.1#0",
+   "q": "\"יקח נא\" מלמד שהמים הובאו על ידי?",
+   "options": [
+    "שליח",
+    "אברהם עצמו",
+    "שרה"
+   ],
+   "en": {
+    "q": "'Let some water be taken' teaches it was brought by?",
+    "o": [
+     "A messenger",
+     "Avraham himself",
+     "Sara"
+    ]
+   }
+  },
+  "18:4.3#0": {
+   "qid": "18:4.3#0",
+   "q": "מהו \"העץ\" לפי רש\"י?",
+   "options": [
+    "אילן",
+    "קורה",
+    "סוכה"
+   ],
+   "en": {
+    "q": "What is 'the tree' according to Rashi?",
+    "o": [
+     "A tree",
+     "A beam",
+     "A booth"
+    ]
+   }
+  },
+  "18:5.1#0": {
+   "qid": "18:5.1#0",
+   "q": "בכל המקרא, הלחם הוא סעד ה...?",
+   "options": [
+    "לב",
+    "גוף",
+    "נפש"
+   ],
+   "en": {
+    "q": "Throughout Scripture, bread sustains the...?",
+    "o": [
+     "Heart",
+     "Body",
+     "Soul"
+    ]
+   }
+  },
+  "18:5.2#0": {
+   "qid": "18:5.2#0",
+   "q": "מהו \"אחר תעברו\"?",
+   "options": [
+    "תלכו לדרככם",
+    "תעברו דרך אחרת",
+    "תיכנסו לאהל"
+   ],
+   "en": {
+    "q": "What does 'then you shall pass' mean?",
+    "o": [
+     "Continue your way",
+     "Take another route",
+     "Enter the tent"
+    ]
+   }
+  },
+  "18:5.3#0": {
+   "qid": "18:5.3#0",
+   "q": "מהו הנימוק של \"כי על כן עברתם\"?",
+   "options": [
+    "שעברו לכבודו",
+    "שהיו עייפים",
+    "שהסעודה מוכנה"
+   ],
+   "en": {
+    "q": "What is the reason in 'for you passed by'?",
+    "o": [
+     "They passed in his honor",
+     "They were tired",
+     "The meal was ready"
+    ]
+   }
+  },
+  "18:6.1#0": {
+   "qid": "18:6.1#0",
+   "q": "\"קמח\" נועד ל...?",
+   "options": [
+    "כיסוי הקדרה",
+    "עוגות",
+    "תבלין"
+   ],
+   "en": {
+    "q": "The 'flour' was meant for...?",
+    "o": [
+     "Covering the pot",
+     "Cakes",
+     "Spicing"
+    ]
+   }
+  },
+  "18:7.1#0": {
+   "qid": "18:7.1#0",
+   "q": "כמה פרים לקח אברהם?",
+   "options": [
+    "שלושה",
+    "אחד",
+    "שניים"
+   ],
+   "en": {
+    "q": "How many bulls did Avraham take?",
+    "o": [
+     "Three",
+     "One",
+     "Two"
+    ]
+   }
+  },
+  "18:4.2#0": {
+   "qid": "18:4.2#0",
+   "q": "למה הקדים אברהם רחיצה ללינה?",
+   "options": [
+    "עבודה זרה",
+    "נוחות",
+    "ניקיון"
+   ],
+   "en": {
+    "q": "Why did Avraham prioritize washing before lodging?",
+    "o": [
+     "Idolatry",
+     "Comfort",
+     "Cleanliness"
+    ]
+   }
+  },
+  "18:5.1#1": {
+   "qid": "18:5.1#1",
+   "q": "\"לבכם\" ולא \"לבבכם\" מלמד על מלאכים שאין בהם?",
+   "options": [
+    "יצר הרע",
+    "רעב",
+    "גוף"
+   ],
+   "en": {
+    "q": "\"Libkhem\" not \"levavkhem\" teaches angels lack?",
+    "o": [
+     "Evil inclination",
+     "Hunger",
+     "Body"
+    ]
+   }
+  },
+  "18:5.4#0": {
+   "qid": "18:5.4#0",
+   "q": "מהי משמעות \"כי על כן\"?",
+   "options": [
+    "על אשר",
+    "לכן",
+    "אף על פי"
+   ],
+   "en": {
+    "q": "What does \"ki al ken\" mean?",
+    "o": [
+     "Because",
+     "Therefore",
+     "Nevertheless"
+    ]
+   }
+  }
+ },
+ "kept": {}
+}

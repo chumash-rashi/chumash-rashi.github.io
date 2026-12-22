@@ -1,0 +1,209 @@
+{
+ "good": {
+  "31:4.1#0": {
+   "qid": "31:4.1#0",
+   "q": "מדוע רחל הוקדמה ללאה?",
+   "options": [
+    "עקרת הבית",
+    "הבכורה",
+    "הקרובה"
+   ],
+   "en": {
+    "q": "Why was Rachel mentioned before Leah?",
+    "o": [
+     "Matriarch of home",
+     "The firstborn",
+     "The nearest"
+    ]
+   }
+  },
+  "31:4.1#1": {
+   "qid": "31:4.1#1",
+   "q": "מי מצאצאי לאה הקדים רחל ללאה?",
+   "options": [
+    "בועז ובית דינו",
+    "לאה עצמה",
+    "דוד המלך"
+   ],
+   "en": {
+    "q": "Which of Leah's descendants placed Rachel before Leah?",
+    "o": [
+     "Boaz and his court",
+     "Leah herself",
+     "King David"
+    ]
+   }
+  },
+  "31:7.1#0": {
+   "qid": "31:7.1#0",
+   "q": "מהו \"מונים\" לפי רש\"י?",
+   "options": [
+    "עשיריות",
+    "פעמים בודדות",
+    "סוגי צאן"
+   ],
+   "en": {
+    "q": "What does \"monim\" mean per Rashi?",
+    "o": [
+     "Tens",
+     "Single times",
+     "Types of sheep"
+    ]
+   }
+  },
+  "31:7.2#0": {
+   "qid": "31:7.2#0",
+   "q": "כמה פעמים החליף לבן את תנאו?",
+   "options": [
+    "מאה",
+    "עשר",
+    "עשרים"
+   ],
+   "en": {
+    "q": "How many times did Laban change his terms?",
+    "o": [
+     "Hundred",
+     "Ten",
+     "Twenty"
+    ]
+   }
+  },
+  "31:10.1#0": {
+   "qid": "31:10.1#0",
+   "q": "מי הביא העתודים מעדר בני לבן ליעקב?",
+   "options": [
+    "מלאכים",
+    "יעקב",
+    "בני לבן"
+   ],
+   "en": {
+    "q": "Who brought the he-goats from Laban's sons' flock to Jacob?",
+    "o": [
+     "Angels",
+     "Jacob",
+     "Laban's sons"
+    ]
+   }
+  },
+  "31:13.1#0": {
+   "qid": "31:13.1#0",
+   "q": "מהי הה\"א ב\"האל ביתאל\"?",
+   "options": [
+    "יתרה",
+    "ה\"א הידיעה",
+    "שם ה'"
+   ],
+   "en": {
+    "q": "What is the 'heh' in \"ha-El Beit El\"?",
+    "o": [
+     "Superfluous",
+     "Definite article",
+     "God's name"
+    ]
+   }
+  },
+  "31:13.2#0": {
+   "qid": "31:13.2#0",
+   "q": "\"משחת שם מצבה\" — מהי לשון משיחה?",
+   "options": [
+    "גדולה",
+    "סימון",
+    "ניקוי"
+   ],
+   "en": {
+    "q": "\"You anointed a pillar\" — what does anointing mean?",
+    "o": [
+     "Greatness",
+     "Marking",
+     "Cleaning"
+    ]
+   }
+  },
+  "31:13.3#0": {
+   "qid": "31:13.3#0",
+   "q": "מדוע הזכיר ה' ליעקב את נדרו?",
+   "options": [
+    "שישלמו בקרבנות",
+    "שה' קיים הבטחותיו",
+    "שיגור בבית אל"
+   ],
+   "en": {
+    "q": "Why did God remind Jacob of his vow?",
+    "o": [
+     "To fulfill it with offerings",
+     "God kept His promises",
+     "To dwell in Beit El"
+    ]
+   }
+  },
+  "31:14.1#0": {
+   "qid": "31:14.1#0",
+   "q": "מה כוונת \"העוד לנו חלק ונחלה\"?",
+   "options": [
+    "לא נירש מאבינו",
+    "נדרוש חלקנו",
+    "יש לנו נחלה"
+   ],
+   "en": {
+    "q": "What does \"Do we still have a share\" mean?",
+    "o": [
+     "Won't inherit from father",
+     "Will demand our share",
+     "Still have inheritance"
+    ]
+   }
+  },
+  "31:15.1#0": {
+   "qid": "31:15.1#0",
+   "q": "כיצד נהג לבן בבנותיו כנכריות?",
+   "options": [
+    "לא נתן נדוניה",
+    "מנע מהן לדבר",
+    "הגלה אותן לשדה"
+   ],
+   "en": {
+    "q": "How did Laban treat his daughters as strangers?",
+    "o": [
+     "Gave no dowry",
+     "Forbade them to speak",
+     "Exiled them to the field"
+    ]
+   }
+  },
+  "31:15.2#0": {
+   "qid": "31:15.2#0",
+   "q": "מהו \"כספנו\" שאכל לבן?",
+   "options": [
+    "שכר יעקב",
+    "נדוניית אמן",
+    "דמי הצאן"
+   ],
+   "en": {
+    "q": "What is \"our money\" that Laban consumed?",
+    "o": [
+     "Jacob's wages",
+     "Mother's dowry",
+     "Sheep proceeds"
+    ]
+   }
+  },
+  "31:10.2#0": {
+   "qid": "31:10.2#0",
+   "q": "מה מקיף את גוף ה\"ברדים\"?",
+   "options": [
+    "חוט לבן",
+    "פס שחור",
+    "עיגול אדום"
+   ],
+   "en": {
+    "q": "What encircles the body of 'berudim'?",
+    "o": [
+     "White thread",
+     "Black stripe",
+     "Red circle"
+    ]
+   }
+  }
+ },
+ "kept": {}
+}

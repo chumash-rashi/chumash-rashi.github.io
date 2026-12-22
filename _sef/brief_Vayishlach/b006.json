@@ -1,0 +1,209 @@
+{
+ "good": {
+  "33:11.3#0": {
+   "qid": "33:11.3#0",
+   "q": "מדוע הנו״ן הראשונה ב\"חנני\" דגושה?",
+   "options": [
+    "מחליפה שתי נוני״ן",
+    "מדגישה החנינה",
+    "כלל בכל נו״ן"
+   ],
+   "en": {
+    "q": "Why is the first nun in \"channani\" dagesh'd?",
+    "o": [
+     "Replaces two nuns",
+     "Emphasizes grace",
+     "Rule for every nun"
+    ]
+   }
+  },
+  "33:12.1#0": {
+   "qid": "33:12.1#0",
+   "q": "\"נסעה\" היא לשון יחיד או רבים?",
+   "options": [
+    "יחיד",
+    "רבים",
+    "בקשה"
+   ],
+   "en": {
+    "q": "Is \"nis'ah\" singular or plural?",
+    "o": [
+     "Singular",
+     "Plural",
+     "Request"
+    ]
+   }
+  },
+  "33:12.2#0": {
+   "qid": "33:12.2#0",
+   "q": "מה פירוש \"לנגדך\" לפי רש״י?",
+   "options": [
+    "בשווה לך",
+    "לפניך",
+    "נגדך"
+   ],
+   "en": {
+    "q": "What does \"lenegdekha\" mean per Rashi?",
+    "o": [
+     "At your pace",
+     "Ahead of you",
+     "Against you"
+    ]
+   }
+  },
+  "33:13.1#0": {
+   "qid": "33:13.1#0",
+   "q": "מה כוונת \"עלות עלי\" לפי רש״י?",
+   "options": [
+    "מוטלות עליו לנהלן",
+    "עולות על ההר",
+    "נטל כספי"
+   ],
+   "en": {
+    "q": "What does \"alot alai\" mean per Rashi?",
+    "o": [
+     "His duty to lead them",
+     "Climbing the mountain",
+     "Financial burden"
+    ]
+   }
+  },
+  "33:13.2#0": {
+   "qid": "33:13.2#0",
+   "q": "מה משמעות \"עלות\" לפי רש״י?",
+   "options": [
+    "מגדלות צאצאיהן",
+    "מטפסות בהרים",
+    "נושאות משא"
+   ],
+   "en": {
+    "q": "What does \"alot\" mean per Rashi?",
+    "o": [
+     "Nursing young",
+     "Climbing hills",
+     "Carrying loads"
+    ]
+   }
+  },
+  "33:13.3#0": {
+   "qid": "33:13.3#0",
+   "q": "מהו החשש ב\"ודפקום יום אחד\"?",
+   "options": [
+    "ייגעום במרוצה וימותו",
+    "אויב יתקוף פתאום",
+    "יתעו בסערה"
+   ],
+   "en": {
+    "q": "What is the concern in \"udfakum yom echad\"?",
+    "o": [
+     "Exhaustion from rushing",
+     "Sudden enemy attack",
+     "Getting lost in storm"
+    ]
+   }
+  },
+  "33:13.4#0": {
+   "qid": "33:13.4#0",
+   "q": "לאיזה פסוק משווה רש״י \"ודפקום\"?",
+   "options": [
+    "קול דודי דופק",
+    "דפקתי על לבי",
+    "ודפק על החומה"
+   ],
+   "en": {
+    "q": "Which verse does Rashi compare \"udfakum\" to?",
+    "o": [
+     "My beloved knocks",
+     "I knocked on my heart",
+     "He struck the wall"
+    ]
+   }
+  },
+  "33:14.1#0": {
+   "qid": "33:14.1#0",
+   "q": "מה ביקש יעקב מעשו באמרו \"יעבר נא\"?",
+   "options": [
+    "שילך בקצבו הרגיל",
+    "שילך לאט",
+    "שיחכה במקום"
+   ],
+   "en": {
+    "q": "What did Yaakov ask Esav by saying \"ya'avor na\"?",
+    "o": [
+     "Go at your pace",
+     "Walk slowly",
+     "Wait in place"
+    ]
+   }
+  },
+  "33:14.2#0": {
+   "qid": "33:14.2#0",
+   "q": "מה מסביר רש״י על הה״א ב\"אתנהלה\"?",
+   "options": [
+    "יתירה",
+    "סימן כיוון",
+    "סימן נסתרת"
+   ],
+   "en": {
+    "q": "What does Rashi explain about the heh in \"etnuhalah\"?",
+    "o": [
+     "Superfluous",
+     "Directional",
+     "Third-person marker"
+    ]
+   }
+  },
+  "33:14.3#0": {
+   "qid": "33:14.3#0",
+   "q": "מה מחדש רש״י על הלמ״ד ב\"לאטי\"?",
+   "options": [
+    "מן השורש",
+    "אות שימוש",
+    "סימן כיוון"
+   ],
+   "en": {
+    "q": "What does Rashi note about the lamed in \"le'iti\"?",
+    "o": [
+     "Part of root",
+     "Prefix",
+     "Directional marker"
+    ]
+   }
+  },
+  "33:14.4#0": {
+   "qid": "33:14.4#0",
+   "q": "מהי \"המלאכה\" ב\"לרגל המלאכה\" לפי רש״י?",
+   "options": [
+    "המקנה",
+    "עבודת השדות",
+    "המתנות לעשו"
+   ],
+   "en": {
+    "q": "What is \"the work\" in \"leragel hamelakhah\" per Rashi?",
+    "o": [
+     "The livestock",
+     "Fieldwork",
+     "Gifts for Esav"
+    ]
+   }
+  },
+  "33:11.4#0": {
+   "qid": "33:11.4#0",
+   "q": "\"יש לי כל\" מבטא לפי רש\"י:",
+   "options": [
+    "ספוקי",
+    "גאוה",
+    "חסרון"
+   ],
+   "en": {
+    "q": "\"I have everything\" expresses according to Rashi:",
+    "o": [
+     "sufficiency",
+     "pride",
+     "lack"
+    ]
+   }
+  }
+ },
+ "kept": {}
+}

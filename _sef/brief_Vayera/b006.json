@@ -1,0 +1,209 @@
+{
+ "good": {
+  "18:25.1#0": {
+   "qid": "18:25.1#0",
+   "q": "מה יאמרו על ה' אם ישטוף צדיקים ורשעים?",
+   "options": [
+    "שזו אומנותו",
+    "שאינו מבחין",
+    "שאינו מקיים הבטחות"
+   ],
+   "en": {
+    "q": "What would people say if God sweeps righteous with wicked?",
+    "o": [
+     "That's His way",
+     "He can't distinguish",
+     "He breaks promises"
+    ]
+   }
+  },
+  "18:25.3#0": {
+   "qid": "18:25.3#0",
+   "q": "למה מתייחס \"חללה לך\" השני?",
+   "options": [
+    "העולם הבא",
+    "כעס אברהם",
+    "דור המבול"
+   ],
+   "en": {
+    "q": "What does the second \"חללה לך\" refer to?",
+    "o": [
+     "The World to Come",
+     "Abraham's anger",
+     "Generation of the flood"
+    ]
+   }
+  },
+  "18:25.4#0": {
+   "qid": "18:25.4#0",
+   "q": "מה מלמד ניקוד הה\"א של \"השפט\"?",
+   "options": [
+    "תמיהה",
+    "הידיעה",
+    "פנייה"
+   ],
+   "en": {
+    "q": "What does the vowel of ה in \"השפט\" indicate?",
+    "o": [
+     "Rhetorical question",
+     "Definite article",
+     "Direct address"
+    ]
+   }
+  },
+  "18:26.1#0": {
+   "qid": "18:26.1#0",
+   "q": "מדוע הכתוב תולה ב\"סדם\" בלבד?",
+   "options": [
+    "מטרופולין",
+    "היחידה שחטאה",
+    "נגזר דינה ראשונה"
+   ],
+   "en": {
+    "q": "Why does the verse mention only Sodom?",
+    "o": [
+     "Capital city",
+     "Only sinful one",
+     "Judged first"
+    ]
+   }
+  },
+  "18:27.1#0": {
+   "qid": "18:27.1#0",
+   "q": "מה פירוש \"הואלתי\"?",
+   "options": [
+    "רציתי",
+    "התחלתי",
+    "התאמצתי"
+   ],
+   "en": {
+    "q": "What does \"הואלתי\" mean?",
+    "o": [
+     "I wished",
+     "I began",
+     "I struggled"
+    ]
+   }
+  },
+  "18:27.2#0": {
+   "qid": "18:27.2#0",
+   "q": "למה היה אברהם ראוי להיות \"עפר ואפר\"?",
+   "options": [
+    "מלכים ונמרוד",
+    "בריאה מעפר",
+    "אבל על סדום"
+   ],
+   "en": {
+    "q": "Why was Abraham fit to be \"dust and ashes\"?",
+    "o": [
+     "Kings and Nimrod",
+     "Created from dust",
+     "Mourning Sodom"
+    ]
+   }
+  },
+  "18:28.1#0": {
+   "qid": "18:28.1#0",
+   "q": "מי יצטרף לתשעה צדיקים בכל עיר?",
+   "options": [
+    "הקב\"ה",
+    "אברהם",
+    "לוט"
+   ],
+   "en": {
+    "q": "Who would join nine righteous per city?",
+    "o": [
+     "God",
+     "Abraham",
+     "Lot"
+    ]
+   }
+  },
+  "18:29.1#0": {
+   "qid": "18:29.1#0",
+   "q": "ארבעים צדיקים יצילו כמה ערים?",
+   "options": [
+    "ארבע",
+    "חמש",
+    "אחת"
+   ],
+   "en": {
+    "q": "How many cities would forty righteous save?",
+    "o": [
+     "Four",
+     "Five",
+     "One"
+    ]
+   }
+  },
+  "18:31.1#0": {
+   "qid": "18:31.1#0",
+   "q": "מה פירוש \"הואלתי\" בפסוק זה?",
+   "options": [
+    "רציתי",
+    "העזתי",
+    "הוספתי"
+   ],
+   "en": {
+    "q": "What does \"הואלתי\" mean in this verse?",
+    "o": [
+     "I wished",
+     "I dared",
+     "I continued"
+    ]
+   }
+  },
+  "18:32.1#1": {
+   "qid": "18:32.1#1",
+   "q": "מדוע לא ביקש אברהם על תשעה?",
+   "options": [
+    "כבר ביקש בצירוף",
+    "תשעה פחות משמונה",
+    "ה' סירב לשמוע"
+   ],
+   "en": {
+    "q": "Why didn't Abraham ask for nine?",
+    "o": [
+     "Already asked with God joining",
+     "Nine less than eight",
+     "God refused to hear"
+    ]
+   }
+  },
+  "18:25.2#0": {
+   "qid": "18:25.2#0",
+   "q": "\"כדבר הזה\" שולל גם מה?",
+   "options": [
+    "כיוצא בו",
+    "מבול",
+    "גלות"
+   ],
+   "en": {
+    "q": "\"Like this thing\" also excludes what?",
+    "o": [
+     "anything similar",
+     "flood",
+     "exile"
+    ]
+   }
+  },
+  "18:32.1#0": {
+   "qid": "18:32.1#0",
+   "q": "שמונה צדיקים לא הצילו את דור מי?",
+   "options": [
+    "המבול",
+    "הפלגה",
+    "סדום"
+   ],
+   "en": {
+    "q": "Eight righteous didn't save which generation?",
+    "o": [
+     "the flood",
+     "dispersion",
+     "Sodom"
+    ]
+   }
+  }
+ },
+ "kept": {}
+}

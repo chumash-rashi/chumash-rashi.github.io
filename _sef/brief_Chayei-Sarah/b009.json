@@ -1,0 +1,73 @@
+{
+ "good": {
+  "25:16.1#0": {
+   "qid": "25:16.1#0",
+   "q": "\"בחצריהם\" הם כרכים בלי מה?",
+   "options": [
+    "חומה",
+    "שער",
+    "מגדל"
+   ],
+   "en": {
+    "q": "\"bechatzreihem\" are towns without what?",
+    "o": [
+     "wall",
+     "gate",
+     "tower"
+    ]
+   }
+  },
+  "25:17.1#0": {
+   "qid": "25:17.1#0",
+   "q": "שנות ישמעאל נמנו כדי ליחס שנות מי?",
+   "options": [
+    "יעקב",
+    "עשו",
+    "יצחק"
+   ],
+   "en": {
+    "q": "Yishmael's years are listed to calculate whose years?",
+    "o": [
+     "Yaakov",
+     "Esav",
+     "Yitzchak"
+    ]
+   }
+  },
+  "25:17.2#0": {
+   "qid": "25:17.2#0",
+   "q": "\"ויגוע\" מלמד שישמעאל היה מה?",
+   "options": [
+    "צדיק",
+    "גיבור",
+    "נביא"
+   ],
+   "en": {
+    "q": "\"vayigva\" teaches that Yishmael was what?",
+    "o": [
+     "righteous",
+     "mighty",
+     "prophet"
+    ]
+   }
+  },
+  "25:18.1#0": {
+   "qid": "25:18.1#0",
+   "q": "\"נפל\" כאן משמעותו מה?",
+   "options": [
+    "שכן",
+    "נהרג",
+    "גלה"
+   ],
+   "en": {
+    "q": "What does \"nafal\" mean here?",
+    "o": [
+     "dwelt",
+     "was killed",
+     "was exiled"
+    ]
+   }
+  }
+ },
+ "kept": {}
+}

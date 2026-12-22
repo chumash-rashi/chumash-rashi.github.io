@@ -1,0 +1,209 @@
+{
+ "good": {
+  "44:18.1#0": {
+   "qid": "44:18.1#0",
+   "q": "מה פירוש \"דבר באזני אדני\"?",
+   "options": [
+    "שדבריו יחדרו",
+    "שידבר בלחש",
+    "שידבר בקצרה"
+   ],
+   "en": {
+    "q": "What does \"speak in my lord's ears\" mean?",
+    "o": [
+     "Words will penetrate",
+     "Whisper",
+     "Speak briefly"
+    ]
+   }
+  },
+  "44:18.2#0": {
+   "qid": "44:18.2#0",
+   "q": "מה נלמד מ\"אל יחר אפך\"?",
+   "options": [
+    "דיבר קשות",
+    "התחנן בבכי",
+    "דיבר בנימוס"
+   ],
+   "en": {
+    "q": "What is learned from \"let not your anger burn\"?",
+    "o": [
+     "Spoke harshly",
+     "Pleaded tearfully",
+     "Spoke politely"
+    ]
+   }
+  },
+  "44:18.3#0": {
+   "qid": "44:18.3#0",
+   "q": "מהו פשט \"כמוך כפרעה\"?",
+   "options": [
+    "חשוב כמלך",
+    "רשע כפרעה",
+    "כפוף לפרעה"
+   ],
+   "en": {
+    "q": "What is the plain meaning of \"like Pharaoh\"?",
+    "o": [
+     "Important as king",
+     "Wicked as Pharaoh",
+     "Subordinate to Pharaoh"
+    ]
+   }
+  },
+  "44:18.3#1": {
+   "qid": "44:18.3#1",
+   "q": "במדרש, במה יוסף דומה לפרעה?",
+   "options": [
+    "גוזר ואינו מקיים",
+    "שולט בכל מצרים",
+    "מעניש בחומרה"
+   ],
+   "en": {
+    "q": "In the Midrash, how is Joseph like Pharaoh?",
+    "o": [
+     "Decrees without fulfilling",
+     "Rules all Egypt",
+     "Punishes harshly"
+    ]
+   }
+  },
+  "44:19.1#0": {
+   "qid": "44:19.1#0",
+   "q": "במה מאשים יהודה את יוסף?",
+   "options": [
+    "בעלילה",
+    "בגניבה",
+    "באכזריות"
+   ],
+   "en": {
+    "q": "What does Judah accuse Joseph of?",
+    "o": [
+     "False pretext",
+     "Theft",
+     "Cruelty"
+    ]
+   }
+  },
+  "44:20.1#0": {
+   "qid": "44:20.1#0",
+   "q": "מה מדגיש \"ונאמר אל אדני\"?",
+   "options": [
+    "לא הסתירו דבר",
+    "דיברו בכבוד",
+    "ענו מיד"
+   ],
+   "en": {
+    "q": "What does \"we said to my lord\" emphasize?",
+    "o": [
+     "Hid nothing",
+     "Spoke respectfully",
+     "Answered immediately"
+    ]
+   }
+  },
+  "44:20.2#0": {
+   "qid": "44:20.2#0",
+   "q": "למה אמר יהודה \"ואחיו מת\"?",
+   "options": [
+    "מיראה",
+    "מאמת",
+    "מרחמים"
+   ],
+   "en": {
+    "q": "Why did Judah say \"his brother died\"?",
+    "o": [
+     "From fear",
+     "Truthfully",
+     "From pity"
+    ]
+   }
+  },
+  "44:20.3#0": {
+   "qid": "44:20.3#0",
+   "q": "מה פירוש \"לבדו לאמו\"?",
+   "options": [
+    "אין אח מאמו",
+    "נותר יחיד בחיים",
+    "אמו גידלתו לבד"
+   ],
+   "en": {
+    "q": "What does \"alone to his mother\" mean?",
+    "o": [
+     "No brother from mother",
+     "Only survivor",
+     "Mother raised alone"
+    ]
+   }
+  },
+  "44:22.1#0": {
+   "qid": "44:22.1#0",
+   "q": "למה חששו שבנימין ימות בדרך?",
+   "options": [
+    "אמו מתה בדרך",
+    "ליסטים בדרך",
+    "קטן מדי"
+   ],
+   "en": {
+    "q": "Why fear Benjamin would die on the way?",
+    "o": [
+     "Mother died on way",
+     "Bandits on road",
+     "Too young"
+    ]
+   }
+  },
+  "44:29.2#0": {
+   "qid": "44:29.2#0",
+   "q": "במה מתנחם יעקב בבנימין?",
+   "options": [
+    "על אמו ואחיו",
+    "על בדידותו",
+    "על גלות בניו"
+   ],
+   "en": {
+    "q": "How does Benjamin comfort Jacob?",
+    "o": [
+     "Over mother and brother",
+     "Over loneliness",
+     "Over sons' exile"
+    ]
+   }
+  },
+  "44:31.1#0": {
+   "qid": "44:31.1#0",
+   "q": "על מי נאמר \"ומת\"?",
+   "options": [
+    "האב",
+    "הנער",
+    "יהודה"
+   ],
+   "en": {
+    "q": "To whom does \"and he will die\" refer?",
+    "o": [
+     "The father",
+     "The lad",
+     "Judah"
+    ]
+   }
+  },
+  "44:29.1#0": {
+   "qid": "44:29.1#0",
+   "q": "מי מקטרג בשעת הסכנה?",
+   "options": [
+    "השטן",
+    "המלאך",
+    "היצר"
+   ],
+   "en": {
+    "q": "Who accuses in time of danger?",
+    "o": [
+     "Satan",
+     "The angel",
+     "The impulse"
+    ]
+   }
+  }
+ },
+ "kept": {}
+}

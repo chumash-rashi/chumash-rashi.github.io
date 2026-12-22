@@ -1,0 +1,209 @@
+{
+ "good": {
+  "24:10.2#0": {
+   "qid": "24:10.2#0",
+   "q": "מהו \"וכלטוב אדניו בידו\"?",
+   "options": [
+    "שטר מתנה",
+    "משאות תכשיטים",
+    "אגרת המלצה"
+   ],
+   "en": {
+    "q": "What is 'all the goodness of his master in his hand'?",
+    "o": [
+     "gift deed",
+     "jewelry loads",
+     "recommendation letter"
+    ]
+   }
+  },
+  "24:11.1#0": {
+   "qid": "24:11.1#0",
+   "q": "מה פרוש \"ויברך הגמלים\"?",
+   "options": [
+    "הרביצם",
+    "ברכם",
+    "השקם"
+   ],
+   "en": {
+    "q": "What does 'vayavrech the camels' mean?",
+    "o": [
+     "made them kneel",
+     "blessed them",
+     "watered them"
+    ]
+   }
+  },
+  "24:14.1#0": {
+   "qid": "24:14.1#0",
+   "q": "מה פרוש \"הכחת\"?",
+   "options": [
+    "בררת",
+    "בחנת",
+    "גלית"
+   ],
+   "en": {
+    "q": "What does 'hochachta' mean?",
+    "o": [
+     "selected",
+     "tested",
+     "revealed"
+    ]
+   }
+  },
+  "24:14.2#0": {
+   "qid": "24:14.2#0",
+   "q": "מהי \"ובה אדע\" — סוג האמירה?",
+   "options": [
+    "תחנה",
+    "הצהרה",
+    "תנאי"
+   ],
+   "en": {
+    "q": "What type of statement is 'uva eda'?",
+    "o": [
+     "supplication",
+     "declaration",
+     "condition"
+    ]
+   }
+  },
+  "24:14.3#0": {
+   "qid": "24:14.3#0",
+   "q": "מתי ידע העבד ש\"עשית חסד\"?",
+   "options": [
+    "כשתתברר ממשפחתו",
+    "כשתשקה במהירות",
+    "כשתהיה עשירה"
+   ],
+   "en": {
+    "q": "When would the servant know God 'did kindness'?",
+    "o": [
+     "if from his family",
+     "if she waters quickly",
+     "if she is wealthy"
+    ]
+   }
+  },
+  "24:16.1#0": {
+   "qid": "24:16.1#0",
+   "q": "למה מתיחס \"בתולה\" לפי רש\"י?",
+   "options": [
+    "מקום בתולים",
+    "גיל צעיר",
+    "העדר אירוסין"
+   ],
+   "en": {
+    "q": "What does 'betulah' refer to per Rashi?",
+    "o": [
+     "physical virginity",
+     "young age",
+     "lack of betrothal"
+    ]
+   }
+  },
+  "24:17.1#0": {
+   "qid": "24:17.1#0",
+   "q": "מדוע רץ העבד לקראת רבקה?",
+   "options": [
+    "המים עלו לקראתה",
+    "רצה להקדים אחרים",
+    "התאימה לתאור אברהם"
+   ],
+   "en": {
+    "q": "Why did the servant run toward Rivka?",
+    "o": [
+     "water rose toward her",
+     "wanted to reach her first",
+     "matched Avraham's description"
+    ]
+   }
+  },
+  "24:17.2#0": {
+   "qid": "24:17.2#0",
+   "q": "מה פרוש \"הגמיאיני\"?",
+   "options": [
+    "תני לגמע",
+    "שפכי בנדיבות",
+    "שאבי מהבאר"
+   ],
+   "en": {
+    "q": "What does 'hagmi'ini' mean?",
+    "o": [
+     "let me sip",
+     "pour generously",
+     "draw from the well"
+    ]
+   }
+  },
+  "24:18.1#0": {
+   "qid": "24:18.1#0",
+   "q": "מהיכן הורידה את הכד?",
+   "options": [
+    "מעל שכמה",
+    "מעל ראשה",
+    "מתוך הבאר"
+   ],
+   "en": {
+    "q": "From where did she lower the jug?",
+    "o": [
+     "her shoulder",
+     "her head",
+     "the well"
+    ]
+   }
+  },
+  "24:19.1#0": {
+   "qid": "24:19.1#0",
+   "q": "מה פרוש \"אם\" ב\"עד אם כלו\"?",
+   "options": [
+    "אשר",
+    "תנאי",
+    "הדגשה"
+   ],
+   "en": {
+    "q": "What does 'im' mean in 'ad im kilu'?",
+    "o": [
+     "that (asher)",
+     "if (condition)",
+     "emphasis"
+    ]
+   }
+  },
+  "24:16.2#0": {
+   "qid": "24:16.2#0",
+   "q": "\"ואיש לא ידעה\" מוסיף על \"בתולה\" מה?",
+   "options": [
+    "שלא כדרכה",
+    "שלא נתארסה",
+    "שלא נשבתה"
+   ],
+   "en": {
+    "q": "What does 'no man knew her' add beyond 'virgin'?",
+    "o": [
+     "Unnatural relations",
+     "Not betrothed",
+     "Not captured"
+    ]
+   }
+  },
+  "24:10.3#0": {
+   "qid": "24:10.3#0",
+   "q": "מדוע נקראת \"ארם נהרים\"?",
+   "options": [
+    "יושבת בין נהרות",
+    "נחלים מתאחדים בה",
+    "נהרות גבולותיה"
+   ],
+   "en": {
+    "q": "Why is it called 'Aram Naharayim'?",
+    "o": [
+     "Sits between rivers",
+     "Streams merge there",
+     "Rivers are borders"
+    ]
+   }
+  }
+ },
+ "kept": {}
+}

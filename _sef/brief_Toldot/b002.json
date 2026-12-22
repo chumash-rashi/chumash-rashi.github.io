@@ -1,0 +1,209 @@
+{
+ "good": {
+  "25:24.2#0": {
+   "qid": "25:24.2#0",
+   "q": "\"תומם\" חסר כי אחד מהם היה...",
+   "options": [
+    "רשע",
+    "חלש",
+    "קטן"
+   ],
+   "en": {
+    "q": "\"Tomom\" is deficient because one was...",
+    "o": [
+     "wicked",
+     "weak",
+     "small"
+    ]
+   }
+  },
+  "25:25.1#0": {
+   "qid": "25:25.1#0",
+   "q": "\"אדמוני\" סימן שעשו יהיה...",
+   "options": [
+    "שופך דמים",
+    "איש שדה",
+    "מלך גדול"
+   ],
+   "en": {
+    "q": "\"Admoni\" is a sign Esav would be a...",
+    "o": [
+     "blood spiller",
+     "field man",
+     "great king"
+    ]
+   }
+  },
+  "25:25.2#0": {
+   "qid": "25:25.2#0",
+   "q": "\"כאדרת שער\" נמשלה ל...",
+   "options": [
+    "טלית צמר",
+    "אדרת מלכים",
+    "עור תיש"
+   ],
+   "en": {
+    "q": "\"Like a hairy mantle\" compared to...",
+    "o": [
+     "wool garment",
+     "royal mantle",
+     "goat skin"
+    ]
+   }
+  },
+  "25:25.3#0": {
+   "qid": "25:25.3#0",
+   "q": "השם \"עשו\" רומז שנולד...",
+   "options": [
+    "עשוי ונגמר",
+    "שותק ורגוע",
+    "בוכה וצועק"
+   ],
+   "en": {
+    "q": "The name \"Esav\" hints he was born...",
+    "o": [
+     "fully formed",
+     "quiet and calm",
+     "crying loudly"
+    ]
+   }
+  },
+  "25:25.3#1": {
+   "qid": "25:25.3#1",
+   "q": "מי קרא לעשו את שמו?",
+   "options": [
+    "הכל",
+    "יצחק",
+    "רבקה"
+   ],
+   "en": {
+    "q": "Who named Esav?",
+    "o": [
+     "everyone",
+     "Isaac",
+     "Rebecca"
+    ]
+   }
+  },
+  "25:26.1#0": {
+   "qid": "25:26.1#0",
+   "q": "יעקב אחז בעקב עשו כדי...",
+   "options": [
+    "לצאת ראשון",
+    "להפחידו",
+    "לחממו"
+   ],
+   "en": {
+    "q": "Jacob held Esav's heel to...",
+    "o": [
+     "exit first",
+     "scare him",
+     "warm him"
+    ]
+   }
+  },
+  "25:26.1#1": {
+   "qid": "25:26.1#1",
+   "q": "במשל השפופרת, הנכנס ראשון יוצא...",
+   "options": [
+    "אחרון",
+    "ראשון",
+    "באמצע"
+   ],
+   "en": {
+    "q": "In the tube parable, first in exits...",
+    "o": [
+     "last",
+     "first",
+     "middle"
+    ]
+   }
+  },
+  "25:26.2#0": {
+   "qid": "25:26.2#0",
+   "q": "אחיזת העקב רומזת שיעקב יטול מעשו...",
+   "options": [
+    "מלכותו",
+    "חירותו",
+    "שמו"
+   ],
+   "en": {
+    "q": "The heel-grasp hints Jacob will take Esav's...",
+    "o": [
+     "kingship",
+     "freedom",
+     "name"
+    ]
+   }
+  },
+  "25:26.3#0": {
+   "qid": "25:26.3#0",
+   "q": "מי קרא ליעקב שמו (פירוש ראשון)?",
+   "options": [
+    "הקב״ה",
+    "יצחק",
+    "רבקה"
+   ],
+   "en": {
+    "q": "Who named Jacob (first interpretation)?",
+    "o": [
+     "God",
+     "Isaac",
+     "Rebecca"
+    ]
+   }
+  },
+  "25:26.3#1": {
+   "qid": "25:26.3#1",
+   "q": "לפי הד״א, \"יעקב\" על שם אחיזת ה...",
+   "options": [
+    "עקב",
+    "יד",
+    "ראש"
+   ],
+   "en": {
+    "q": "Per the alternative, \"Jacob\" references the...",
+    "o": [
+     "heel",
+     "hand",
+     "head"
+    ]
+   }
+  },
+  "25:26.4#0": {
+   "qid": "25:26.4#0",
+   "q": "כמי המתין יצחק עשר שנים לפני תפילתו?",
+   "options": [
+    "אברהם",
+    "נח",
+    "יעקב"
+   ],
+   "en": {
+    "q": "Like whom did Isaac wait ten years?",
+    "o": [
+     "Abraham",
+     "Noah",
+     "Jacob"
+    ]
+   }
+  },
+  "25:26.4#1": {
+   "qid": "25:26.4#1",
+   "q": "יצחק לא נשא שפחה כי נתקדש ב...",
+   "options": [
+    "הר המוריה",
+    "באר שבע",
+    "חרן"
+   ],
+   "en": {
+    "q": "Isaac didn't marry a maid, sanctified at...",
+    "o": [
+     "Mount Moriah",
+     "Beer Sheva",
+     "Haran"
+    ]
+   }
+  }
+ },
+ "kept": {}
+}

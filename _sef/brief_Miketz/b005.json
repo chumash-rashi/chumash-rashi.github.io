@@ -1,0 +1,209 @@
+{
+ "good": {
+  "41:26.1#0": {
+   "qid": "41:26.1#0",
+   "q": "מדוע נשנה חלום פרעה פעמים?",
+   "options": [
+    "מזומן",
+    "לא הבין",
+    "נבואות נפרדות"
+   ],
+   "en": {
+    "q": "Why was Pharaoh's dream repeated twice?",
+    "o": [
+     "Imminent",
+     "Not understood",
+     "Separate prophecies"
+    ]
+   }
+  },
+  "41:26.1#2": {
+   "qid": "41:26.1#2",
+   "q": "שבע שנים של פרות ושל שיבולים — כמה סך הכל?",
+   "options": [
+    "שבע",
+    "ארבע עשרה",
+    "עשרים ואחת"
+   ],
+   "en": {
+    "q": "Seven years of cows and ears — how many total?",
+    "o": [
+     "Seven",
+     "Fourteen",
+     "Twenty-one"
+    ]
+   }
+  },
+  "41:26.1#3": {
+   "qid": "41:26.1#3",
+   "q": "מדוע נאמר \"הראה\" על שנות הרעב?",
+   "options": [
+    "רחוקות",
+    "ודאיות",
+    "נראו בנבואה"
+   ],
+   "en": {
+    "q": "Why is \"showed\" used for the famine years?",
+    "o": [
+     "Distant",
+     "Certain",
+     "Seen in prophecy"
+    ]
+   }
+  },
+  "41:30.1#0": {
+   "qid": "41:30.1#0",
+   "q": "מהו פתרון בליעת הפרות השמנות?",
+   "options": [
+    "שכחת השבע",
+    "בוא פתאומי",
+    "רעב ארוך"
+   ],
+   "en": {
+    "q": "What does the swallowing of fat cows signify?",
+    "o": [
+     "Forgetting abundance",
+     "Sudden arrival",
+     "Lengthy famine"
+    ]
+   }
+  },
+  "41:31.1#0": {
+   "qid": "41:31.1#0",
+   "q": "מה פירוש \"ולא יודע השבע\"?",
+   "options": [
+    "לא ניכר",
+    "ישכחו",
+    "לא ידעו מתי"
+   ],
+   "en": {
+    "q": "What does \"the plenty shall not be known\" mean?",
+    "o": [
+     "Unrecognizable",
+     "Forgotten",
+     "Unknown timing"
+    ]
+   }
+  },
+  "41:32.1#0": {
+   "qid": "41:32.1#0",
+   "q": "כיצד מפרש רש״י את \"נכון\"?",
+   "options": [
+    "מזומן",
+    "ודאי",
+    "נחרץ"
+   ],
+   "en": {
+    "q": "How does Rashi interpret \"nachon\"?",
+    "o": [
+     "Ready",
+     "Certain",
+     "Decreed"
+    ]
+   }
+  },
+  "41:34.1#0": {
+   "qid": "41:34.1#0",
+   "q": "מה פירוש \"וחמש\" לפי רש״י?",
+   "options": [
+    "יזרז",
+    "יגבה חמישית",
+    "יחלק לחמישה"
+   ],
+   "en": {
+    "q": "What does \"ve-chimesh\" mean per Rashi?",
+    "o": [
+     "Prepare",
+     "Collect a fifth",
+     "Divide into five"
+    ]
+   }
+  },
+  "41:35.1#0": {
+   "qid": "41:35.1#0",
+   "q": "מדוע הטעם ב\"אכל\" על האל״ף?",
+   "options": [
+    "שם דבר",
+    "סמוכה ל\"כל\"",
+    "עתידי"
+   ],
+   "en": {
+    "q": "Why is the stress in \"okhel\" on the aleph?",
+    "o": [
+     "It's a noun",
+     "Adjacent to \"kol\"",
+     "Future tense"
+    ]
+   }
+  },
+  "41:35.1#1": {
+   "qid": "41:35.1#1",
+   "q": "באיזה ניקוד מנוקדת \"אכל\" כשם דבר?",
+   "options": [
+    "פתח קטן",
+    "קמץ קטן",
+    "חולם"
+   ],
+   "en": {
+    "q": "How is \"okhel\" vowelized as a noun?",
+    "o": [
+     "Segol",
+     "Kamatz katan",
+     "Cholam"
+    ]
+   }
+  },
+  "41:26.1#1": {
+   "qid": "41:26.1#1",
+   "q": "\"הגיד\" ו\"הראה\" — מה ההבדל לפי רש״י?",
+   "options": [
+    "קרוב/רחוק",
+    "ודאי/ספק",
+    "גלוי/נסתר"
+   ],
+   "en": {
+    "q": "\"Told\" vs \"showed\" — what's the difference per Rashi?",
+    "o": [
+     "Near/far",
+     "Certain/doubtful",
+     "Revealed/hidden"
+    ]
+   }
+  },
+  "41:31.1#1": {
+   "qid": "41:31.1#1",
+   "q": "\"ולא יודע השבע\" פותר איזה פרט בחלום?",
+   "options": [
+    "בליעת הפרות",
+    "אכילת השיבולים",
+    "ירידת היאור"
+   ],
+   "en": {
+    "q": "\"The plenty will not be known\" interprets which dream detail?",
+    "o": [
+     "Cow swallowing",
+     "Stalk eating",
+     "River dropping"
+    ]
+   }
+  },
+  "41:34.1#1": {
+   "qid": "41:34.1#1",
+   "q": "רש״י מביא ראיה ל\"וחמש\" מאיזה פסוק?",
+   "options": [
+    "וחמושים (שמות י״ג)",
+    "והחמישית (בראשית מ״ז)",
+    "חמשת (בראשית מ״ה)"
+   ],
+   "en": {
+    "q": "Rashi brings proof for \"vechimesh\" from which verse?",
+    "o": [
+     "Vachamushim (Shemot 13)",
+     "Hachamishit (Bereishit 47)",
+     "Chameshet (Bereishit 45)"
+    ]
+   }
+  }
+ },
+ "kept": {}
+}

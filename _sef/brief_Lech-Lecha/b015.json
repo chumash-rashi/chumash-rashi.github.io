@@ -1,0 +1,209 @@
+{
+ "good": {
+  "16:8.1#1": {
+   "qid": "16:8.1#1",
+   "q": "מה פירוש \"אימזה\" לפי רש\"י?",
+   "options": [
+    "איה המקום",
+    "מדוע בורחת",
+    "לאן הולכת"
+   ],
+   "en": {
+    "q": "What does \"where from\" mean per Rashi?",
+    "o": [
+     "where is the place",
+     "why are you fleeing",
+     "where are you going"
+    ]
+   }
+  },
+  "16:9.1#0": {
+   "qid": "16:9.1#0",
+   "q": "מדוע נאמר \"מלאך\" בכל אמירה?",
+   "options": [
+    "נשלח מלאך אחר",
+    "חזר לחזק אותה",
+    "לא שמעה בראשונה"
+   ],
+   "en": {
+    "q": "Why is \"angel\" repeated each statement?",
+    "o": [
+     "different angel sent",
+     "repeated to strengthen her",
+     "she didn't hear first"
+    ]
+   }
+  },
+  "16:11.1#0": {
+   "qid": "16:11.1#0",
+   "q": "מה פירוש \"הנך הרה\" אם כבר הרתה?",
+   "options": [
+    "תהרי שוב",
+    "לא הפילה",
+    "תלד במדבר"
+   ],
+   "en": {
+    "q": "What does \"you are pregnant\" mean if already pregnant?",
+    "o": [
+     "will conceive again",
+     "never miscarried",
+     "will birth in desert"
+    ]
+   }
+  },
+  "16:11.2#0": {
+   "qid": "16:11.2#0",
+   "q": "כיצד מפרש רש\"י את \"וילדת\"?",
+   "options": [
+    "ויולדת",
+    "כבר ילדת",
+    "ציווי ללדת"
+   ],
+   "en": {
+    "q": "How does Rashi explain \"and you shall bear\"?",
+    "o": [
+     "and bearing",
+     "already bore",
+     "command to bear"
+    ]
+   }
+  },
+  "16:11.3#0": {
+   "qid": "16:11.3#0",
+   "q": "מהו \"וקראת שמו\" לפי רש\"י?",
+   "options": [
+    "ציווי",
+    "הבטחה",
+    "תיאור עבר"
+   ],
+   "en": {
+    "q": "What is \"and you shall call\" per Rashi?",
+    "o": [
+     "command",
+     "promise",
+     "past description"
+    ]
+   }
+  },
+  "16:12.1#0": {
+   "qid": "16:12.1#0",
+   "q": "מה פירוש \"פרא אדם\" לפי רש\"י?",
+   "options": [
+    "אוהב מדברות",
+    "חסר הבנה",
+    "חי בין בהמות"
+   ],
+   "en": {
+    "q": "What does \"wild man\" mean per Rashi?",
+    "o": [
+     "loves deserts",
+     "lacks understanding",
+     "lives among animals"
+    ]
+   }
+  },
+  "16:12.2#0": {
+   "qid": "16:12.2#0",
+   "q": "מה פירוש \"ידו בכל\" לפי רש\"י?",
+   "options": [
+    "ליסטים",
+    "עשיר",
+    "נדיב"
+   ],
+   "en": {
+    "q": "What does \"his hand in all\" mean per Rashi?",
+    "o": [
+     "robber",
+     "wealthy",
+     "generous"
+    ]
+   }
+  },
+  "16:12.3#0": {
+   "qid": "16:12.3#0",
+   "q": "מה פירוש \"ויד כל בו\" לפי רש\"י?",
+   "options": [
+    "שונאים ומתגרים",
+    "מבקשים עזרה",
+    "נתונים לשלטונו"
+   ],
+   "en": {
+    "q": "What does \"hand of all upon him\" mean per Rashi?",
+    "o": [
+     "hate and provoke",
+     "seek his help",
+     "subject to his rule"
+    ]
+   }
+  },
+  "16:12.4#0": {
+   "qid": "16:12.4#0",
+   "q": "מה פירוש \"על פני כל אחיו ישכן\"?",
+   "options": [
+    "זרעו גדול",
+    "יגור בשלום",
+    "ישלוט באחיו"
+   ],
+   "en": {
+    "q": "What does \"dwell before all brethren\" mean?",
+    "o": [
+     "numerous offspring",
+     "live peacefully",
+     "rule his brothers"
+    ]
+   }
+  },
+  "16:13.1#0": {
+   "qid": "16:13.1#0",
+   "q": "מה פירוש \"אל ראי\" לפי רש\"י?",
+   "options": [
+    "אלוה הראייה",
+    "אלוה שנגלה",
+    "אלוה מקומי"
+   ],
+   "en": {
+    "q": "What does \"God of seeing\" mean per Rashi?",
+    "o": [
+     "God of sight",
+     "God who appeared",
+     "local God"
+    ]
+   }
+  },
+  "16:13.2#0": {
+   "qid": "16:13.2#0",
+   "q": "על מה תמהה הגר ב\"הגם הלם\"?",
+   "options": [
+    "ראתה מלאכים במדבר",
+    "חששה שדמיינה",
+    "ראתה מלאך לראשונה"
+   ],
+   "en": {
+    "q": "What amazed Hagar in \"even here\"?",
+    "o": [
+     "saw angels in desert",
+     "feared she imagined",
+     "saw angel first time"
+    ]
+   }
+  },
+  "16:13.2#1": {
+   "qid": "16:13.2#1",
+   "q": "מניין שהגר הורגלה לראות מלאכים?",
+   "options": [
+    "לא חרדה",
+    "נאמר במפורש",
+    "זיהתה בשמו"
+   ],
+   "en": {
+    "q": "How do we know Hagar was used to seeing angels?",
+    "o": [
+     "Wasn't frightened",
+     "Stated explicitly",
+     "Identified by name"
+    ]
+   }
+  }
+ },
+ "kept": {}
+}

@@ -1,0 +1,209 @@
+{
+ "good": {
+  "42:21.2#1": {
+   "qid": "42:21.2#1",
+   "q": "מה תרגום \"באה\" לפי רש״י?",
+   "options": [
+    "אתת לנא",
+    "אתאת עלנא",
+    "מטת לנא"
+   ],
+   "en": {
+    "q": "What is the Targum of 'ba'ah' per Rashi?",
+    "o": [
+     "atat lana",
+     "at'at alana",
+     "matat lana"
+    ]
+   }
+  },
+  "42:22.1#0": {
+   "qid": "42:22.1#0",
+   "q": "\"וגם\" מרבה את דם מי?",
+   "options": [
+    "הזקן",
+    "בני יוסף",
+    "המליץ"
+   ],
+   "en": {
+    "q": "'V'gam' includes whose blood?",
+    "o": [
+     "The elder",
+     "Joseph's sons",
+     "The interpreter"
+    ]
+   }
+  },
+  "42:22.1#1": {
+   "qid": "42:22.1#1",
+   "q": "\"אתין וגמין\" הם לפי רש״י?",
+   "options": [
+    "רבויין",
+    "מיעוטין",
+    "גזירות"
+   ],
+   "en": {
+    "q": "'Atin v'gamin' are according to Rashi?",
+    "o": [
+     "Inclusions",
+     "Exclusions",
+     "Decrees"
+    ]
+   }
+  },
+  "42:23.1#0": {
+   "qid": "42:23.1#0",
+   "q": "מה פירוש \"כי שמע יוסף\"?",
+   "options": [
+    "הבין לשונם",
+    "הקשיב בסתר",
+    "שמע מריגול"
+   ],
+   "en": {
+    "q": "What does 'ki shomea Yosef' mean?",
+    "o": [
+     "Understood their language",
+     "Listened secretly",
+     "Heard from spies"
+    ]
+   }
+  },
+  "42:23.2#0": {
+   "qid": "42:23.2#0",
+   "q": "מדוע סברו שיוסף אינו מבין עברית?",
+   "options": [
+    "היה מתורגמן",
+    "דיבר רק מצרית",
+    "לבש בגדי מצרים"
+   ],
+   "en": {
+    "q": "Why did they think Yosef didn't know Hebrew?",
+    "o": [
+     "There was an interpreter",
+     "Spoke only Egyptian",
+     "Wore Egyptian garb"
+    ]
+   }
+  },
+  "42:23.2#1": {
+   "qid": "42:23.2#1",
+   "q": "אילו לשונות ידע המליץ?",
+   "options": [
+    "עברי ומצרי",
+    "עברי וארמי",
+    "מצרי וכנעני"
+   ],
+   "en": {
+    "q": "Which languages did the interpreter know?",
+    "o": [
+     "Hebrew and Egyptian",
+     "Hebrew and Aramaic",
+     "Egyptian and Canaanite"
+    ]
+   }
+  },
+  "42:23.2#2": {
+   "qid": "42:23.2#2",
+   "q": "המליץ תירגם לפי רש״י?",
+   "options": [
+    "לשני הצדדים",
+    "רק ליוסף",
+    "רק לאחים"
+   ],
+   "en": {
+    "q": "The interpreter translated per Rashi?",
+    "o": [
+     "For both sides",
+     "Only for Yosef",
+     "Only for brothers"
+    ]
+   }
+  },
+  "42:23.3#0": {
+   "qid": "42:23.3#0",
+   "q": "מיהו \"המליץ\" לפי רש״י?",
+   "options": [
+    "מנשה",
+    "אפרים",
+    "פוטיפר"
+   ],
+   "en": {
+    "q": "Who is 'the interpreter' per Rashi?",
+    "o": [
+     "Menashe",
+     "Ephraim",
+     "Potiphar"
+    ]
+   }
+  },
+  "42:24.1#0": {
+   "qid": "42:24.1#0",
+   "q": "מדוע \"ויסב מעליהם\"?",
+   "options": [
+    "שלא יראוהו בוכה",
+    "להראות כעס",
+    "לדבר עם שריו"
+   ],
+   "en": {
+    "q": "Why did he turn away from them?",
+    "o": [
+     "So they won't see him cry",
+     "To show anger",
+     "To speak with officers"
+    ]
+   }
+  },
+  "42:24.2#0": {
+   "qid": "42:24.2#0",
+   "q": "מדוע בכה יוסף?",
+   "options": [
+    "שמע חרטתם",
+    "נזכר באביו",
+    "חשש על בנימין"
+   ],
+   "en": {
+    "q": "Why did Yosef cry?",
+    "o": [
+     "Heard their remorse",
+     "Remembered his father",
+     "Feared for Binyamin"
+    ]
+   }
+  },
+  "42:24.3#0": {
+   "qid": "42:24.3#0",
+   "q": "בפירוש הראשון, מדוע אסר את שמעון?",
+   "options": [
+    "השליכו לבור",
+    "היה הבכור",
+    "היה החלש"
+   ],
+   "en": {
+    "q": "In the first explanation, why imprison Shimon?",
+    "o": [
+     "Threw him in pit",
+     "Was the firstborn",
+     "Was the weakest"
+    ]
+   }
+  },
+  "42:24.3#1": {
+   "qid": "42:24.3#1",
+   "q": "בפירוש השני, ממה חשש יוסף?",
+   "options": [
+    "יתייעצו להורגו",
+    "ישכנעו לברוח",
+    "יגלו זהותו"
+   ],
+   "en": {
+    "q": "In the second explanation, what did Yosef fear?",
+    "o": [
+     "They'd plot to kill him",
+     "They'd convince to flee",
+     "They'd reveal his identity"
+    ]
+   }
+  }
+ },
+ "kept": {}
+}

@@ -1,0 +1,209 @@
+{
+ "good": {
+  "24:55.2#0": {
+   "qid": "24:55.2#0",
+   "q": "כמה זמן הם \"ימים\" לפי רש\"י?",
+   "options": [
+    "שנה",
+    "שבעה",
+    "שלושים"
+   ],
+   "en": {
+    "q": "How long is 'yamim' according to Rashi?",
+    "o": [
+     "Year",
+     "Seven days",
+     "Thirty days"
+    ]
+   }
+  },
+  "24:55.3#0": {
+   "qid": "24:55.3#0",
+   "q": "כמה חדשים הם \"עשור\"?",
+   "options": [
+    "עשרה",
+    "שלושה",
+    "ששה"
+   ],
+   "en": {
+    "q": "How many months is 'asor'?",
+    "o": [
+     "Ten",
+     "Three",
+     "Six"
+    ]
+   }
+  },
+  "24:60.1#0": {
+   "qid": "24:60.1#0",
+   "q": "לאיזו ברכה כיוונו ב\"לאלפי רבבה\"?",
+   "options": [
+    "ברכת העקדה",
+    "ברכת יעקב לנכדיו",
+    "ברכת משה לשבטים"
+   ],
+   "en": {
+    "q": "Which blessing did 'thousands of myriads' echo?",
+    "o": [
+     "Akeida blessing",
+     "Jacob's blessing to grandsons",
+     "Moses' blessing to tribes"
+    ]
+   }
+  },
+  "24:63.1#0": {
+   "qid": "24:63.1#0",
+   "q": "מה פירוש \"לשוח\" לפי רש\"י?",
+   "options": [
+    "תפלה",
+    "נטיעה",
+    "התבוננות"
+   ],
+   "en": {
+    "q": "What does 'lasuach' mean per Rashi?",
+    "o": [
+     "Prayer",
+     "Planting",
+     "Contemplation"
+    ]
+   }
+  },
+  "24:64.1#0": {
+   "qid": "24:64.1#0",
+   "q": "מדוע נדהמה רבקה כשראתה את יצחק?",
+   "options": [
+    "מראהו היה הדור",
+    "הכירתו מחלום",
+    "נבהלה מלבושו"
+   ],
+   "en": {
+    "q": "Why was Rivka startled seeing Yitzchak?",
+    "o": [
+     "His majestic appearance",
+     "Recognized from a dream",
+     "His unusual clothing"
+    ]
+   }
+  },
+  "24:66.1#0": {
+   "qid": "24:66.1#0",
+   "q": "מה סיפר העבד ליצחק?",
+   "options": [
+    "הנסים שארעו לו",
+    "יחוס משפחת רבקה",
+    "המתנות שחילק"
+   ],
+   "en": {
+    "q": "What did the servant tell Yitzchak?",
+    "o": [
+     "The miracles that occurred",
+     "Rivka's family lineage",
+     "The gifts he distributed"
+    ]
+   }
+  },
+  "24:58.1#0": {
+   "qid": "24:58.1#0",
+   "q": "\"אלך\" — מרצון של מי?",
+   "options": [
+    "מעצמה",
+    "ממשפחתה",
+    "מאליעזר"
+   ],
+   "en": {
+    "q": "\"I will go\" — by whose will?",
+    "o": [
+     "Her own",
+     "Her family's",
+     "Eliezer's"
+    ]
+   }
+  },
+  "24:62.1#0": {
+   "qid": "24:62.1#0",
+   "q": "למה הלך יצחק לבאר לחי ראי?",
+   "options": [
+    "להביא הגר לאברהם",
+    "להתפלל במדבר",
+    "לחפור בארות"
+   ],
+   "en": {
+    "q": "Why did Yitzchak go to Be'er Lachai Ro'i?",
+    "o": [
+     "Bring Hagar to Avraham",
+     "Pray in desert",
+     "Dig wells"
+    ]
+   }
+  },
+  "24:62.2#0": {
+   "qid": "24:62.2#0",
+   "q": "למה ישב יצחק בנגב?",
+   "options": [
+    "קרוב לבאר",
+    "רועה צאן",
+    "בורח מאויבים"
+   ],
+   "en": {
+    "q": "Why did Yitzchak dwell in the Negev?",
+    "o": [
+     "Near the well",
+     "Shepherding flocks",
+     "Fleeing enemies"
+    ]
+   }
+  },
+  "24:64.2#0": {
+   "qid": "24:64.2#0",
+   "q": "מה פירוש \"ותפל\" לפי רש\"י?",
+   "options": [
+    "הטתה עצמה",
+    "נפלה ממש",
+    "קפצה ורצה"
+   ],
+   "en": {
+    "q": "What does \"vatipol\" mean per Rashi?",
+    "o": [
+     "Leaned down",
+     "Actually fell",
+     "Jumped and ran"
+    ]
+   }
+  },
+  "24:65.1#0": {
+   "qid": "24:65.1#0",
+   "q": "\"ותתכס\" היא צורת מה?",
+   "options": [
+    "התפעל",
+    "ציווי",
+    "רבים"
+   ],
+   "en": {
+    "q": "\"Vatitkas\" is what conjugation?",
+    "o": [
+     "Reflexive",
+     "Imperative",
+     "Plural"
+    ]
+   }
+  },
+  "24:57.1#0": {
+   "qid": "24:57.1#0",
+   "q": "מה לומדים מ\"ונשאלה את פיה\"?",
+   "options": [
+    "מדעתה",
+    "מאביה",
+    "מאחיה"
+   ],
+   "en": {
+    "q": "What is learned from 'and ask her'?",
+    "o": [
+     "Her consent",
+     "Her father",
+     "Her brother"
+    ]
+   }
+  }
+ },
+ "kept": {}
+}

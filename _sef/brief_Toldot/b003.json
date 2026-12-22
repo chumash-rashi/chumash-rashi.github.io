@@ -1,0 +1,198 @@
+{
+ "good": {
+  "25:27.1#0": {
+   "qid": "25:27.1#0",
+   "q": "בגיל כמה נבדלו יעקב ועשו?",
+   "options": [
+    "שלוש-עשרה",
+    "שלוש",
+    "שבע"
+   ],
+   "en": {
+    "q": "At what age did Jacob and Esau diverge?",
+    "o": [
+     "Thirteen",
+     "Three",
+     "Seven"
+    ]
+   }
+  },
+  "25:27.2#0": {
+   "qid": "25:27.2#0",
+   "q": "כיצד צד עשו את אביו?",
+   "options": [
+    "בדיבורו",
+    "בקשתו",
+    "במטעמיו"
+   ],
+   "en": {
+    "q": "How did Esau trap his father?",
+    "o": [
+     "With words",
+     "With his bow",
+     "With delicacies"
+    ]
+   }
+  },
+  "25:27.2#1": {
+   "qid": "25:27.2#1",
+   "q": "מה חשב יצחק כשעשו שאל על מעשר?",
+   "options": [
+    "מדקדק במצוות",
+    "רוצה לבשל",
+    "מבקש כסף"
+   ],
+   "en": {
+    "q": "What did Isaac think when Esau asked about tithes?",
+    "o": [
+     "Meticulous in mitzvot",
+     "Wants to cook",
+     "Asking for money"
+    ]
+   }
+  },
+  "25:27.3#0": {
+   "qid": "25:27.3#0",
+   "q": "מהו ״איש שדה״ לפי רש״י?",
+   "options": [
+    "אדם בטל",
+    "חקלאי",
+    "נוסע"
+   ],
+   "en": {
+    "q": "What is 'man of the field' per Rashi?",
+    "o": [
+     "Idle person",
+     "Farmer",
+     "Traveler"
+    ]
+   }
+  },
+  "25:27.4#0": {
+   "qid": "25:27.4#0",
+   "q": "מהו ״תם״ לפי רש״י?",
+   "options": [
+    "אינו חריף לרמות",
+    "שלם בגופו",
+    "חכם בתורה"
+   ],
+   "en": {
+    "q": "What does 'tam' mean per Rashi?",
+    "o": [
+     "Not shrewd to deceive",
+     "Physically whole",
+     "Torah scholar"
+    ]
+   }
+  },
+  "25:27.5#0": {
+   "qid": "25:27.5#0",
+   "q": "של מי ה״אהלים״ שישב בהם יעקב?",
+   "options": [
+    "שם ועבר",
+    "אברהם ויצחק",
+    "אביו ואמו"
+   ],
+   "en": {
+    "q": "Whose 'tents' did Jacob sit in?",
+    "o": [
+     "Shem and Ever",
+     "Abraham and Isaac",
+     "Father and mother"
+    ]
+   }
+  },
+  "25:28.1#0": {
+   "qid": "25:28.1#0",
+   "q": "לפי התרגום, ״בפיו״ של מי?",
+   "options": [
+    "יצחק",
+    "עשו",
+    "יעקב"
+   ],
+   "en": {
+    "q": "Per Targum, whose 'mouth'?",
+    "o": [
+     "Isaac",
+     "Esau",
+     "Jacob"
+    ]
+   }
+  },
+  "25:28.1#1": {
+   "qid": "25:28.1#1",
+   "q": "לפי המדרש, מה עשה עשו ״בפיו״?",
+   "options": [
+    "רימה את אביו",
+    "שיבח את אמו",
+    "בירך על אוכל"
+   ],
+   "en": {
+    "q": "Per Midrash, what did Esau do 'with his mouth'?",
+    "o": [
+     "Deceived his father",
+     "Praised his mother",
+     "Blessed over food"
+    ]
+   }
+  },
+  "25:29.1#0": {
+   "qid": "25:29.1#0",
+   "q": "מהו ״ויזד״ לפי רש״י?",
+   "options": [
+    "בישול",
+    "זדון",
+    "הכנה"
+   ],
+   "en": {
+    "q": "What does 'vayazed' mean per Rashi?",
+    "o": [
+     "Cooking",
+     "Wickedness",
+     "Preparation"
+    ]
+   }
+  },
+  "25:29.2#0": {
+   "qid": "25:29.2#0",
+   "q": "ממה היה עשו ״עיף״ לפי רש״י?",
+   "options": [
+    "רציחה",
+    "ציד",
+    "עבודה"
+   ],
+   "en": {
+    "q": "Why was Esau 'tired' per Rashi?",
+    "o": [
+     "Murder",
+     "Hunting",
+     "Labor"
+    ]
+   }
+  },
+  "25:30.1#0": {
+   "qid": "25:30.1#0",
+   "q": "כיצד ביקש עשו לאכול את הנזיד?",
+   "options": [
+    "שישפכו לפיו",
+    "שיטעם מעט",
+    "שיאכל בכף"
+   ],
+   "en": {
+    "q": "How did Esau ask to eat the stew?",
+    "o": [
+     "Poured into mouth",
+     "Taste a little",
+     "Eat with spoon"
+    ]
+   }
+  }
+ },
+ "kept": {
+  "25:30.2#0": {
+   "q": null,
+   "options": null,
+   "why": "too long or malformed: one or two words per answer"
+  }
+ }
+}

@@ -1,0 +1,209 @@
+{
+ "good": {
+  "20:12.2#0": {
+   "qid": "20:12.2#0",
+   "q": "מי היה מאם אחרת לפי רש\"י?",
+   "options": [
+    "הרן",
+    "נחור",
+    "לוט"
+   ],
+   "en": {
+    "q": "Who was from a different mother per Rashi?",
+    "o": [
+     "Haran",
+     "Nahor",
+     "Lot"
+    ]
+   }
+  },
+  "20:13.1#0": {
+   "qid": "20:13.1#0",
+   "q": "אברהם חשש לעבור במקומות של?",
+   "options": [
+    "רשעים",
+    "כהנים",
+    "נביאים"
+   ],
+   "en": {
+    "q": "Avraham feared passing through places of?",
+    "o": [
+     "wicked people",
+     "priests",
+     "prophets"
+    ]
+   }
+  },
+  "20:13.2#0": {
+   "qid": "20:13.2#0",
+   "q": "\"התעו\" ברבים כדרך כל לשון?",
+   "options": [
+    "אלהות",
+    "נבואה",
+    "חכמה"
+   ],
+   "en": {
+    "q": "'Hit'u' is plural as is all language of?",
+    "o": [
+     "divinity",
+     "prophecy",
+     "wisdom"
+    ]
+   }
+  },
+  "20:13.2#1": {
+   "qid": "20:13.2#1",
+   "q": "מה משמעות \"התעו\" לפי רש\"י?",
+   "options": [
+    "נדודים",
+    "הטעיה",
+    "הסתרה"
+   ],
+   "en": {
+    "q": "What does 'hit'u' mean per Rashi?",
+    "o": [
+     "wandering",
+     "misleading",
+     "concealment"
+    ]
+   }
+  },
+  "20:13.3#0": {
+   "qid": "20:13.3#0",
+   "q": "מה פירוש \"לי\" ב\"אמרי לי\"?",
+   "options": [
+    "עלי",
+    "תחתי",
+    "כנגדי"
+   ],
+   "en": {
+    "q": "What does 'li' mean in 'imri li'?",
+    "o": [
+     "about me",
+     "instead of me",
+     "opposite me"
+    ]
+   }
+  },
+  "20:14.1#0": {
+   "qid": "20:14.1#0",
+   "q": "אבימלך נתן מתנות כדי שאברהם?",
+   "options": [
+    "יתפלל עליו",
+    "יעזוב ארצו",
+    "ימחל לו"
+   ],
+   "en": {
+    "q": "Avimelech gave gifts so Avraham would?",
+    "o": [
+     "pray for him",
+     "leave his land",
+     "forgive him"
+    ]
+   }
+  },
+  "20:15.1#0": {
+   "qid": "20:15.1#0",
+   "q": "פרעה שילח את אברהם כי מצרים שטופי?",
+   "options": [
+    "זימה",
+    "אלימות",
+    "גזל"
+   ],
+   "en": {
+    "q": "Pharaoh sent Avraham away as Egyptians were steeped in?",
+    "o": [
+     "immorality",
+     "violence",
+     "theft"
+    ]
+   }
+  },
+  "20:16.1#0": {
+   "qid": "20:16.1#0",
+   "q": "מטרת דברי אבימלך לשרה?",
+   "options": [
+    "לפייסה",
+    "לנזפה",
+    "להזהירה"
+   ],
+   "en": {
+    "q": "Purpose of Avimelech's words to Sarah?",
+    "o": [
+     "appease her",
+     "rebuke her",
+     "warn her"
+    ]
+   }
+  },
+  "20:16.2#0": {
+   "qid": "20:16.2#0",
+   "q": "הממון מוכיח שאבימלך החזיר שרה?",
+   "options": [
+    "בעל כורחו",
+    "מרצונו",
+    "בחשאי"
+   ],
+   "en": {
+    "q": "The money proves Avimelech returned Sarah?",
+    "o": [
+     "against his will",
+     "willingly",
+     "secretly"
+    ]
+   }
+  },
+  "20:16.3#0": {
+   "qid": "20:16.3#0",
+   "q": "\"ואת כל\" היינו כל?",
+   "options": [
+    "באי עולם",
+    "רכושה",
+    "משפחתה"
+   ],
+   "en": {
+    "q": "'Ve'et kol' means all?",
+    "o": [
+     "the world",
+     "her property",
+     "her family"
+    ]
+   }
+  },
+  "20:16.4#0": {
+   "qid": "20:16.4#0",
+   "q": "מה פירוש \"ונכחת\"?",
+   "options": [
+    "הוכחה",
+    "נזיפה",
+    "התנצלות"
+   ],
+   "en": {
+    "q": "What does 'venokhakhat' mean?",
+    "o": [
+     "proof",
+     "rebuke",
+     "apology"
+    ]
+   }
+  },
+  "20:17.1#0": {
+   "qid": "20:17.1#0",
+   "q": "\"וילדו\" היינו שנפתחו?",
+   "options": [
+    "נקביהם",
+    "עיניהם",
+    "לבותיהם"
+   ],
+   "en": {
+    "q": "'Vayeldu' means their ___ opened?",
+    "o": [
+     "orifices",
+     "eyes",
+     "hearts"
+    ]
+   }
+  }
+ },
+ "kept": {}
+}

@@ -1,0 +1,209 @@
+{
+ "good": {
+  "43:30.1#7": {
+   "qid": "43:30.1#7",
+   "q": "\"אשבאל\" על שם מה לפי רש\"י?",
+   "options": [
+    "ששבאו אל",
+    "שנשבע לאל",
+    "שנלחם באל"
+   ],
+   "en": {
+    "q": "What does \"Ashbel\" mean per Rashi?",
+    "o": [
+     "God took him",
+     "swore to God",
+     "fought God"
+    ]
+   }
+  },
+  "43:30.1#8": {
+   "qid": "43:30.1#8",
+   "q": "\"גרא\" על שם מה לפי רש\"י?",
+   "options": [
+    "באכסניא",
+    "מביתו",
+    "מאחיו"
+   ],
+   "en": {
+    "q": "\"Gera\" means he dwelled where?",
+    "o": [
+     "in lodging",
+     "from home",
+     "from brothers"
+    ]
+   }
+  },
+  "43:30.1#9": {
+   "qid": "43:30.1#9",
+   "q": "\"נעמן\" על שם שהיה מה?",
+   "options": [
+    "נעים",
+    "נאמן",
+    "נבון"
+   ],
+   "en": {
+    "q": "\"Naaman\" means he was what?",
+    "o": [
+     "pleasant",
+     "faithful",
+     "wise"
+    ]
+   }
+  },
+  "43:30.1#10": {
+   "qid": "43:30.1#10",
+   "q": "\"אחי וראש\" על שם מה לפי רש\"י?",
+   "options": [
+    "אחי וראשי",
+    "אחי הבכור",
+    "אחי הגדול"
+   ],
+   "en": {
+    "q": "\"Achi V'Rosh\" means what per Rashi?",
+    "o": [
+     "my brother and head",
+     "my first brother",
+     "my elder brother"
+    ]
+   }
+  },
+  "43:30.1#11": {
+   "qid": "43:30.1#11",
+   "q": "\"מפים\" - מפי מי למד?",
+   "options": [
+    "אביו",
+    "רבו",
+    "אמו"
+   ],
+   "en": {
+    "q": "\"Mupim\" - from whose mouth did he learn?",
+    "o": [
+     "his father",
+     "his teacher",
+     "his mother"
+    ]
+   }
+  },
+  "43:30.1#12": {
+   "qid": "43:30.1#12",
+   "q": "באיזו מסכת מובא ענין שמות בני בנימין?",
+   "options": [
+    "סוטה",
+    "סנהדרין",
+    "מגילה"
+   ],
+   "en": {
+    "q": "Which tractate discusses names of Benjamin's sons?",
+    "o": [
+     "Sotah",
+     "Sanhedrin",
+     "Megillah"
+    ]
+   }
+  },
+  "43:30.1#13": {
+   "qid": "43:30.1#13",
+   "q": "מתי נכמרו רחמי יוסף לפי רש\"י?",
+   "options": [
+    "ששמע השמות",
+    "שראה פניו",
+    "שנגע בו"
+   ],
+   "en": {
+    "q": "When were Joseph's feelings stirred per Rashi?",
+    "o": [
+     "heard the names",
+     "saw his face",
+     "touched him"
+    ]
+   }
+  },
+  "43:30.1#14": {
+   "qid": "43:30.1#14",
+   "q": "\"בלע\" - נבלע בין מי?",
+   "options": [
+    "האומות",
+    "האחים",
+    "הסוחרים"
+   ],
+   "en": {
+    "q": "\"Bela\" - swallowed among whom?",
+    "o": [
+     "the nations",
+     "the brothers",
+     "the merchants"
+    ]
+   }
+  },
+  "43:30.1#15": {
+   "qid": "43:30.1#15",
+   "q": "\"חפים\" על שם מה לפי רש\"י?",
+   "options": [
+    "לא ראו חופתם",
+    "חיפה מעשיו",
+    "חפץ לראותו"
+   ],
+   "en": {
+    "q": "\"Huppim\" refers to what per Rashi?",
+    "o": [
+     "missed each other's wedding",
+     "concealed deeds",
+     "longed to see him"
+    ]
+   }
+  },
+  "43:30.1#16": {
+   "qid": "43:30.1#16",
+   "q": "\"ארד\" - ירד לבין מי?",
+   "options": [
+    "האומות",
+    "האחים",
+    "העבדים"
+   ],
+   "en": {
+    "q": "\"Ard\" - descended among whom?",
+    "o": [
+     "the nations",
+     "the brothers",
+     "the slaves"
+    ]
+   }
+  },
+  "43:30.1#17": {
+   "qid": "43:30.1#17",
+   "q": "מה שאל יוסף את בנימין אחרי ששמע שאחיו נעלם?",
+   "options": [
+    "יש לך בנים",
+    "מה שם אחיך",
+    "איפה אביך"
+   ],
+   "en": {
+    "q": "What did Joseph ask after hearing his brother vanished?",
+    "o": [
+     "have you children",
+     "what's your brother's name",
+     "where's your father"
+    ]
+   }
+  },
+  "43:30.1#18": {
+   "qid": "43:30.1#18",
+   "q": "מה שאל יוסף אחרי ששמע שיש לבנימין עשרה בנים?",
+   "options": [
+    "שמותם",
+    "גילם",
+    "מקומם"
+   ],
+   "en": {
+    "q": "What did Joseph ask after hearing of ten sons?",
+    "o": [
+     "their names",
+     "their ages",
+     "their location"
+    ]
+   }
+  }
+ },
+ "kept": {}
+}

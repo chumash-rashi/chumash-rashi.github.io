@@ -1,0 +1,209 @@
+{
+ "good": {
+  "37:11.1#0": {
+   "qid": "37:11.1#0",
+   "q": "מה עשה יעקב עם הדבר לפי רש״י?",
+   "options": [
+    "המתין",
+    "הסתיר",
+    "רשם"
+   ],
+   "en": {
+    "q": "What did Jacob do with the matter according to Rashi?",
+    "o": [
+     "Waited",
+     "Concealed",
+     "Recorded"
+    ]
+   }
+  },
+  "37:12.1#0": {
+   "qid": "37:12.1#0",
+   "q": "הנקודות על \"את\" מלמדות שהאחים רעו את?",
+   "options": [
+    "עצמם",
+    "טלאים",
+    "עיזים"
+   ],
+   "en": {
+    "q": "The dots on \"et\" teach the brothers were tending?",
+    "o": [
+     "Themselves",
+     "Lambs",
+     "Goats"
+    ]
+   }
+  },
+  "37:13.1#0": {
+   "qid": "37:13.1#0",
+   "q": "\"הנני\" מלמדת על ענוה ועל?",
+   "options": [
+    "זריזות",
+    "גבורה",
+    "חכמה"
+   ],
+   "en": {
+    "q": "\"Hineni\" teaches humility and?",
+    "o": [
+     "Alacrity",
+     "Bravery",
+     "Wisdom"
+    ]
+   }
+  },
+  "37:14.1#0": {
+   "qid": "37:14.1#0",
+   "q": "מדוע \"מעמק חברון\" אינו כפשוטו?",
+   "options": [
+    "חברון בהר",
+    "חברון במדבר",
+    "חברון בנגב"
+   ],
+   "en": {
+    "q": "Why isn't \"from the valley of Hebron\" literal?",
+    "o": [
+     "Hebron is mountainous",
+     "Hebron is desert",
+     "Hebron is in Negev"
+    ]
+   }
+  },
+  "37:14.2#0": {
+   "qid": "37:14.2#0",
+   "q": "לפי רש״י, שכם הוא מקום מוכן ל?",
+   "options": [
+    "פורענות",
+    "ברכה",
+    "מלחמה"
+   ],
+   "en": {
+    "q": "According to Rashi, Shechem is a place destined for?",
+    "o": [
+     "Calamity",
+     "Blessing",
+     "War"
+    ]
+   }
+  },
+  "37:15.1#0": {
+   "qid": "37:15.1#0",
+   "q": "מיהו ה\"איש\" שמצא את יוסף?",
+   "options": [
+    "גבריאל",
+    "מיכאל",
+    "רפאל"
+   ],
+   "en": {
+    "q": "Who is the \"man\" who found Joseph?",
+    "o": [
+     "Gabriel",
+     "Michael",
+     "Raphael"
+    ]
+   }
+  },
+  "37:17.1#0": {
+   "qid": "37:17.1#0",
+   "q": "\"נסעו מזה\" — הסיעו עצמם מן ה?",
+   "options": [
+    "אחוה",
+    "עדר",
+    "משפחה"
+   ],
+   "en": {
+    "q": "\"They departed from here\" — removed themselves from?",
+    "o": [
+     "Brotherhood",
+     "Flock",
+     "Family"
+    ]
+   }
+  },
+  "37:17.2#0": {
+   "qid": "37:17.2#0",
+   "q": "\"דתינה\" בדרש — לבקש נכלי?",
+   "options": [
+    "דתות",
+    "מלכות",
+    "כשפים"
+   ],
+   "en": {
+    "q": "\"Dotainah\" homiletically — to seek pretexts of?",
+    "o": [
+     "Laws",
+     "Royalty",
+     "Sorcery"
+    ]
+   }
+  },
+  "37:18.1#0": {
+   "qid": "37:18.1#0",
+   "q": "\"ויתנכלו\" — נתמלאו נכלים ו?",
+   "options": [
+    "ערמומיות",
+    "רחמים",
+    "פחד"
+   ],
+   "en": {
+    "q": "\"Vayitnaklu\" — filled with plots and?",
+    "o": [
+     "Cunning",
+     "Mercy",
+     "Fear"
+    ]
+   }
+  },
+  "37:18.2#0": {
+   "qid": "37:18.2#0",
+   "q": "רש״י מפרש \"אתו\" כמו?",
+   "options": [
+    "אליו",
+    "אותו",
+    "עליו"
+   ],
+   "en": {
+    "q": "Rashi explains \"ito\" as meaning?",
+    "o": [
+     "Toward him",
+     "Him directly",
+     "Upon him"
+    ]
+   }
+  },
+  "37:20.1#0": {
+   "qid": "37:20.1#0",
+   "q": "מי אומר \"ונראה מה יהיו חלמתיו\"?",
+   "options": [
+    "רוח הקודש",
+    "האחים",
+    "יעקב"
+   ],
+   "en": {
+    "q": "Who says \"let us see what becomes of his dreams\"?",
+    "o": [
+     "Divine Spirit",
+     "The brothers",
+     "Jacob"
+    ]
+   }
+  },
+  "37:21.1#0": {
+   "qid": "37:21.1#0",
+   "q": "\"לא נכנו נפש\" — מכת נפש היא?",
+   "options": [
+    "מיתה",
+    "חבלה",
+    "קללה"
+   ],
+   "en": {
+    "q": "\"Let us not strike his soul\" — a soul-blow is?",
+    "o": [
+     "Death",
+     "Injury",
+     "Curse"
+    ]
+   }
+  }
+ },
+ "kept": {}
+}

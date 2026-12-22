@@ -1,0 +1,209 @@
+{
+ "good": {
+  "42:9.2#6": {
+   "qid": "42:9.2#6",
+   "q": "\"בדק הבית\" מופיע בספר?",
+   "options": [
+    "מלכים ב",
+    "שמואל א",
+    "ישעיהו"
+   ],
+   "en": {
+    "q": "\"Repair of the house\" is from which book?",
+    "o": [
+     "Kings II",
+     "Samuel I",
+     "Isaiah"
+    ]
+   }
+  },
+  "42:10.1#0": {
+   "qid": "42:10.1#0",
+   "q": "\"לא אדני\" פירושו אל תאמר?",
+   "options": [
+    "כן",
+    "שוב",
+    "כלום"
+   ],
+   "en": {
+    "q": "\"No, my lord\" means do not say?",
+    "o": [
+     "so",
+     "again",
+     "anything"
+    ]
+   }
+  },
+  "42:11.1#0": {
+   "qid": "42:11.1#0",
+   "q": "רוח הקודש כי כללו ב\"כלנו\" את?",
+   "options": [
+    "יוסף",
+    "בנימין",
+    "יעקב"
+   ],
+   "en": {
+    "q": "Holy spirit because \"all of us\" included?",
+    "o": [
+     "Joseph",
+     "Benjamin",
+     "Jacob"
+    ]
+   }
+  },
+  "42:11.1#1": {
+   "qid": "42:11.1#1",
+   "q": "יוסף נכלל ב\"כלנו\" כי גם הוא בן?",
+   "options": [
+    "אביהם",
+    "לבן",
+    "עשו"
+   ],
+   "en": {
+    "q": "Joseph included in \"all of us\" because he's son of?",
+    "o": [
+     "their father",
+     "Laban",
+     "Esau"
+    ]
+   }
+  },
+  "42:11.2#0": {
+   "qid": "42:11.2#0",
+   "q": "\"כנים\" פירושו?",
+   "options": [
+    "אמתיים",
+    "ענווים",
+    "חזקים"
+   ],
+   "en": {
+    "q": "What does \"kenim\" mean?",
+    "o": [
+     "truthful",
+     "humble",
+     "strong"
+    ]
+   }
+  },
+  "42:11.2#1": {
+   "qid": "42:11.2#1",
+   "q": "הדוגמה השניה ל\"כנים\" מספר?",
+   "options": [
+    "במדבר",
+    "דברים",
+    "שופטים"
+   ],
+   "en": {
+    "q": "Second example for \"kenim\" from which book?",
+    "o": [
+     "Numbers",
+     "Deuteronomy",
+     "Judges"
+    ]
+   }
+  },
+  "42:11.2#2": {
+   "qid": "42:11.2#2",
+   "q": "הדוגמה השלישית ל\"כנים\" מספר?",
+   "options": [
+    "ישעיהו",
+    "ירמיהו",
+    "יחזקאל"
+   ],
+   "en": {
+    "q": "Third example for \"kenim\" from which book?",
+    "o": [
+     "Isaiah",
+     "Jeremiah",
+     "Ezekiel"
+    ]
+   }
+  },
+  "42:12.1#0": {
+   "qid": "42:12.1#0",
+   "q": "האחים נכנסו בכמה שערים?",
+   "options": [
+    "עשרה",
+    "שנים",
+    "חמישה"
+   ],
+   "en": {
+    "q": "Brothers entered through how many gates?",
+    "o": [
+     "ten",
+     "two",
+     "five"
+    ]
+   }
+  },
+  "42:12.1#1": {
+   "qid": "42:12.1#1",
+   "q": "מקור עשרת השערים?",
+   "options": [
+    "בראשית רבה",
+    "מדרש תנחומא",
+    "ילקוט שמעוני"
+   ],
+   "en": {
+    "q": "Source for the ten gates?",
+    "o": [
+     "Bereishit Rabbah",
+     "Midrash Tanchuma",
+     "Yalkut Shimoni"
+    ]
+   }
+  },
+  "42:13.1#0": {
+   "qid": "42:13.1#0",
+   "q": "האחים נתפזרו בעיר לבקש את?",
+   "options": [
+    "אחיהם",
+    "אביהם",
+    "אמם"
+   ],
+   "en": {
+    "q": "Brothers scattered in city to seek?",
+    "o": [
+     "their brother",
+     "their father",
+     "their mother"
+    ]
+   }
+  },
+  "42:14.1#0": {
+   "qid": "42:14.1#0",
+   "q": "\"הוא אשר דברתי\" בפשט - דבריו הם?",
+   "options": [
+    "אמת",
+    "אזהרה",
+    "גזירה"
+   ],
+   "en": {
+    "q": "\"That is what I said\" in pshat - his words are?",
+    "o": [
+     "truth",
+     "warning",
+     "decree"
+    ]
+   }
+  },
+  "42:14.1#1": {
+   "qid": "42:14.1#1",
+   "q": "במדרש, יוסף האשימם שבאו?",
+   "options": [
+    "להרוג",
+    "לסחור",
+    "לגנוב"
+   ],
+   "en": {
+    "q": "In midrash, Joseph accused them of coming to?",
+    "o": [
+     "kill",
+     "trade",
+     "steal"
+    ]
+   }
+  }
+ },
+ "kept": {}
+}

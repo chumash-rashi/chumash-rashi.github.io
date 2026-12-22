@@ -1,0 +1,209 @@
+{
+ "good": {
+  "41:16.1#1": {
+   "qid": "41:16.1#1",
+   "q": "\"אלהים יענה\" – יענה היינו?",
+   "options": [
+    "יתן עניה",
+    "ישלח פתרון",
+    "ישיב תשובה"
+   ],
+   "en": {
+    "q": "\"God will answer\" – meaning of 'answer'?",
+    "o": [
+     "give a response",
+     "send a solution",
+     "reply directly"
+    ]
+   }
+  },
+  "41:19.1#0": {
+   "qid": "41:19.1#0",
+   "q": "מה פירוש \"דלות\"?",
+   "options": [
+    "כחושות",
+    "עניות",
+    "נמוכות"
+   ],
+   "en": {
+    "q": "What does \"dalot\" mean?",
+    "o": [
+     "emaciated",
+     "poor",
+     "short"
+    ]
+   }
+  },
+  "41:19.1#1": {
+   "qid": "41:19.1#1",
+   "q": "מאיזה פסוק הראיה ש\"דלות\" היינו כחושות?",
+   "options": [
+    "שמואל ב י\"ג",
+    "שופטים ו",
+    "ישעיה מ"
+   ],
+   "en": {
+    "q": "Which verse proves \"dalot\" means emaciated?",
+    "o": [
+     "Samuel II 13",
+     "Judges 6",
+     "Isaiah 40"
+    ]
+   }
+  },
+  "41:19.1#2": {
+   "qid": "41:19.1#2",
+   "q": "\"מדוע אתה ככה דל\" נאמר על?",
+   "options": [
+    "אמנון",
+    "אבשלום",
+    "דוד"
+   ],
+   "en": {
+    "q": "\"Why are you so thin\" was said about?",
+    "o": [
+     "Amnon",
+     "Absalom",
+     "David"
+    ]
+   }
+  },
+  "41:19.2#0": {
+   "qid": "41:19.2#0",
+   "q": "\"רקות\" היינו חסרות?",
+   "options": [
+    "בשר",
+    "עור",
+    "דם"
+   ],
+   "en": {
+    "q": "\"Rakot\" means lacking?",
+    "o": [
+     "flesh",
+     "skin",
+     "blood"
+    ]
+   }
+  },
+  "41:19.2#1": {
+   "qid": "41:19.2#1",
+   "q": "\"רקות\" פירושו חסרי בשר בכל המקרא?",
+   "options": [
+    "כן",
+    "רק כאן",
+    "ברוב המקומות"
+   ],
+   "en": {
+    "q": "Does \"rakot\" mean fleshless throughout Scripture?",
+    "o": [
+     "yes",
+     "only here",
+     "mostly"
+    ]
+   }
+  },
+  "41:23.1#0": {
+   "qid": "41:23.1#0",
+   "q": "\"צנמות\" – קשות כמה?",
+   "options": [
+    "כסלע",
+    "כברזל",
+    "כחול"
+   ],
+   "en": {
+    "q": "\"Tzenumot\" – hard as what?",
+    "o": [
+     "rock",
+     "iron",
+     "sand"
+    ]
+   }
+  },
+  "41:23.1#1": {
+   "qid": "41:23.1#1",
+   "q": "\"צונמא\" בארמית פירושו?",
+   "options": [
+    "סלע",
+    "עץ",
+    "קוץ"
+   ],
+   "en": {
+    "q": "\"Tsunma\" in Aramaic means?",
+    "o": [
+     "rock",
+     "tree",
+     "thorn"
+    ]
+   }
+  },
+  "41:23.1#2": {
+   "qid": "41:23.1#2",
+   "q": "השיבולים הצנומות דומות ל?",
+   "options": [
+    "עץ",
+    "אבן",
+    "קש"
+   ],
+   "en": {
+    "q": "The shriveled stalks resemble?",
+    "o": [
+     "wood",
+     "stone",
+     "straw"
+    ]
+   }
+  },
+  "41:23.1#3": {
+   "qid": "41:23.1#3",
+   "q": "תרגום \"צנמות\" לפי רש\"י?",
+   "options": [
+    "נצן לקין",
+    "צנומן ויבשן",
+    "קשין כאבנא"
+   ],
+   "en": {
+    "q": "Targum of \"tzenumot\" per Rashi?",
+    "o": [
+     "natzan lakin",
+     "tzenuман veyavshan",
+     "kashin ke'avna"
+    ]
+   }
+  },
+  "41:23.1#4": {
+   "qid": "41:23.1#4",
+   "q": "\"נצן\" – אין בהם אלא?",
+   "options": [
+    "הנץ",
+    "הקליפה",
+    "העלים"
+   ],
+   "en": {
+    "q": "\"Natzan\" – they have only?",
+    "o": [
+     "the blossom",
+     "the shell",
+     "the leaves"
+    ]
+   }
+  },
+  "41:23.1#5": {
+   "qid": "41:23.1#5",
+   "q": "למה אין בשיבולים אלא הנץ?",
+   "options": [
+    "נתרוקנו מהזרע",
+    "נשרפו מהשמש",
+    "נתייבשו מהרוח"
+   ],
+   "en": {
+    "q": "Why do the stalks have only blossom?",
+    "o": [
+     "emptied of seed",
+     "burned by sun",
+     "dried by wind"
+    ]
+   }
+  }
+ },
+ "kept": {}
+}

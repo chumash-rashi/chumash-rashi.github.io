@@ -1,0 +1,209 @@
+{
+ "good": {
+  "32:10.1#0": {
+   "qid": "32:10.1#0",
+   "q": "למה חזר יעקב והזכיר שם ה׳?",
+   "options": [
+    "שתי הבטחות",
+    "גדולת ה׳",
+    "מנהג אבותיו"
+   ],
+   "en": {
+    "q": "Why did Yaakov repeat God's name?",
+    "o": [
+     "Two promises",
+     "God's greatness",
+     "Ancestral custom"
+    ]
+   }
+  },
+  "32:11.1#0": {
+   "qid": "32:11.1#0",
+   "q": "מה נתמעט ע״י החסדים שקיבל יעקב?",
+   "options": [
+    "זכויותיו",
+    "עושרו",
+    "כוחו"
+   ],
+   "en": {
+    "q": "What diminished due to kindnesses Yaakov received?",
+    "o": [
+     "His merits",
+     "His wealth",
+     "His strength"
+    ]
+   }
+  },
+  "32:11.2#0": {
+   "qid": "32:11.2#0",
+   "q": "מהי \"האמת\" שה׳ עשה עם יעקב?",
+   "options": [
+    "קיום הבטחותיו",
+    "מידת הדין",
+    "שמירת התורה"
+   ],
+   "en": {
+    "q": "What is 'the truth' God did with Yaakov?",
+    "o": [
+     "Keeping promises",
+     "Strict judgment",
+     "Torah observance"
+    ]
+   }
+  },
+  "32:11.3#0": {
+   "qid": "32:11.3#0",
+   "q": "\"במקלי עברתי\" — מה היה עמו לפי הפשט?",
+   "options": [
+    "מקלו בלבד",
+    "עדר קטן",
+    "אוהל ומזון"
+   ],
+   "en": {
+    "q": "'With my staff I crossed' — what did he have?",
+    "o": [
+     "Only his staff",
+     "Small flock",
+     "Tent and food"
+    ]
+   }
+  },
+  "32:11.3#1": {
+   "qid": "32:11.3#1",
+   "q": "מה עשה יעקב במקלו לפי המדרש?",
+   "options": [
+    "בקע הירדן",
+    "הרג חיות",
+    "בנה מזבח"
+   ],
+   "en": {
+    "q": "What did Yaakov do with his staff (Midrash)?",
+    "o": [
+     "Split the Jordan",
+     "Killed beasts",
+     "Built altar"
+    ]
+   }
+  },
+  "32:12.1#0": {
+   "qid": "32:12.1#0",
+   "q": "מדוע כפל \"מיד אחי מיד עשו\"?",
+   "options": [
+    "אינו נוהג כאח",
+    "חזק בשניהם",
+    "לעורר רחמים"
+   ],
+   "en": {
+    "q": "Why double 'my brother' and 'Esav'?",
+    "o": [
+     "Not acting brotherly",
+     "Strong in both",
+     "To arouse mercy"
+    ]
+   }
+  },
+  "32:13.1#0": {
+   "qid": "32:13.1#0",
+   "q": "\"היטב\" ו\"איטיב\" — בזכות מי?",
+   "options": [
+    "יעקב ואבותיו",
+    "אברהם ויצחק",
+    "יעקב ובניו"
+   ],
+   "en": {
+    "q": "'Heitiv' and 'Eitiv' — whose merit?",
+    "o": [
+     "Yaakov and forefathers",
+     "Avraham and Yitzchak",
+     "Yaakov and sons"
+    ]
+   }
+  },
+  "32:13.2#0": {
+   "qid": "32:13.2#0",
+   "q": "איך הובטח ליעקב \"כחול הים\"?",
+   "options": [
+    "מתוך הבטחת אברהם",
+    "בנבואה נפרדת",
+    "במעמד הר סיני"
+   ],
+   "en": {
+    "q": "How was Yaakov promised 'like sea sand'?",
+    "o": [
+     "Through Avraham's promise",
+     "Separate prophecy",
+     "At Mount Sinai"
+    ]
+   }
+  },
+  "32:14.1#0": {
+   "qid": "32:14.1#0",
+   "q": "מהו \"הבא בידו\" לפי הפשט?",
+   "options": [
+    "ברשותו",
+    "מרגליות",
+    "מעשר"
+   ],
+   "en": {
+    "q": "What is 'what came to his hand' (plain)?",
+    "o": [
+     "His possession",
+     "Pearls",
+     "Tithe"
+    ]
+   }
+  },
+  "32:15.1#0": {
+   "qid": "32:15.1#0",
+   "q": "מה נלמד מיחס זכרים לנקבות במנחה?",
+   "options": [
+    "עונה לפי הטורח",
+    "עשר לכל זכר",
+    "לפי עושר הנותן"
+   ],
+   "en": {
+    "q": "What's learned from male-female ratio in gift?",
+    "o": [
+     "Frequency by workload",
+     "Ten per male",
+     "By giver's wealth"
+    ]
+   }
+  },
+  "32:15.1#1": {
+   "qid": "32:15.1#1",
+   "q": "למה לפר רק ארבע פרות ולתיש עשר?",
+   "options": [
+    "פרים עוסקים במלאכה",
+    "פרים חלשים מתיישים",
+    "העדר היה קטן"
+   ],
+   "en": {
+    "q": "Why only four cows per bull vs ten per goat?",
+    "o": [
+     "Bulls do labor",
+     "Bulls weaker than goats",
+     "Herd was small"
+    ]
+   }
+  },
+  "32:16.1#0": {
+   "qid": "32:16.1#0",
+   "q": "לפי המדרש, \"ובניהם\" הם הזכרים. מדוע לא פורשו?",
+   "options": [
+    "צניעות",
+    "חוסר-ערך",
+    "שכחה"
+   ],
+   "en": {
+    "q": "Per Midrash, 'and their sons' are males. Why not specified?",
+    "o": [
+     "Modesty",
+     "Worthlessness",
+     "Oversight"
+    ]
+   }
+  }
+ },
+ "kept": {}
+}

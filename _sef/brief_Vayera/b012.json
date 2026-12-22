@@ -1,0 +1,209 @@
+{
+ "good": {
+  "19:24.2#0": {
+   "qid": "19:24.2#0",
+   "q": "מדוע נענשה סדום דווקא בעלות השחר?",
+   "options": [
+    "עובדי חמה/לבנה",
+    "להראות לעולם",
+    "להציל לוט"
+   ],
+   "en": {
+    "q": "Why was Sodom punished specifically at dawn?",
+    "o": [
+     "Sun/moon worshippers",
+     "Show the world",
+     "Save Lot"
+    ]
+   }
+  },
+  "19:24.3#0": {
+   "qid": "19:24.3#0",
+   "q": "מה ירד תחילה לפי \"המטיר\"?",
+   "options": [
+    "מטר",
+    "גפרית",
+    "אש"
+   ],
+   "en": {
+    "q": "What fell first according to 'He rained'?",
+    "o": [
+     "Rain",
+     "Brimstone",
+     "Fire"
+    ]
+   }
+  },
+  "19:24.4#0": {
+   "qid": "19:24.4#0",
+   "q": "מדוע נאמר \"מאת יהוה\" ולא \"מאתי\"?",
+   "options": [
+    "דרך המקרא",
+    "שליחות מלאך",
+    "הסכמת בית דין"
+   ],
+   "en": {
+    "q": "Why does it say 'from Hashem' not 'from Me'?",
+    "o": [
+     "Biblical style",
+     "Angel's mission",
+     "Court's approval"
+    ]
+   }
+  },
+  "19:24.5#0": {
+   "qid": "19:24.5#0",
+   "q": "מה מלמד \"מן השמים\" לפי רש\"י?",
+   "options": [
+    "פורענות וטובה",
+    "לא מהאדמה",
+    "גזירת בית דין"
+   ],
+   "en": {
+    "q": "What does 'from heaven' teach per Rashi?",
+    "o": [
+     "Punishment and good",
+     "Not from earth",
+     "Heavenly decree"
+    ]
+   }
+  },
+  "19:25.1#0": {
+   "qid": "19:25.1#0",
+   "q": "כיצד הפך ה' את ארבע הערים?",
+   "options": [
+    "הפך סלע אחד",
+    "שרף בנפרד",
+    "רעידת אדמה"
+   ],
+   "en": {
+    "q": "How did God overturn the four cities?",
+    "o": [
+     "Flipped one rock",
+     "Burned separately",
+     "Earthquake"
+    ]
+   }
+  },
+  "19:26.1#0": {
+   "qid": "19:26.1#0",
+   "q": "\"מאחריו\" מאחרי מי?",
+   "options": [
+    "לוט",
+    "המלאך",
+    "סדום"
+   ],
+   "en": {
+    "q": "'From behind him' — behind whom?",
+    "o": [
+     "Lot",
+     "The angel",
+     "Sodom"
+    ]
+   }
+  },
+  "19:26.2#0": {
+   "qid": "19:26.2#0",
+   "q": "מדוע נענשה אשת לוט דווקא במלח?",
+   "options": [
+    "סירבה לתת מלח",
+    "מלח כיסה אותה",
+    "הביטה לים המלח"
+   ],
+   "en": {
+    "q": "Why was Lot's wife punished specifically with salt?",
+    "o": [
+     "Refused giving salt",
+     "Salt covered her",
+     "Looked at Dead Sea"
+    ]
+   }
+  },
+  "19:28.1#0": {
+   "qid": "19:28.1#0",
+   "q": "מה פירוש \"קיטר\" לפי רש\"י?",
+   "options": [
+    "עשן",
+    "אדים",
+    "ריח"
+   ],
+   "en": {
+    "q": "What does 'kitor' mean per Rashi?",
+    "o": [
+     "Smoke",
+     "Steam",
+     "Scent"
+    ]
+   }
+  },
+  "19:28.2#0": {
+   "qid": "19:28.2#0",
+   "q": "מה פירוש \"כבשן\" לפי רש\"י?",
+   "options": [
+    "שריפת סיד",
+    "תנור לחם",
+    "כור מתכת"
+   ],
+   "en": {
+    "q": "What does 'kivshan' mean per Rashi?",
+    "o": [
+     "Lime kiln",
+     "Bread oven",
+     "Metal furnace"
+    ]
+   }
+  },
+  "19:29.1#0": {
+   "qid": "19:29.1#0",
+   "q": "בזכות מה הציל ה' את לוט?",
+   "options": [
+    "שתק במצרים",
+    "תפילת אברהם",
+    "הבטחה לאברהם"
+   ],
+   "en": {
+    "q": "In what merit was Lot saved?",
+    "o": [
+     "Silence in Egypt",
+     "Abraham's prayer",
+     "Promise to Abraham"
+    ]
+   }
+  },
+  "19:30.1#0": {
+   "qid": "19:30.1#0",
+   "q": "מדוע פחד לוט לשבת בצוער?",
+   "options": [
+    "קרובה לסדום",
+    "אנשיה רשעים",
+    "בנותיו יינשאו"
+   ],
+   "en": {
+    "q": "Why was Lot afraid to stay in Zoar?",
+    "o": [
+     "Close to Sodom",
+     "Wicked people",
+     "Daughters marry"
+    ]
+   }
+  },
+  "19:31.1#0": {
+   "qid": "19:31.1#0",
+   "q": "מדוע אמרה הבכירה \"אבינו זקן\"?",
+   "options": [
+    "שמא ימות",
+    "שלא יבחין",
+    "שצריך טיפול"
+   ],
+   "en": {
+    "q": "Why did the elder say 'our father is old'?",
+    "o": [
+     "Might die",
+     "Won't notice",
+     "Needs care"
+    ]
+   }
+  }
+ },
+ "kept": {}
+}

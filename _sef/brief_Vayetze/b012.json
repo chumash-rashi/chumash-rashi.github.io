@@ -1,0 +1,209 @@
+{
+ "good": {
+  "30:39.1#0": {
+   "qid": "30:39.1#0",
+   "q": "מה פירוש \"אל המקלות\"?",
+   "options": [
+    "אל מראותן",
+    "אל מגען",
+    "אל טעמן"
+   ],
+   "en": {
+    "q": "What does \"to the sticks\" mean?",
+    "o": [
+     "To their sight",
+     "To their touch",
+     "To their taste"
+    ]
+   }
+  },
+  "30:39.2#0": {
+   "qid": "30:39.2#0",
+   "q": "היכן הסימנים של \"עקדים\"?",
+   "options": [
+    "בקרסוליים",
+    "בגב",
+    "באוזניים"
+   ],
+   "en": {
+    "q": "Where are the marks of \"akudim\"?",
+    "o": [
+     "Ankles",
+     "Back",
+     "Ears"
+    ]
+   }
+  },
+  "30:40.1#0": {
+   "qid": "30:40.1#0",
+   "q": "מה עשה יעקב עם הנולדים עקודים?",
+   "options": [
+    "הפרידם לעדר",
+    "הסתירם מלבן",
+    "מכרם מיד"
+   ],
+   "en": {
+    "q": "What did Jacob do with the striped-born?",
+    "o": [
+     "Separated to flock",
+     "Hid from Laban",
+     "Sold immediately"
+    ]
+   }
+  },
+  "30:40.1#1": {
+   "qid": "30:40.1#1",
+   "q": "\"פני הצאן אל עקד\" - צפו אל?",
+   "options": [
+    "העקודים",
+    "המקלות",
+    "הזכרים"
+   ],
+   "en": {
+    "q": "\"Flock's faces to striped\" - gazed at?",
+    "o": [
+     "Striped ones",
+     "Sticks",
+     "Males"
+    ]
+   }
+  },
+  "30:40.2#0": {
+   "qid": "30:40.2#0",
+   "q": "מהם \"עדרים לבדו\" של יעקב?",
+   "options": [
+    "העקודים",
+    "הקנויים",
+    "הגנובים"
+   ],
+   "en": {
+    "q": "What are Jacob's \"separate flocks\"?",
+    "o": [
+     "Striped ones",
+     "Purchased ones",
+     "Stolen ones"
+    ]
+   }
+  },
+  "30:41.1#0": {
+   "qid": "30:41.1#0",
+   "q": "\"המקשרות\" לפי מנחם ממהרות ל...?",
+   "options": [
+    "עיבור",
+    "לידה",
+    "רעייה"
+   ],
+   "en": {
+    "q": "\"Hameksharot\" per Menachem hasten to...?",
+    "o": [
+     "Conception",
+     "Birth",
+     "Grazing"
+    ]
+   }
+  },
+  "30:42.1#0": {
+   "qid": "30:42.1#0",
+   "q": "\"ובהעטיף\" לפי אונקלוס - לשון?",
+   "options": [
+    "איחור",
+    "עטיפה",
+    "חולשה"
+   ],
+   "en": {
+    "q": "\"Uveha'atif\" per Onkelos means?",
+    "o": [
+     "Delay",
+     "Wrapping",
+     "Weakness"
+    ]
+   }
+  },
+  "30:42.1#1": {
+   "qid": "30:42.1#1",
+   "q": "\"העטיף\" לפי מנחם - לשון?",
+   "options": [
+    "עטיפה",
+    "איחור",
+    "חולשה"
+   ],
+   "en": {
+    "q": "\"Ha'atif\" per Menachem means?",
+    "o": [
+     "Wrapping",
+     "Delay",
+     "Weakness"
+    ]
+   }
+  },
+  "30:43.1#0": {
+   "qid": "30:43.1#0",
+   "q": "\"צאן רבות\" - פרות יותר מ...?",
+   "options": [
+    "שאר הצאן",
+    "צאן חרן",
+    "צאן כנען"
+   ],
+   "en": {
+    "q": "\"Many flocks\" - more fertile than...?",
+    "o": [
+     "Other flocks",
+     "Haran's flocks",
+     "Canaan's flocks"
+    ]
+   }
+  },
+  "30:43.2#0": {
+   "qid": "30:43.2#0",
+   "q": "כיצד רכש יעקב שפחות ועבדים?",
+   "options": [
+    "מכר צאנו",
+    "קיבל מלבן",
+    "ירש מאביו"
+   ],
+   "en": {
+    "q": "How did Jacob acquire servants?",
+    "o": [
+     "Sold his sheep",
+     "Received from Laban",
+     "Inherited from father"
+    ]
+   }
+  },
+  "31:1.1#0": {
+   "qid": "31:1.1#0",
+   "q": "מה פירוש \"עשה\" בפסוק?",
+   "options": [
+    "כינס",
+    "בנה",
+    "קנה"
+   ],
+   "en": {
+    "q": "What does \"made\" mean here?",
+    "o": [
+     "Gathered",
+     "Built",
+     "Bought"
+    ]
+   }
+  },
+  "31:3.1#0": {
+   "qid": "31:3.1#0",
+   "q": "מדוע השכינה לא שורה עליו בחרן?",
+   "options": [
+    "מחובר לטמא",
+    "רחוק מאביו",
+    "עני מאוד"
+   ],
+   "en": {
+    "q": "Why doesn't the Shechina rest on him in Haran?",
+    "o": [
+     "Connected to impure",
+     "Far from father",
+     "Very poor"
+    ]
+   }
+  }
+ },
+ "kept": {}
+}

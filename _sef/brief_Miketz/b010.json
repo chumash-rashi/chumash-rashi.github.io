@@ -1,0 +1,209 @@
+{
+ "good": {
+  "41:48.1#1": {
+   "qid": "41:48.1#1",
+   "q": "מה נתנו בתבואה למנוע ריקבון?",
+   "options": [
+    "עפר",
+    "מלח",
+    "אפר"
+   ],
+   "en": {
+    "q": "What was added to grain to prevent rot?",
+    "o": [
+     "dirt",
+     "salt",
+     "ash"
+    ]
+   }
+  },
+  "41:49.1#0": {
+   "qid": "41:49.1#0",
+   "q": "\"עד כי חדל לספר\" הוא?",
+   "options": [
+    "מקרא קצר",
+    "לשון שבועה",
+    "לשון קללה"
+   ],
+   "en": {
+    "q": "What is 'until he ceased to count'?",
+    "o": [
+     "elliptical verse",
+     "oath expression",
+     "curse expression"
+    ]
+   }
+  },
+  "41:49.2#0": {
+   "qid": "41:49.2#0",
+   "q": "\"כי\" ב\"כי אין מספר\" היא לשון?",
+   "options": [
+    "סיבה",
+    "תנאי",
+    "זמן"
+   ],
+   "en": {
+    "q": "'Ki' in 'ki ein mispar' means?",
+    "o": [
+     "because",
+     "if",
+     "when"
+    ]
+   }
+  },
+  "41:50.1#0": {
+   "qid": "41:50.1#0",
+   "q": "\"בטרם תבא שנת הרעב\" מלמד איסור מה?",
+   "options": [
+    "תשמיש",
+    "אכילה",
+    "מסחר"
+   ],
+   "en": {
+    "q": "'Before the famine year' teaches what prohibition?",
+    "o": [
+     "intimacy",
+     "eating",
+     "commerce"
+    ]
+   }
+  },
+  "41:50.1#1": {
+   "qid": "41:50.1#1",
+   "q": "מקור איסור תשמיש בשני רעבון?",
+   "options": [
+    "תענית י״א",
+    "תענית כ״ד",
+    "ברכות ל״ב"
+   ],
+   "en": {
+    "q": "Source for prohibition of intimacy during famine?",
+    "o": [
+     "Taanit 11a",
+     "Taanit 24a",
+     "Berakhot 32a"
+    ]
+   }
+  },
+  "41:55.1#0": {
+   "qid": "41:55.1#0",
+   "q": "מה קרה לתבואת המצרים שאצרו?",
+   "options": [
+    "הרקיבה",
+    "נגנבה",
+    "נשרפה"
+   ],
+   "en": {
+    "q": "What happened to the Egyptians' stored grain?",
+    "o": [
+     "rotted",
+     "stolen",
+     "burned"
+    ]
+   }
+  },
+  "41:55.2#0": {
+   "qid": "41:55.2#0",
+   "q": "מה חשש פרעה אם לא ישמעו ליוסף?",
+   "options": [
+    "גזרת מוות",
+    "בריחת יוסף",
+    "מרד העם"
+   ],
+   "en": {
+    "q": "What did Pharaoh fear if they disobeyed Joseph?",
+    "o": [
+     "death decree",
+     "Joseph fleeing",
+     "rebellion"
+    ]
+   }
+  },
+  "41:55.2#1": {
+   "qid": "41:55.2#1",
+   "q": "מדוע הרקיבה תבואת המצרים?",
+   "options": [
+    "גזרת יוסף",
+    "חום האוויר",
+    "מזיקים"
+   ],
+   "en": {
+    "q": "Why did the Egyptians' grain rot?",
+    "o": [
+     "Joseph's decree",
+     "the heat",
+     "pests"
+    ]
+   }
+  },
+  "41:55.2#2": {
+   "qid": "41:55.2#2",
+   "q": "מה דרש יוסף מהמצרים?",
+   "options": [
+    "שימולו",
+    "שיצומו",
+    "שיתפללו"
+   ],
+   "en": {
+    "q": "What did Joseph demand of the Egyptians?",
+    "o": [
+     "circumcise",
+     "fast",
+     "pray"
+    ]
+   }
+  },
+  "41:55.2#3": {
+   "qid": "41:55.2#3",
+   "q": "מה שאל פרעה כששמע תלונת המצרים?",
+   "options": [
+    "למה לא אצרתם",
+    "למה לא באתם",
+    "למה לא התפללתם"
+   ],
+   "en": {
+    "q": "What did Pharaoh ask upon hearing complaints?",
+    "o": [
+     "why didn't you store",
+     "why didn't you come",
+     "why didn't you pray"
+    ]
+   }
+  },
+  "41:55.2#4": {
+   "qid": "41:55.2#4",
+   "q": "מה ענו המצרים כששאלם פרעה?",
+   "options": [
+    "אספנו והרקיבה",
+    "לא הספקנו",
+    "יוסף לקח"
+   ],
+   "en": {
+    "q": "What did the Egyptians answer Pharaoh?",
+    "o": [
+     "gathered and rotted",
+     "didn't manage",
+     "Joseph took"
+    ]
+   }
+  },
+  "41:56.1#0": {
+   "qid": "41:56.1#0",
+   "q": "מיהם \"פני הארץ\"?",
+   "options": [
+    "העשירים",
+    "השרים",
+    "הכהנים"
+   ],
+   "en": {
+    "q": "Who are 'the face of the land'?",
+    "o": [
+     "the wealthy",
+     "the ministers",
+     "the priests"
+    ]
+   }
+  }
+ },
+ "kept": {}
+}

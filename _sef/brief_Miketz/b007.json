@@ -1,0 +1,209 @@
+{
+ "good": {
+  "41:40.3#0": {
+   "qid": "41:40.3#0",
+   "q": "מה פירוש \"כסא\" בפסוק?",
+   "options": [
+    "מלוכה",
+    "כיסא",
+    "שרפרף"
+   ],
+   "en": {
+    "q": "What does \"throne\" mean here?",
+    "o": [
+     "Kingship",
+     "Chair",
+     "Footstool"
+    ]
+   }
+  },
+  "41:40.3#1": {
+   "qid": "41:40.3#1",
+   "q": "מאיזה ספר הראיה ש\"כסא\" היינו מלוכה?",
+   "options": [
+    "מלכים",
+    "ירמיהו",
+    "תהילים"
+   ],
+   "en": {
+    "q": "From which book is the proof that 'throne' means kingship?",
+    "o": [
+     "Kings",
+     "Jeremiah",
+     "Psalms"
+    ]
+   }
+  },
+  "41:41.1#0": {
+   "qid": "41:41.1#0",
+   "q": "מה פירוש \"נתתי אתך\"?",
+   "options": [
+    "מיניתי",
+    "העניקי",
+    "שעבדתי"
+   ],
+   "en": {
+    "q": "What does \"I have set you\" mean?",
+    "o": [
+     "Appointed",
+     "Gifted",
+     "Enslaved"
+    ]
+   }
+  },
+  "41:41.1#1": {
+   "qid": "41:41.1#1",
+   "q": "מאיזה ספר הראיה שנתינה על גדולה?",
+   "options": [
+    "דברים",
+    "ישעיהו",
+    "שמואל"
+   ],
+   "en": {
+    "q": "From which book is the proof that 'giving' applies to greatness?",
+    "o": [
+     "Deuteronomy",
+     "Isaiah",
+     "Samuel"
+    ]
+   }
+  },
+  "41:41.1#2": {
+   "qid": "41:41.1#2",
+   "q": "לשון נתינה נופל גם על מה מלבד גדולה?",
+   "options": [
+    "שפלות",
+    "קניין",
+    "ברכה"
+   ],
+   "en": {
+    "q": "'Giving' also applies to what besides greatness?",
+    "o": [
+     "Lowliness",
+     "Acquisition",
+     "Blessing"
+    ]
+   }
+  },
+  "41:41.1#3": {
+   "qid": "41:41.1#3",
+   "q": "מאיזה ספר הראיה שנתינה על שפלות?",
+   "options": [
+    "מלאכי",
+    "מלכים",
+    "איכה"
+   ],
+   "en": {
+    "q": "From which book is the proof that 'giving' applies to lowliness?",
+    "o": [
+     "Malachi",
+     "Kings",
+     "Lamentations"
+    ]
+   }
+  },
+  "41:41.1#4": {
+   "qid": "41:41.1#4",
+   "q": "מה אומר רש\"י על \"נתתי\" למרות שפירושה מיניתי?",
+   "options": [
+    "לשון נתינה",
+    "לשון מושאלת",
+    "לשון גדולה"
+   ],
+   "en": {
+    "q": "What does Rashi say about 'I gave' despite meaning 'appointed'?",
+    "o": [
+     "Language of giving",
+     "Borrowed term",
+     "Language of greatness"
+    ]
+   }
+  },
+  "41:42.1#0": {
+   "qid": "41:42.1#0",
+   "q": "מה מסמלת נתינת טבעת המלך?",
+   "options": [
+    "משנה למלך",
+    "שומר החותם",
+    "ברית נאמנות"
+   ],
+   "en": {
+    "q": "What does giving the king's ring symbolize?",
+    "o": [
+     "Viceroy",
+     "Seal keeper",
+     "Loyalty pact"
+    ]
+   }
+  },
+  "41:42.2#0": {
+   "qid": "41:42.2#0",
+   "q": "מה היו בגדי שש במצרים?",
+   "options": [
+    "דבר חשיבות",
+    "מלבוש כהנים",
+    "סמל חירות"
+   ],
+   "en": {
+    "q": "What were linen garments in Egypt?",
+    "o": [
+     "Sign of importance",
+     "Priestly garb",
+     "Freedom symbol"
+    ]
+   }
+  },
+  "41:42.3#0": {
+   "qid": "41:42.3#0",
+   "q": "מדוע נקרא \"רביד\" בשם זה?",
+   "options": [
+    "רצוף בטבעות",
+    "עשוי רבדים",
+    "רובץ בכובד"
+   ],
+   "en": {
+    "q": "Why is 'ravid' called by this name?",
+    "o": [
+     "Paved with links",
+     "Made of layers",
+     "Heavy and resting"
+    ]
+   }
+  },
+  "41:42.3#1": {
+   "qid": "41:42.3#1",
+   "q": "מהו \"רביד\"?",
+   "options": [
+    "ענק",
+    "צמיד",
+    "כתר"
+   ],
+   "en": {
+    "q": "What is a 'ravid'?",
+    "o": [
+     "Necklace",
+     "Bracelet",
+     "Crown"
+    ]
+   }
+  },
+  "41:42.3#2": {
+   "qid": "41:42.3#2",
+   "q": "מאיזה ספר הראיה לשורש \"רביד\"?",
+   "options": [
+    "משלי",
+    "שיר השירים",
+    "קהלת"
+   ],
+   "en": {
+    "q": "From which book is the proof for the root of 'ravid'?",
+    "o": [
+     "Proverbs",
+     "Song of Songs",
+     "Ecclesiastes"
+    ]
+   }
+  }
+ },
+ "kept": {}
+}

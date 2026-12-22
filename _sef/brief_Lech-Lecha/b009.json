@@ -1,0 +1,209 @@
+{
+ "good": {
+  "14:18.1#0": {
+   "qid": "14:18.1#0",
+   "q": "מיהו \"מלכיצדק\" לפי המדרש?",
+   "options": [
+    "שם",
+    "אליעזר",
+    "ענר"
+   ],
+   "en": {
+    "q": "Who is 'Malki-Tzedek' per the Midrash?",
+    "o": [
+     "Shem",
+     "Eliezer",
+     "Aner"
+    ]
+   }
+  },
+  "14:18.2#0": {
+   "qid": "14:18.2#0",
+   "q": "\"לחם ויין\" הוצאו לכבד...?",
+   "options": [
+    "נלחמים",
+    "כהנים",
+    "מלכים"
+   ],
+   "en": {
+    "q": "'Bread and wine' were served to honor...?",
+    "o": [
+     "warriors",
+     "priests",
+     "kings"
+    ]
+   }
+  },
+  "14:18.2#1": {
+   "qid": "14:18.2#1",
+   "q": "\"לחם ויין\" רמזו לפי המדרש ל...?",
+   "options": [
+    "מנחות ונסכים",
+    "מכות מצרים",
+    "ברכות כהנים"
+   ],
+   "en": {
+    "q": "'Bread and wine' hinted per Midrash at...?",
+    "o": [
+     "offerings & libations",
+     "Egyptian plagues",
+     "priestly blessings"
+    ]
+   }
+  },
+  "14:19.1#0": {
+   "qid": "14:19.1#0",
+   "q": "מה פירוש \"קנה\" שמים וארץ?",
+   "options": [
+    "עשה",
+    "שלט",
+    "הבטיח"
+   ],
+   "en": {
+    "q": "What does 'koneh' mean in 'koneh shamayim va'aretz'?",
+    "o": [
+     "made",
+     "ruled",
+     "promised"
+    ]
+   }
+  },
+  "14:20.1#0": {
+   "qid": "14:20.1#0",
+   "q": "מה פירוש \"מגן\" ב\"אשרמגן צריך\"?",
+   "options": [
+    "הסגיר",
+    "חימש",
+    "העניש"
+   ],
+   "en": {
+    "q": "What does 'migen' mean in 'asher migen tzarekha'?",
+    "o": [
+     "delivered",
+     "armed",
+     "punished"
+    ]
+   }
+  },
+  "14:20.2#0": {
+   "qid": "14:20.2#0",
+   "q": "מי נתן מעשר ב\"ויתן לו\"?",
+   "options": [
+    "אברם",
+    "מלכי צדק",
+    "מלך סדום"
+   ],
+   "en": {
+    "q": "Who gave the tithe in 'vayiten lo'?",
+    "o": [
+     "Avram",
+     "Malki-Tzedek",
+     "King of Sodom"
+    ]
+   }
+  },
+  "14:21.1#0": {
+   "qid": "14:21.1#0",
+   "q": "\"תן לי הנפש\" - מה ביקש?",
+   "options": [
+    "האנשים",
+    "הרכוש",
+    "הבהמות"
+   ],
+   "en": {
+    "q": "'Give me the souls' – what was requested?",
+    "o": [
+     "the people",
+     "the property",
+     "the animals"
+    ]
+   }
+  },
+  "14:22.1#0": {
+   "qid": "14:22.1#0",
+   "q": "מה פירוש \"הרימתי ידי\"?",
+   "options": [
+    "נשבעתי",
+    "התפללתי",
+    "הודיתי"
+   ],
+   "en": {
+    "q": "What does 'I raised my hand' mean?",
+    "o": [
+     "I swore",
+     "I prayed",
+     "I thanked"
+    ]
+   }
+  },
+  "14:23.1#0": {
+   "qid": "14:23.1#0",
+   "q": "\"מחוט ועד שרוך נעל\" - לא ייקח מ...?",
+   "options": [
+    "השבי",
+    "האוצר",
+    "המעשר"
+   ],
+   "en": {
+    "q": "'From thread to shoe-strap' – won't take from...?",
+    "o": [
+     "the spoils",
+     "the treasury",
+     "the tithe"
+    ]
+   }
+  },
+  "14:23.2#0": {
+   "qid": "14:23.2#0",
+   "q": "\"מכל אשר לך\" הכוונה ל...?",
+   "options": [
+    "גנזי המלך",
+    "שלל הקרב",
+    "אנשי השבי"
+   ],
+   "en": {
+    "q": "'From all that is yours' refers to...?",
+    "o": [
+     "king's treasury",
+     "battle spoils",
+     "captive people"
+    ]
+   }
+  },
+  "14:23.3#0": {
+   "qid": "14:23.3#0",
+   "q": "מי הבטיח לאברם עושר?",
+   "options": [
+    "הקב\"ה",
+    "מלכי צדק",
+    "מלך סדום"
+   ],
+   "en": {
+    "q": "Who promised Avram wealth?",
+    "o": [
+     "God",
+     "Malki-Tzedek",
+     "King of Sodom"
+    ]
+   }
+  },
+  "14:24.1#0": {
+   "qid": "14:24.1#0",
+   "q": "ענר אשכל וממרא קיבלו חלק כי...?",
+   "options": [
+    "שמרו כלים",
+    "נלחמו בקרב",
+    "יעצו לאברם"
+   ],
+   "en": {
+    "q": "Aner, Eshkol & Mamre got a share because they...?",
+    "o": [
+     "guarded supplies",
+     "fought in battle",
+     "advised Avram"
+    ]
+   }
+  }
+ },
+ "kept": {}
+}

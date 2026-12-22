@@ -1,0 +1,209 @@
+{
+ "good": {
+  "43:12.2#0": {
+   "qid": "43:12.2#0",
+   "q": "מדוע לקחת \"כסף משנה\" לפי רש״י?",
+   "options": [
+    "הוקר השער",
+    "נגנב כסף",
+    "נדרש קנס"
+   ],
+   "en": {
+    "q": "Why take double money according to Rashi?",
+    "o": [
+     "Price rose",
+     "Money stolen",
+     "Fine required"
+    ]
+   }
+  },
+  "43:12.3#0": {
+   "qid": "43:12.3#0",
+   "q": "מיהו ה\"משגה\" לפי רש״י?",
+   "options": [
+    "הממונה שכח",
+    "האחים שכחו",
+    "המוכר טעה"
+   ],
+   "en": {
+    "q": "Who made the 'mistake' per Rashi?",
+    "o": [
+     "Steward forgot",
+     "Brothers forgot",
+     "Seller erred"
+    ]
+   }
+  },
+  "43:14.1#0": {
+   "qid": "43:14.1#0",
+   "q": "מה חסר להם לפי רש״י על \"ואל שדי\"?",
+   "options": [
+    "תפילה",
+    "ברכה",
+    "זכות"
+   ],
+   "en": {
+    "q": "What did they lack per Rashi on 'El Shaddai'?",
+    "o": [
+     "Prayer",
+     "Blessing",
+     "Merit"
+    ]
+   }
+  },
+  "43:14.2#0": {
+   "qid": "43:14.2#0",
+   "q": "מה פירוש \"שדי\" לפי הפשט ברש״י?",
+   "options": [
+    "שדי ברחמיו",
+    "די לצרותי",
+    "שודד מערכות"
+   ],
+   "en": {
+    "q": "What does 'Shaddai' mean in Rashi's pshat?",
+    "o": [
+     "Sufficient in mercy",
+     "Enough troubles",
+     "Overrides nature"
+    ]
+   }
+  },
+  "43:14.2#2": {
+   "qid": "43:14.2#2",
+   "q": "מה פירוש \"שדי\" לפי המדרש ברש״י?",
+   "options": [
+    "די לצרותי",
+    "שדי ברחמיו",
+    "שודד מערכות"
+   ],
+   "en": {
+    "q": "What does 'Shaddai' mean in Rashi's midrash?",
+    "o": [
+     "Enough troubles",
+     "Sufficient in mercy",
+     "Overrides nature"
+    ]
+   }
+  },
+  "43:14.2#3": {
+   "qid": "43:14.2#3",
+   "q": "מאימתי לא שקט יעקב לפי המדרש?",
+   "options": [
+    "מנעוריו",
+    "ממכירת יוסף",
+    "מבריחת עשו"
+   ],
+   "en": {
+    "q": "Since when had Jacob no rest per the Midrash?",
+    "o": [
+     "His youth",
+     "Yosef's sale",
+     "Fleeing Esav"
+    ]
+   }
+  },
+  "43:14.2#4": {
+   "qid": "43:14.2#4",
+   "q": "כמה צרות מונה יעקב במדרש ברש״י?",
+   "options": [
+    "שבע",
+    "חמש",
+    "שש"
+   ],
+   "en": {
+    "q": "How many troubles does Jacob list in Rashi's midrash?",
+    "o": [
+     "Seven",
+     "Five",
+     "Six"
+    ]
+   }
+  },
+  "43:14.3#0": {
+   "qid": "43:14.3#0",
+   "q": "מדוע אין \"ושלח\" כאן לשון שליחה?",
+   "options": [
+    "הולכים אליו",
+    "תמיד שחרור",
+    "רשות בלבד"
+   ],
+   "en": {
+    "q": "Why isn't 'v'shilach' here meaning 'send'?",
+    "o": [
+     "Going to him",
+     "Always release",
+     "Just permission"
+    ]
+   }
+  },
+  "43:14.3#1": {
+   "qid": "43:14.3#1",
+   "q": "כיצד תירגם אונקלוס \"ושלח לכם\"?",
+   "options": [
+    "ויפטר לכון",
+    "וישדר לכון",
+    "וישלח לכון"
+   ],
+   "en": {
+    "q": "How does Onkelos translate 'v'shilach lachem'?",
+    "o": [
+     "Veyifter lechon",
+     "Veyishadar lechon",
+     "Veyishlach lechon"
+    ]
+   }
+  },
+  "43:14.3#2": {
+   "qid": "43:14.3#2",
+   "q": "מהי משמעות \"ושלח\" לפי רש״י?",
+   "options": [
+    "שחרור",
+    "שליחה",
+    "ליווי"
+   ],
+   "en": {
+    "q": "What does 'v'shilach' mean per Rashi?",
+    "o": [
+     "Release",
+     "Sending",
+     "Escorting"
+    ]
+   }
+  },
+  "43:14.3#3": {
+   "qid": "43:14.3#3",
+   "q": "מאיזה פסוק הראיה ש\"שילוח\" הוא שחרור?",
+   "options": [
+    "לחפשי ישלחנו",
+    "וישלח מלאכים",
+    "שלח עמי"
+   ],
+   "en": {
+    "q": "Which verse proves 'shilu'ach' means release?",
+    "o": [
+     "Lachofshi yeshalchenu",
+     "Vayishlach malachim",
+     "Shalach ami"
+    ]
+   }
+  },
+  "43:14.2#1": {
+   "qid": "43:14.2#1",
+   "q": "לפי המדרש, כמה צרות מנה יעקב?",
+   "options": [
+    "שבע",
+    "שלוש",
+    "עשר"
+   ],
+   "en": {
+    "q": "According to Midrash, how many troubles did Jacob list?",
+    "o": [
+     "Seven",
+     "Three",
+     "Ten"
+    ]
+   }
+  }
+ },
+ "kept": {}
+}

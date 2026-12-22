@@ -1,0 +1,209 @@
+{
+ "good": {
+  "20:4.2#0": {
+   "qid": "20:4.2#0",
+   "q": "למי משווה אבימלך את הריגתו?",
+   "options": [
+    "המבול/הפלגה",
+    "סדום",
+    "מצרים"
+   ],
+   "en": {
+    "q": "To whom does Avimelech compare his killing?",
+    "o": [
+     "Flood/Dispersion",
+     "Sodom",
+     "Egypt"
+    ]
+   }
+  },
+  "20:5.1#0": {
+   "qid": "20:5.1#0",
+   "q": "\"גם הוא\" מרבה את מי ששרה אחותו?",
+   "options": [
+    "עבדיה",
+    "אנשי גרר",
+    "שכניה"
+   ],
+   "en": {
+    "q": "\"Also he\" includes whom who said she's his sister?",
+    "o": [
+     "Her servants",
+     "Men of Gerar",
+     "Her neighbors"
+    ]
+   }
+  },
+  "20:5.2#0": {
+   "qid": "20:5.2#0",
+   "q": "\"בתם לבבי\" פירושו שלא דימה לעשות מה?",
+   "options": [
+    "חטא",
+    "נזק",
+    "גזל"
+   ],
+   "en": {
+    "q": "\"With innocence of heart\" means he didn't intend what?",
+    "o": [
+     "Sin",
+     "Damage",
+     "Theft"
+    ]
+   }
+  },
+  "20:5.3#0": {
+   "qid": "20:5.3#0",
+   "q": "\"ובנקיון כפי\" פירושו שלא עשה מה?",
+   "options": [
+    "נגע",
+    "גזל",
+    "הכה"
+   ],
+   "en": {
+    "q": "\"Cleanness of hands\" means he didn't do what?",
+    "o": [
+     "Touch",
+     "Rob",
+     "Strike"
+    ]
+   }
+  },
+  "20:7.1#0": {
+   "qid": "20:7.1#0",
+   "q": "ממה מרגיע ה' את אבימלך בהשבת שרה?",
+   "options": [
+    "שאברהם לא ישנאנו",
+    "שהעם לא יכעס",
+    "ששרה תסכים"
+   ],
+   "en": {
+    "q": "What fear does God allay about returning Sarah?",
+    "o": [
+     "Avraham won't hate him",
+     "People won't be angry",
+     "Sarah will agree"
+    ]
+   }
+  },
+  "20:7.2#0": {
+   "qid": "20:7.2#0",
+   "q": "כנביא, מה אברהם יודע שיגרום לו להתפלל?",
+   "options": [
+    "שלא נגע בה",
+    "שאבימלך התחרט",
+    "שה' ציוה עליו"
+   ],
+   "en": {
+    "q": "As a prophet, what does Avraham know that will make him pray?",
+    "o": [
+     "He didn't touch her",
+     "Avimelech repented",
+     "God commanded him"
+    ]
+   }
+  },
+  "20:9.1#0": {
+   "qid": "20:9.1#0",
+   "q": "\"מעשים אשר לא יעשו\" הם מכת סתימת מה?",
+   "options": [
+    "נקבי הגוף",
+    "עיני האנשים",
+    "שערי העיר"
+   ],
+   "en": {
+    "q": "\"Deeds not done\" refers to blocking what?",
+    "o": [
+     "Body orifices",
+     "People's eyes",
+     "City gates"
+    ]
+   }
+  },
+  "20:11.1#0": {
+   "qid": "20:11.1#0",
+   "q": "על מה שאלו את האורח במקום לשאול על אוכל?",
+   "options": [
+    "אשתו",
+    "ממונו",
+    "ארצו"
+   ],
+   "en": {
+    "q": "What did they ask the guest instead of about food?",
+    "o": [
+     "His wife",
+     "His money",
+     "His land"
+    ]
+   }
+  },
+  "20:6.1#0": {
+   "qid": "20:6.1#0",
+   "q": "מה חסר לאבימלך למרות \"בתם לבבך\"?",
+   "options": [
+    "נקיון כפים",
+    "יראת שמים",
+    "כוונת תשובה"
+   ],
+   "en": {
+    "q": "What did Avimelech lack despite 'integrity of heart'?",
+    "o": [
+     "Clean hands",
+     "Fear of God",
+     "Intent to repent"
+    ]
+   }
+  },
+  "20:6.2#0": {
+   "qid": "20:6.2#0",
+   "q": "מדוע אבימלך לא נגע בשרה?",
+   "options": [
+    "ה' מנע ממנו",
+    "ירא מאברהם",
+    "שרה סירבה"
+   ],
+   "en": {
+    "q": "Why didn't Avimelech touch Sarah?",
+    "o": [
+     "God prevented him",
+     "Feared Abraham",
+     "Sarah refused"
+    ]
+   }
+  },
+  "20:12.1#0": {
+   "qid": "20:12.1#0",
+   "q": "מדוע בת אב מותרת לבן נח?",
+   "options": [
+    "אין אבהות לגוי",
+    "אין עריות לגוי",
+    "אין קידושין לגוי"
+   ],
+   "en": {
+    "q": "Why is a paternal sister permitted to Noahides?",
+    "o": [
+     "No paternity for gentile",
+     "No prohibitions for gentile",
+     "No marriage for gentile"
+    ]
+   }
+  },
+  "20:12.1#1": {
+   "qid": "20:12.1#1",
+   "q": "כיצד שרה נחשבת בת תרח?",
+   "options": [
+    "בני בנים כבנים",
+    "תרח אימצה",
+    "נשא אמה"
+   ],
+   "en": {
+    "q": "How is Sarah considered Terach's daughter?",
+    "o": [
+     "Grandchildren are children",
+     "Terach adopted her",
+     "Married her mother"
+    ]
+   }
+  }
+ },
+ "kept": {}
+}

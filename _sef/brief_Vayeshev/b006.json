@@ -1,0 +1,209 @@
+{
+ "good": {
+  "38:7.1#1": {
+   "qid": "38:7.1#1",
+   "q": "מנין שחטא ער זהה לחטא אונן?",
+   "options": [
+    "מ\"גם\"",
+    "מגילם",
+    "מהסמיכות"
+   ],
+   "en": {
+    "q": "How do we know Er's sin was like Onan's?",
+    "o": [
+     "From \"also\"",
+     "From their age",
+     "From juxtaposition"
+    ]
+   }
+  },
+  "38:8.1#0": {
+   "qid": "38:8.1#0",
+   "q": "\"והקם זרע לאחיך\" — הבן ייקרא על שם מי?",
+   "options": [
+    "המת",
+    "האב",
+    "האם"
+   ],
+   "en": {
+    "q": "\"Raise seed for your brother\" — named after whom?",
+    "o": [
+     "The deceased",
+     "The father",
+     "The mother"
+    ]
+   }
+  },
+  "38:11.1#0": {
+   "qid": "38:11.1#0",
+   "q": "מה כוונת יהודה כשאמר לתמר להמתין?",
+   "options": [
+    "דחייה בתירוץ",
+    "המתנה כנה",
+    "ביטול הייבום"
+   ],
+   "en": {
+    "q": "What was Judah's true intent telling Tamar to wait?",
+    "o": [
+     "Stalling excuse",
+     "Sincere waiting",
+     "Annulling levirate"
+    ]
+   }
+  },
+  "38:11.2#0": {
+   "qid": "38:11.2#0",
+   "q": "מדוע חשש יהודה להשיא שלה לתמר?",
+   "options": [
+    "מחזקת שימותו בעליה",
+    "שלה קטן מדי",
+    "תמר אינה ראויה"
+   ],
+   "en": {
+    "q": "Why did Judah fear marrying Shelah to Tamar?",
+    "o": [
+     "Her husbands die",
+     "Shelah too young",
+     "Tamar unworthy"
+    ]
+   }
+  },
+  "38:12.1#0": {
+   "qid": "38:12.1#0",
+   "q": "מה פירוש \"על גוזזי צאנו\"?",
+   "options": [
+    "לפקח עליהם",
+    "לגזוז בעצמו",
+    "לחגוג עמהם"
+   ],
+   "en": {
+    "q": "What does \"upon his sheep-shearers\" mean?",
+    "o": [
+     "To oversee them",
+     "To shear himself",
+     "To celebrate together"
+    ]
+   }
+  },
+  "38:13.1#0": {
+   "qid": "38:13.1#0",
+   "q": "מדוע כאן \"עולה\" תמנתה ואצל שמשון \"ירד\"?",
+   "options": [
+    "בשיפוע הר",
+    "שמשון ממקום גבוה",
+    "שתי ערים שונות"
+   ],
+   "en": {
+    "q": "Why 'go up' here and 'go down' for Samson to Timnah?",
+    "o": [
+     "On a slope",
+     "Samson from higher",
+     "Two different cities"
+    ]
+   }
+  },
+  "38:14.1#0": {
+   "qid": "38:14.1#0",
+   "q": "מה פירוש \"ותתעלף\" לפי רש״י?",
+   "options": [
+    "כיסתה פניה",
+    "התעלפה מפחד",
+    "התעטפה בבגדים"
+   ],
+   "en": {
+    "q": "What does \"wrapped herself\" mean per Rashi?",
+    "o": [
+     "Covered her face",
+     "Fainted from fear",
+     "Wore fancy clothes"
+    ]
+   }
+  },
+  "38:14.3#0": {
+   "qid": "38:14.3#0",
+   "q": "מדוע הפקירה תמר עצמה ליהודה?",
+   "options": [
+    "להעמיד ממנו בנים",
+    "לנקום בו",
+    "שישא אותה"
+   ],
+   "en": {
+    "q": "Why did Tamar offer herself to Judah?",
+    "o": [
+     "To bear his children",
+     "To take revenge",
+     "To marry him"
+    ]
+   }
+  },
+  "38:15.1#0": {
+   "qid": "38:15.1#0",
+   "q": "מדוע חשב יהודה שתמר זונה?",
+   "options": [
+    "ישבה בפרשת דרכים",
+    "לבשה בגדים צבעוניים",
+    "דיברה בפריצות"
+   ],
+   "en": {
+    "q": "Why did Judah think Tamar was a harlot?",
+    "o": [
+     "Sat at crossroads",
+     "Wore colorful clothes",
+     "Spoke provocatively"
+    ]
+   }
+  },
+  "38:15.2#0": {
+   "qid": "38:15.2#0",
+   "q": "מדוע לא הכיר יהודה את תמר?",
+   "options": [
+    "פניה מכוסות",
+    "עבר זמן רב",
+    "המקום היה חשוך"
+   ],
+   "en": {
+    "q": "Why didn't Judah recognize Tamar?",
+    "o": [
+     "Face covered",
+     "Long time passed",
+     "Place was dark"
+    ]
+   }
+  },
+  "38:9.1#0": {
+   "qid": "38:9.1#0",
+   "q": "באיזה דימוי רש\"י מפרש \"ושחת ארצה\"?",
+   "options": [
+    "דישה וזריה",
+    "חרישה וזריעה",
+    "טחינה ואפיה"
+   ],
+   "en": {
+    "q": "What metaphor does Rashi use for \"ושחת ארצה\"?",
+    "o": [
+     "threshing and winnowing",
+     "plowing and sowing",
+     "grinding and baking"
+    ]
+   }
+  },
+  "38:14.2#0": {
+   "qid": "38:14.2#0",
+   "q": "\"פתח עינים\" לפי המדרש - פתחו של?",
+   "options": [
+    "אברהם",
+    "משה",
+    "נח"
+   ],
+   "en": {
+    "q": "\"פתח עינים\" per Midrash - whose entrance?",
+    "o": [
+     "Abraham",
+     "Moses",
+     "Noah"
+    ]
+   }
+  }
+ },
+ "kept": {}
+}

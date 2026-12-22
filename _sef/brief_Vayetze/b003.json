@@ -1,0 +1,209 @@
+{
+ "good": {
+  "29:1.1#0": {
+   "qid": "29:1.1#0",
+   "q": "\"וישא יעקב רגליו\" מלמד שההליכה הייתה:",
+   "options": [
+    "קלה",
+    "כבדה",
+    "איטית"
+   ],
+   "en": {
+    "q": "\"And Jacob lifted his feet\" teaches his walking was:",
+    "o": [
+     "Light",
+     "Heavy",
+     "Slow"
+    ]
+   }
+  },
+  "29:2.1#0": {
+   "qid": "29:2.1#0",
+   "q": "מי משקה ב\"ישקו העדרים\"?",
+   "options": [
+    "הרועים",
+    "העדרים",
+    "הנשים"
+   ],
+   "en": {
+    "q": "Who waters in \"the flocks were watered\"?",
+    "o": [
+     "Shepherds",
+     "Flocks",
+     "Women"
+    ]
+   }
+  },
+  "29:3.1#0": {
+   "qid": "29:3.1#0",
+   "q": "\"ונאספו\" מלמד שההתאספות הייתה:",
+   "options": [
+    "קבועה",
+    "חד-פעמית",
+    "מקרית"
+   ],
+   "en": {
+    "q": "\"And they gathered\" teaches the gathering was:",
+    "o": [
+     "Regular",
+     "One-time",
+     "Accidental"
+    ]
+   }
+  },
+  "29:3.2#0": {
+   "qid": "29:3.2#0",
+   "q": "\"וגללו\" הוא לשון:",
+   "options": [
+    "הווה",
+    "עבר",
+    "עתיד"
+   ],
+   "en": {
+    "q": "\"Ve-galelu\" is in what tense?",
+    "o": [
+     "Present",
+     "Past",
+     "Future"
+    ]
+   }
+  },
+  "29:3.3#0": {
+   "qid": "29:3.3#0",
+   "q": "\"ומתיבין\" מלמד שהשבת האבן הייתה:",
+   "options": [
+    "קבועה",
+    "חד-פעמית",
+    "מקרית"
+   ],
+   "en": {
+    "q": "\"U-metivin\" teaches the replacing was:",
+    "o": [
+     "Regular",
+     "One-time",
+     "Accidental"
+    ]
+   }
+  },
+  "29:6.1#0": {
+   "qid": "29:6.1#0",
+   "q": "\"באה עם הצאן\" – רחל עדיין:",
+   "options": [
+    "בדרך",
+    "הגיעה",
+    "חזרה"
+   ],
+   "en": {
+    "q": "\"Coming with the flock\" – Rachel is still:",
+    "o": [
+     "On her way",
+     "Arrived",
+     "Returning"
+    ]
+   }
+  },
+  "29:7.1#0": {
+   "qid": "29:7.1#0",
+   "q": "יעקב אמר \"הן עוד היום גדול\" כי חשב שרוצים:",
+   "options": [
+    "לאסוף",
+    "להשקות",
+    "לנוח"
+   ],
+   "en": {
+    "q": "Jacob said \"the day is still long\" thinking they want to:",
+    "o": [
+     "Gather home",
+     "Water",
+     "Rest"
+    ]
+   }
+  },
+  "29:7.1#1": {
+   "qid": "29:7.1#1",
+   "q": "אם הבהמות שלהם, טען יעקב שעוד לא הגיע זמן:",
+   "options": [
+    "האסיפה",
+    "ההשקיה",
+    "המנוחה"
+   ],
+   "en": {
+    "q": "If the animals are theirs, Jacob argued it's not yet time for:",
+    "o": [
+     "Gathering",
+     "Watering",
+     "Resting"
+    ]
+   }
+  },
+  "29:8.1#0": {
+   "qid": "29:8.1#0",
+   "q": "הרועים אמרו \"לא נוכל\" בגלל גודל:",
+   "options": [
+    "האבן",
+    "העדר",
+    "הבאר"
+   ],
+   "en": {
+    "q": "The shepherds said \"we cannot\" due to the size of the:",
+    "o": [
+     "Stone",
+     "Flock",
+     "Well"
+    ]
+   }
+  },
+  "29:8.2#0": {
+   "qid": "29:8.2#0",
+   "q": "אונקלוס תרגם \"וגללו\" כאן בלשון:",
+   "options": [
+    "עתיד",
+    "עבר",
+    "הווה"
+   ],
+   "en": {
+    "q": "Onkelos translated \"ve-galelu\" here in:",
+    "o": [
+     "Future",
+     "Past",
+     "Present"
+    ]
+   }
+  },
+  "29:10.1#0": {
+   "qid": "29:10.1#0",
+   "q": "יעקב גלל את האבן לבדו ללמד שכוחו היה:",
+   "options": [
+    "גדול",
+    "רגיל",
+    "קטן"
+   ],
+   "en": {
+    "q": "Jacob rolled the stone alone to teach his strength was:",
+    "o": [
+     "Great",
+     "Ordinary",
+     "Small"
+    ]
+   }
+  },
+  "29:11.1#0": {
+   "qid": "29:11.1#0",
+   "q": "בפירוש הראשון, יעקב בכה כי צפה שרחל לא תיקבר:",
+   "options": [
+    "עמו",
+    "בחברון",
+    "בבבל"
+   ],
+   "en": {
+    "q": "In the first explanation, Jacob wept because he foresaw Rachel wouldn't be buried:",
+    "o": [
+     "with him",
+     "in Hebron",
+     "in Babylon"
+    ]
+   }
+  }
+ },
+ "kept": {}
+}

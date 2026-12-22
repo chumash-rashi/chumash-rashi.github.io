@@ -1,0 +1,209 @@
+{
+ "good": {
+  "46:1.1#0": {
+   "qid": "46:1.1#0",
+   "q": "הה\"א ב\"בארה\" מחליפה איזו אות?",
+   "options": [
+    "למ\"ד",
+    "ב",
+    "מ"
+   ],
+   "en": {
+    "q": "Which letter does the ה in \"בארה\" replace?",
+    "o": [
+     "Lamed",
+     "Bet",
+     "Mem"
+    ]
+   }
+  },
+  "46:1.2#0": {
+   "qid": "46:1.2#0",
+   "q": "כבוד אב לעומת כבוד זקן?",
+   "options": [
+    "קודם",
+    "שווה",
+    "נדחה"
+   ],
+   "en": {
+    "q": "Honor of father vs. grandfather?",
+    "o": [
+     "Precedes",
+     "Equal",
+     "Deferred"
+    ]
+   }
+  },
+  "46:2.1#0": {
+   "qid": "46:2.1#0",
+   "q": "\"יעקב יעקב\" — לשון מה?",
+   "options": [
+    "חבה",
+    "דחיפות",
+    "אזהרה"
+   ],
+   "en": {
+    "q": "\"Yaakov Yaakov\" expresses what?",
+    "o": [
+     "Affection",
+     "Urgency",
+     "Warning"
+    ]
+   }
+  },
+  "46:3.1#0": {
+   "qid": "46:3.1#0",
+   "q": "על מה הצטער יעקב?",
+   "options": [
+    "יציאה לחו\"ל",
+    "פגישת פרעה",
+    "אורך הדרך"
+   ],
+   "en": {
+    "q": "What distressed Yaakov?",
+    "o": [
+     "Leaving Israel",
+     "Meeting Pharaoh",
+     "Long journey"
+    ]
+   }
+  },
+  "46:4.1#0": {
+   "qid": "46:4.1#0",
+   "q": "\"ואנכי אעלך\" — הבטחה למה?",
+   "options": [
+    "קבורה בארץ",
+    "חזרה בחייו",
+    "גאולת בניו"
+   ],
+   "en": {
+    "q": "\"I will bring you up\" promises what?",
+    "o": [
+     "Burial in Israel",
+     "Return alive",
+     "Sons' redemption"
+    ]
+   }
+  },
+  "46:6.1#0": {
+   "qid": "46:6.1#0",
+   "q": "רכוש פדן ארם ניתן למי?",
+   "options": [
+    "עשו",
+    "יוסף",
+    "לוי"
+   ],
+   "en": {
+    "q": "Padan Aram wealth was given to?",
+    "o": [
+     "Esav",
+     "Yosef",
+     "Levi"
+    ]
+   }
+  },
+  "46:6.1#1": {
+   "qid": "46:6.1#1",
+   "q": "\"כריתי\" — כמין מה?",
+   "options": [
+    "כרי",
+    "כריתת ברית",
+    "חפירה"
+   ],
+   "en": {
+    "q": "\"Kariti\" — like what?",
+    "o": [
+     "A heap",
+     "A covenant",
+     "A digging"
+    ]
+   }
+  },
+  "46:7.1#0": {
+   "qid": "46:7.1#0",
+   "q": "מי הן \"בנות בניו\"?",
+   "options": [
+    "סרח ויוכבד",
+    "דינה ותמר",
+    "רחל ולאה"
+   ],
+   "en": {
+    "q": "Who are \"his sons' daughters\"?",
+    "o": [
+     "Serach & Yocheved",
+     "Dinah & Tamar",
+     "Rachel & Leah"
+    ]
+   }
+  },
+  "46:8.1#0": {
+   "qid": "46:8.1#0",
+   "q": "\"הבאים\" נאמר על שם מה?",
+   "options": [
+    "אותה שעה",
+    "שחזרו שנית",
+    "שטרם הגיעו"
+   ],
+   "en": {
+    "q": "\"Haba'im\" is said in reference to?",
+    "o": [
+     "That moment",
+     "Returning again",
+     "Not yet arrived"
+    ]
+   }
+  },
+  "46:10.1#0": {
+   "qid": "46:10.1#0",
+   "q": "\"הכנענית\" אם שאול היא מי?",
+   "options": [
+    "דינה",
+    "אשה כנענית",
+    "תמר"
+   ],
+   "en": {
+    "q": "Who is \"the Canaanite\" mother of Shaul?",
+    "o": [
+     "Dinah",
+     "A Canaanite woman",
+     "Tamar"
+    ]
+   }
+  },
+  "46:15.1#0": {
+   "qid": "46:15.1#0",
+   "q": "אשה מזרעת תחילה יולדת מה?",
+   "options": [
+    "זכר",
+    "נקבה",
+    "תאומים"
+   ],
+   "en": {
+    "q": "Woman seeds first — bears what?",
+    "o": [
+     "Male",
+     "Female",
+     "Twins"
+    ]
+   }
+  },
+  "46:15.2#0": {
+   "qid": "46:15.2#0",
+   "q": "מי משלימה למניין שלושים ושלוש?",
+   "options": [
+    "יוכבד",
+    "דינה",
+    "סרח"
+   ],
+   "en": {
+    "q": "Who completes the count of 33?",
+    "o": [
+     "Yocheved",
+     "Dinah",
+     "Serach"
+    ]
+   }
+  }
+ },
+ "kept": {}
+}

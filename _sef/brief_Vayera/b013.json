@@ -1,0 +1,209 @@
+{
+ "good": {
+  "19:31.2#0": {
+   "qid": "19:31.2#0",
+   "q": "מדוע אמרו \"ואיש אין בארץ\"?",
+   "options": [
+    "העולם נחרב",
+    "אין ראוי",
+    "אנשים ברחו"
+   ],
+   "en": {
+    "q": "Why did they say 'there is no man in the land'?",
+    "o": [
+     "World destroyed",
+     "None worthy",
+     "Men fled"
+    ]
+   }
+  },
+  "19:33.1#0": {
+   "qid": "19:33.1#0",
+   "q": "כיצד נזדמן יין במערה?",
+   "options": [
+    "להוציא אומות",
+    "הביאו מסדום",
+    "קנו בצוער"
+   ],
+   "en": {
+    "q": "How was wine available in the cave?",
+    "o": [
+     "To produce nations",
+     "Brought from Sodom",
+     "Bought in Zoar"
+    ]
+   }
+  },
+  "19:33.2#0": {
+   "qid": "19:33.2#0",
+   "q": "מדוע בבכירה \"את\" ובצעירה \"עמו\"?",
+   "options": [
+    "הבכירה פתחה בדבר",
+    "הבכירה גדולה יותר",
+    "הצעירה לא ידעה"
+   ],
+   "en": {
+    "q": "Why 'et' for the elder and 'imo' for the younger?",
+    "o": [
+     "Elder initiated",
+     "Elder was older",
+     "Younger didn't know"
+    ]
+   }
+  },
+  "19:33.3#0": {
+   "qid": "19:33.3#0",
+   "q": "מה מלמדת הנקודה על \"ובקומה\"?",
+   "options": [
+    "ידע ושתה שוב",
+    "קמה מיד",
+    "לא ידע כלל"
+   ],
+   "en": {
+    "q": "What does the dot on 'uvkumah' teach?",
+    "o": [
+     "He knew, drank again",
+     "She left immediately",
+     "He knew nothing"
+    ]
+   }
+  },
+  "19:36.1#0": {
+   "qid": "19:36.1#0",
+   "q": "כיצד הרו הבנות מביאה ראשונה?",
+   "options": [
+    "הוציאו ערותן",
+    "היו גדולות בשנים",
+    "נעשה להן נס"
+   ],
+   "en": {
+    "q": "How did the daughters conceive from first intercourse?",
+    "o": [
+     "Extracted seed",
+     "Were old enough",
+     "A miracle occurred"
+    ]
+   }
+  },
+  "19:37.1#1": {
+   "qid": "19:37.1#1",
+   "q": "מה שכר הצעירה על לשון נקייה?",
+   "options": [
+    "איסור התגרות בעמון",
+    "מלכות לבניה",
+    "ארצם לישראל"
+   ],
+   "en": {
+    "q": "What was the younger's reward for clean language?",
+    "o": [
+     "No provoking Ammon",
+     "Kingship for sons",
+     "Their land to Israel"
+    ]
+   }
+  },
+  "20:1.1#0": {
+   "qid": "20:1.1#0",
+   "q": "לפי הפירוש הראשון, מדוע נסע אברהם?",
+   "options": [
+    "פסקו העוברים",
+    "פחד מאש",
+    "חיפש מרעה"
+   ],
+   "en": {
+    "q": "Per the first explanation, why did Abraham travel?",
+    "o": [
+     "Travelers ceased",
+     "Feared fire",
+     "Sought pasture"
+    ]
+   }
+  },
+  "20:1.1#1": {
+   "qid": "20:1.1#1",
+   "q": "לפי הפירוש השני, מדוע נסע אברהם?",
+   "options": [
+    "להתרחק מלוט",
+    "להתקרב ללוט",
+    "להתרחק מאבימלך"
+   ],
+   "en": {
+    "q": "Per the second explanation, why did Abraham travel?",
+    "o": [
+     "Distance from Lot",
+     "Approach Lot",
+     "Distance from Abimelech"
+    ]
+   }
+  },
+  "20:2.1#0": {
+   "qid": "20:2.1#0",
+   "q": "האם אברהם ביקש רשות שרה כאן?",
+   "options": [
+    "לא ביקש",
+    "כן ביקש",
+    "שאל רק אבימלך"
+   ],
+   "en": {
+    "q": "Did Abraham ask Sarah's permission here?",
+    "o": [
+     "Did not ask",
+     "Did ask",
+     "Asked only Abimelech"
+    ]
+   }
+  },
+  "20:2.2#0": {
+   "qid": "20:2.2#0",
+   "q": "מה פירוש \"אל שרה\" לפי רש\"י?",
+   "options": [
+    "על שרה",
+    "אליה ישירות",
+    "לשרה לומר"
+   ],
+   "en": {
+    "q": "What does 'el Sarah' mean per Rashi?",
+    "o": [
+     "About Sarah",
+     "Directly to her",
+     "Told Sarah to say"
+    ]
+   }
+  },
+  "20:4.1#0": {
+   "qid": "20:4.1#0",
+   "q": "מי מנע מאבימלך לקרב אל שרה?",
+   "options": [
+    "מלאך",
+    "אברהם",
+    "הוא עצמו"
+   ],
+   "en": {
+    "q": "Who prevented Abimelech from approaching Sarah?",
+    "o": [
+     "Angel",
+     "Abraham",
+     "Himself"
+    ]
+   }
+  },
+  "19:37.1#0": {
+   "qid": "19:37.1#0",
+   "q": "מה לימד השם \"מואב\" על הבכירה?",
+   "options": [
+    "חוסר-צניעות",
+    "בושה",
+    "תשובה"
+   ],
+   "en": {
+    "q": "What did the name 'Moab' teach about the firstborn?",
+    "o": [
+     "Immodesty",
+     "Shame",
+     "Repentance"
+    ]
+   }
+  }
+ },
+ "kept": {}
+}

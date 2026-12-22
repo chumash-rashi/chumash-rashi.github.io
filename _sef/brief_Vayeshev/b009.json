@@ -1,0 +1,209 @@
+{
+ "good": {
+  "38:27.2#0": {
+   "qid": "38:27.2#0",
+   "q": "מדוע \"תאומים\" כאן מלא ואצל רבקה חסר?",
+   "options": [
+    "שניהם צדיקים",
+    "הלידה קלה",
+    "שני זכרים"
+   ],
+   "en": {
+    "q": "Why is 'twins' spelled full here but deficient for Rebecca?",
+    "o": [
+     "Both righteous",
+     "Easy birth",
+     "Two males"
+    ]
+   }
+  },
+  "38:28.1#0": {
+   "qid": "38:28.1#0",
+   "q": "מה עשה התינוק אחרי קשירת השני על ידו?",
+   "options": [
+    "החזירה",
+    "יצא",
+    "הוציא השנייה"
+   ],
+   "en": {
+    "q": "What did the baby do after the thread was tied?",
+    "o": [
+     "Withdrew it",
+     "Came out",
+     "Extended the other"
+    ]
+   }
+  },
+  "38:29.1#0": {
+   "qid": "38:29.1#0",
+   "q": "כיצד מפרש רש״י \"פרצת\"?",
+   "options": [
+    "התחזקת",
+    "שברת מחיצה",
+    "יצאת ראשון"
+   ],
+   "en": {
+    "q": "How does Rashi explain 'you breached'?",
+    "o": [
+     "Overpowered",
+     "Broke barrier",
+     "Exited first"
+    ]
+   }
+  },
+  "38:30.1#0": {
+   "qid": "38:30.1#0",
+   "q": "כנגד מה נכתבה \"יד\" ארבע פעמים?",
+   "options": [
+    "חרמי עכן",
+    "בני זרח",
+    "אצבעות היד"
+   ],
+   "en": {
+    "q": "What do the four mentions of 'hand' correspond to?",
+    "o": [
+     "Achan's violations",
+     "Zerah's sons",
+     "Fingers"
+    ]
+   }
+  },
+  "38:30.2#0": {
+   "qid": "38:30.2#0",
+   "q": "מדוע נקרא שמו \"זרח\"?",
+   "options": [
+    "מראית השני",
+    "יציאה ראשונה",
+    "הנץ החמה"
+   ],
+   "en": {
+    "q": "Why was he named 'Zerah'?",
+    "o": [
+     "Scarlet thread's shine",
+     "First emergence",
+     "Sunrise"
+    ]
+   }
+  },
+  "39:1.1#1": {
+   "qid": "39:1.1#1",
+   "q": "מה משותף לתמר ולאשת פוטיפר לפי רש״י?",
+   "options": [
+    "לשם שמים",
+    "שימוש בבגד",
+    "רמאות"
+   ],
+   "en": {
+    "q": "What did Tamar and Potiphar's wife share per Rashi?",
+    "o": [
+     "Heavenly intent",
+     "Used garment",
+     "Deception"
+    ]
+   }
+  },
+  "39:3.1#0": {
+   "qid": "39:3.1#0",
+   "q": "כיצד ידע אדוניו שה׳ את יוסף?",
+   "options": [
+    "שם שמים בפיו",
+    "ניסים גלויים",
+    "נביא סיפר"
+   ],
+   "en": {
+    "q": "How did his master know God was with Joseph?",
+    "o": [
+     "God's name on his lips",
+     "Open miracles",
+     "A prophet told"
+    ]
+   }
+  },
+  "39:4.1#0": {
+   "qid": "39:4.1#0",
+   "q": "מה מעיר רש״י על \"וכלישלו\"?",
+   "options": [
+    "חסר \"אשר\"",
+    "מיעוט רכוש",
+    "מתנות"
+   ],
+   "en": {
+    "q": "What does Rashi note about 'and all he had'?",
+    "o": [
+     "Missing 'that'",
+     "Little property",
+     "Gifts"
+    ]
+   }
+  },
+  "39:6.1#0": {
+   "qid": "39:6.1#0",
+   "q": "מה פירוש \"ולאידע אתו מאומה\" לפי רש״י?",
+   "options": [
+    "לא נתן לבו",
+    "לא ידע עברו",
+    "לא הכירו"
+   ],
+   "en": {
+    "q": "What does 'he knew nothing' mean per Rashi?",
+    "o": [
+     "Paid no attention",
+     "Knew no past",
+     "Didn't know him"
+    ]
+   }
+  },
+  "39:6.2#0": {
+   "qid": "39:6.2#0",
+   "q": "למה הכוונה ב\"הלחם\" לפי רש״י?",
+   "options": [
+    "אשתו",
+    "מאכלו",
+    "עבודת אלילים"
+   ],
+   "en": {
+    "q": "What does 'the bread' refer to per Rashi?",
+    "o": [
+     "His wife",
+     "His food",
+     "His idolatry"
+    ]
+   }
+  },
+  "39:6.3#0": {
+   "qid": "39:6.3#0",
+   "q": "מדוע גרה הקב״ה את אשת פוטיפר ביוסף?",
+   "options": [
+    "סלסל בשערו",
+    "לא התפלל",
+    "התגאה בתפקידו"
+   ],
+   "en": {
+    "q": "Why did God incite Potiphar's wife against Joseph?",
+    "o": [
+     "Curled his hair",
+     "Didn't pray",
+     "Boasted of rank"
+    ]
+   }
+  },
+  "39:1.1#0": {
+   "qid": "39:1.1#0",
+   "q": "מדוע הפסיקה התורה בסיפור יהודה לפני ירידת יוסף?",
+   "options": [
+    "לסמוך הפרשיות",
+    "לפרט תולדות יהודה",
+    "לתאר חיפוש יוסף"
+   ],
+   "en": {
+    "q": "Why did the Torah interrupt with Judah's story before Joseph's descent?",
+    "o": [
+     "To juxtapose sections",
+     "To detail Judah's lineage",
+     "To describe seeking Joseph"
+    ]
+   }
+  }
+ },
+ "kept": {}
+}

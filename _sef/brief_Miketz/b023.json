@@ -1,0 +1,209 @@
+{
+ "good": {
+  "43:11.1#0": {
+   "qid": "43:11.1#0",
+   "q": "לפי רש״י, \"אפוא\" מורכבת מאילו מילים?",
+   "options": [
+    "איה פה",
+    "אף הוא",
+    "אם כה"
+   ],
+   "en": {
+    "q": "According to Rashi, what words compose \"efo\"?",
+    "o": [
+     "where here",
+     "also he",
+     "if so"
+    ]
+   }
+  },
+  "43:11.1#1": {
+   "qid": "43:11.1#1",
+   "q": "לפי רש״י, יעקב מבקש תקנה ומה?",
+   "options": [
+    "עצה",
+    "תפילה",
+    "ברכה"
+   ],
+   "en": {
+    "q": "According to Rashi, Yaakov seeks remedy and what?",
+    "o": [
+     "advice",
+     "prayer",
+     "blessing"
+    ]
+   }
+  },
+  "43:11.1#2": {
+   "qid": "43:11.1#2",
+   "q": "לפי רש״י, \"אפוא\" היא לשון מה?",
+   "options": [
+    "יתר",
+    "תנאי",
+    "חיזוק"
+   ],
+   "en": {
+    "q": "According to Rashi, \"efo\" is an expression of what?",
+    "o": [
+     "extra",
+     "condition",
+     "emphasis"
+    ]
+   }
+  },
+  "43:11.1#3": {
+   "qid": "43:11.1#3",
+   "q": "לפי רש״י, יעקב מקבל לשלוח את מי?",
+   "options": [
+    "בנימין",
+    "יהודה",
+    "שמעון"
+   ],
+   "en": {
+    "q": "According to Rashi, Yaakov accepts to send whom?",
+    "o": [
+     "Binyamin",
+     "Yehuda",
+     "Shimon"
+    ]
+   }
+  },
+  "43:11.2#1": {
+   "qid": "43:11.2#1",
+   "q": "רש״י מתרגם \"מזמרת\" לארמית כ...?",
+   "options": [
+    "מדמשבח",
+    "מדמבחר",
+    "מדמתקן"
+   ],
+   "en": {
+    "q": "Rashi translates \"mizimrat\" to Aramaic as...?",
+    "o": [
+     "praised",
+     "chosen",
+     "repaired"
+    ]
+   }
+  },
+  "43:11.2#2": {
+   "qid": "43:11.2#2",
+   "q": "לפי רש״י, מתי מזמרים על הפרי?",
+   "options": [
+    "כשבא לעולם",
+    "כשנאכל",
+    "כשגדל בשדה"
+   ],
+   "en": {
+    "q": "According to Rashi, when do people sing about the fruit?",
+    "o": [
+     "when it arrives",
+     "when eaten",
+     "when it grows"
+    ]
+   }
+  },
+  "43:11.3#0": {
+   "qid": "43:11.3#0",
+   "q": "לפי רש״י, מהי \"נכאת\"?",
+   "options": [
+    "שעוה",
+    "שרף",
+    "בושם"
+   ],
+   "en": {
+    "q": "According to Rashi, what is \"nekhot\"?",
+    "o": [
+     "wax",
+     "resin",
+     "perfume"
+    ]
+   }
+  },
+  "43:11.4#0": {
+   "qid": "43:11.4#0",
+   "q": "רש״י מודה שלא ידע \"בטנים\" ונעזר במי?",
+   "options": [
+    "רבי מכיר",
+    "רבי נתן",
+    "רבי עקיבא"
+   ],
+   "en": {
+    "q": "Rashi admits he didn't know \"botnim\" and consulted whom?",
+    "o": [
+     "Rabbi Makhir",
+     "Rabbi Natan",
+     "Rabbi Akiva"
+    ]
+   }
+  },
+  "43:11.4#1": {
+   "qid": "43:11.4#1",
+   "q": "רש״י מצא פירוש \"בטנים\" בספר מה?",
+   "options": [
+    "פרושי א\"ב",
+    "בראשית רבה",
+    "תרגום אונקלוס"
+   ],
+   "en": {
+    "q": "Rashi found the meaning of \"botnim\" in what book?",
+    "o": [
+     "Perushei Alef-Bet",
+     "Bereishit Rabba",
+     "Targum Onkelos"
+    ]
+   }
+  },
+  "43:11.4#2": {
+   "qid": "43:11.4#2",
+   "q": "לפי רש״י, \"בטנים\" הם כנראה מה?",
+   "options": [
+    "אפרסקין",
+    "פיסטוקים",
+    "תאנים"
+   ],
+   "en": {
+    "q": "According to Rashi, \"botnim\" are probably what?",
+    "o": [
+     "peaches",
+     "pistachios",
+     "figs"
+    ]
+   }
+  },
+  "43:12.1#0": {
+   "qid": "43:12.1#0",
+   "q": "לפי רש״י, \"כסף משנה\" הוא פי כמה?",
+   "options": [
+    "שניים",
+    "שלושה",
+    "עשרה"
+   ],
+   "en": {
+    "q": "According to Rashi, \"kesef mishneh\" is how many times?",
+    "o": [
+     "two",
+     "three",
+     "ten"
+    ]
+   }
+  },
+  "43:11.2#0": {
+   "qid": "43:11.2#0",
+   "q": "\"מזמרת\" מלשון מה?",
+   "options": [
+    "שירה",
+    "גיזום",
+    "שמירה"
+   ],
+   "en": {
+    "q": "What does \"mizimrat\" mean?",
+    "o": [
+     "singing",
+     "pruning",
+     "preservation"
+    ]
+   }
+  }
+ },
+ "kept": {}
+}

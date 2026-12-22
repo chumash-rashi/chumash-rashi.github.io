@@ -1,0 +1,209 @@
+{
+ "good": {
+  "25:30.2#1": {
+   "qid": "25:30.2#1",
+   "q": "מדוע מבריאים אבל בעדשים?",
+   "options": [
+    "דומות לגלגל",
+    "אדומות כדם",
+    "זולות ופשוטות"
+   ],
+   "en": {
+    "q": "Why serve lentils to a mourner?",
+    "o": [
+     "Resemble a wheel",
+     "Red like blood",
+     "Cheap and simple"
+    ]
+   }
+  },
+  "25:31.1#0": {
+   "qid": "25:31.1#0",
+   "q": "מה פירוש ״כיום״ בדברי יעקב?",
+   "options": [
+    "מכירה ברורה",
+    "מיד היום",
+    "כיום השוק"
+   ],
+   "en": {
+    "q": "What does \"כיום\" mean in Jacob's words?",
+    "o": [
+     "Clear sale",
+     "Immediately today",
+     "Like market day"
+    ]
+   }
+  },
+  "25:32.1#1": {
+   "qid": "25:32.1#1",
+   "q": "למה הבכורה ״מתנודדת והולכת״?",
+   "options": [
+    "שבט לוי יטלנה",
+    "שייכת ליעקב",
+    "אין בה ממון"
+   ],
+   "en": {
+    "q": "Why is the birthright \"tottering\"?",
+    "o": [
+     "Tribe of Levi takes it",
+     "Belongs to Jacob",
+     "No monetary value"
+    ]
+   }
+  },
+  "25:34.1#0": {
+   "qid": "25:34.1#0",
+   "q": "מה מלמד ״ויבז עשו״?",
+   "options": [
+    "בזה עבודת המקום",
+    "התחרט על המכירה",
+    "יעקב רימהו"
+   ],
+   "en": {
+    "q": "What does \"ויבז עשו\" teach?",
+    "o": [
+     "Scorned God's service",
+     "Regretted the sale",
+     "Jacob deceived him"
+    ]
+   }
+  },
+  "26:2.1#0": {
+   "qid": "26:2.1#0",
+   "q": "למה נאסר יצחק לרדת למצרים?",
+   "options": [
+    "עולה תמימה",
+    "יגזלו את רבקה",
+    "הרעב קשה שם"
+   ],
+   "en": {
+    "q": "Why was Isaac forbidden to go to Egypt?",
+    "o": [
+     "Unblemished offering",
+     "They'd take Rebecca",
+     "Famine worse there"
+    ]
+   }
+  },
+  "26:3.1#0": {
+   "qid": "26:3.1#0",
+   "q": "מה פירוש ״האל״ בפסוק?",
+   "options": [
+    "האלה",
+    "הקב״ה",
+    "שבועה"
+   ],
+   "en": {
+    "q": "What does \"האל\" mean in the verse?",
+    "o": [
+     "These",
+     "God",
+     "Oath"
+    ]
+   }
+  },
+  "26:4.1#0": {
+   "qid": "26:4.1#0",
+   "q": "מה פירוש ״והתברכו בזרעך״?",
+   "options": [
+    "יברכו כזרע יצחק",
+    "יתברכו בזכותו",
+    "זרעו יברך גויים"
+   ],
+   "en": {
+    "q": "What does \"והתברכו בזרעך\" mean?",
+    "o": [
+     "Bless like Isaac's seed",
+     "Blessed through his merit",
+     "His seed blesses nations"
+    ]
+   }
+  },
+  "26:4.1#1": {
+   "qid": "26:4.1#1",
+   "q": "מה פירוש ״והיתה האשה לאלה״?",
+   "options": [
+    "תהא כפלונית",
+    "היא תקלל אחרים",
+    "תישבע לכהן"
+   ],
+   "en": {
+    "q": "What does \"והיתה האשה לאלה\" mean?",
+    "o": [
+     "Be like so-and-so",
+     "She curses others",
+     "She swears to priest"
+    ]
+   }
+  },
+  "26:5.1#0": {
+   "qid": "26:5.1#0",
+   "q": "מתי ״שמע אברהם בקולי״?",
+   "options": [
+    "כשניסהו",
+    "כשהתפלל על סדום",
+    "כשגירש את הגר"
+   ],
+   "en": {
+    "q": "When did \"Abraham listen to My voice\"?",
+    "o": [
+     "When tested him",
+     "When prayed for Sodom",
+     "When expelled Hagar"
+    ]
+   }
+  },
+  "26:5.2#0": {
+   "qid": "26:5.2#0",
+   "q": "מהן ״משמרתי״ ששמר אברהם?",
+   "options": [
+    "גזרות להרחקה",
+    "מצוות שכליות",
+    "חוקים בלי טעם"
+   ],
+   "en": {
+    "q": "What are the \"משמרתי\" Abraham kept?",
+    "o": [
+     "Protective decrees",
+     "Rational commandments",
+     "Inexplicable statutes"
+    ]
+   }
+  },
+  "25:31.2#0": {
+   "qid": "25:31.2#0",
+   "q": "מדוע אין עשו ראוי להקריב?",
+   "options": [
+    "רשע",
+    "קטן",
+    "טמא"
+   ],
+   "en": {
+    "q": "Why is Esau unworthy of sacrificing?",
+    "o": [
+     "Wicked",
+     "Young",
+     "Impure"
+    ]
+   }
+  },
+  "25:32.1#0": {
+   "qid": "25:32.1#0",
+   "q": "מה תלוי בעבודת הבכורות?",
+   "options": [
+    "מיתות",
+    "ברכות",
+    "מלחמות"
+   ],
+   "en": {
+    "q": "What is attached to the firstborn's service?",
+    "o": [
+     "Deaths",
+     "Blessings",
+     "Wars"
+    ]
+   }
+  }
+ },
+ "kept": {}
+}

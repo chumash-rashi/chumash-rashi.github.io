@@ -1,0 +1,209 @@
+{
+ "good": {
+  "43:3.1#0": {
+   "qid": "43:3.1#0",
+   "q": "מדוע \"העד\" מתאימה להתראה?",
+   "options": [
+    "בפני עדים",
+    "בפני שופטים",
+    "בפני נוגעים"
+   ],
+   "en": {
+    "q": "Why does 'testify' fit 'warning'?",
+    "o": [
+     "Before witnesses",
+     "Before judges",
+     "Before parties"
+    ]
+   }
+  },
+  "43:3.1#3": {
+   "qid": "43:3.1#3",
+   "q": "מה פירוש \"העד העד\" לפי רש״י?",
+   "options": [
+    "התראה",
+    "עדות",
+    "שבועה"
+   ],
+   "en": {
+    "q": "What does 'he'ed he'ed' mean per Rashi?",
+    "o": [
+     "Warning",
+     "Testimony",
+     "Oath"
+    ]
+   }
+  },
+  "43:3.2#1": {
+   "qid": "43:3.2#1",
+   "q": "כיצד מפרש רש״י \"לא תראו פני\"?",
+   "options": [
+    "לא תראוני",
+    "לא תבואו לפני",
+    "לא תעמדו לפני"
+   ],
+   "en": {
+    "q": "How does Rashi explain 'you shall not see my face'?",
+    "o": [
+     "You won't see me",
+     "You won't come before me",
+     "You won't stand before me"
+    ]
+   }
+  },
+  "43:7.1#0": {
+   "qid": "43:7.1#0",
+   "q": "מה פירוש \"ולמולדתנו\" לפי רש״י?",
+   "options": [
+    "למשפחותנו",
+    "למקום לידתנו",
+    "לתולדותינו"
+   ],
+   "en": {
+    "q": "What does 'and about our birth' mean per Rashi?",
+    "o": [
+     "Our families",
+     "Our birthplace",
+     "Our history"
+    ]
+   }
+  },
+  "43:7.1#1": {
+   "qid": "43:7.1#1",
+   "q": "מה המדרש על \"ולמולדתנו\"?",
+   "options": [
+    "עצי עריסותנו",
+    "שמות אמותנו",
+    "יום לידתנו"
+   ],
+   "en": {
+    "q": "What is the midrash on 'our birth'?",
+    "o": [
+     "Cradle wood",
+     "Mothers' names",
+     "Birth date"
+    ]
+   }
+  },
+  "43:7.2#0": {
+   "qid": "43:7.2#0",
+   "q": "מה סיפרו האחים ליוסף לפי רש״י?",
+   "options": [
+    "אב ואח",
+    "ארץ מוצאם",
+    "מספר אחים"
+   ],
+   "en": {
+    "q": "What did the brothers tell Joseph per Rashi?",
+    "o": [
+     "Father and brother",
+     "Land of origin",
+     "Number of brothers"
+    ]
+   }
+  },
+  "43:7.3#0": {
+   "qid": "43:7.3#0",
+   "q": "מדוע סיפרו האחים על משפחתם לפי רש״י?",
+   "options": [
+    "שאלותיו הכריחום",
+    "רצו לעורר רחמים",
+    "רצו לקנות אוכל"
+   ],
+   "en": {
+    "q": "Why did the brothers share family details per Rashi?",
+    "o": [
+     "His questions compelled them",
+     "To arouse compassion",
+     "To buy food"
+    ]
+   }
+  },
+  "43:3.1#1": {
+   "qid": "43:3.1#1",
+   "q": "רש\"י מביא מירמיהו \"העדתי ב...\" מי?",
+   "options": [
+    "אבותיכם",
+    "בניכם",
+    "שכניכם"
+   ],
+   "en": {
+    "q": "Rashi cites from Jeremiah 'I warned your...' whom?",
+    "o": [
+     "forefathers",
+     "children",
+     "neighbors"
+    ]
+   }
+  },
+  "43:3.1#2": {
+   "qid": "43:3.1#2",
+   "q": "רש\"י מביא משמות \"רד ___ בעם\"",
+   "options": [
+    "העד",
+    "דבר",
+    "צו"
+   ],
+   "en": {
+    "q": "Rashi cites from Exodus 'go down ___ the people'",
+    "o": [
+     "warn",
+     "speak",
+     "command"
+    ]
+   }
+  },
+  "43:3.2#0": {
+   "qid": "43:3.2#0",
+   "q": "אונקלוס לא דקדק לתרגם אחר לשון ה...?",
+   "options": [
+    "מקרא",
+    "מדרש",
+    "משנה"
+   ],
+   "en": {
+    "q": "Onkelos didn't precisely follow the wording of the...?",
+    "o": [
+     "Scripture",
+     "Midrash",
+     "Mishnah"
+    ]
+   }
+  },
+  "43:3.2#2": {
+   "qid": "43:3.2#2",
+   "q": "תרגום אונקלוס כאן פותח במילה?",
+   "options": [
+    "אלהן",
+    "ברם",
+    "להן"
+   ],
+   "en": {
+    "q": "Onkelos's translation here opens with?",
+    "o": [
+     "Elahen",
+     "Beram",
+     "Lehen"
+    ]
+   }
+  },
+  "43:7.4#0": {
+   "qid": "43:7.4#0",
+   "q": "באיזו משמעות משמשת \"כי\" כאן לפי רש\"י?",
+   "options": [
+    "אם",
+    "אלא",
+    "כאשר"
+   ],
+   "en": {
+    "q": "What meaning does 'ki' have here per Rashi?",
+    "o": [
+     "if",
+     "but",
+     "when"
+    ]
+   }
+  }
+ },
+ "kept": {}
+}

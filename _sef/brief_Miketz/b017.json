@@ -1,0 +1,209 @@
+{
+ "good": {
+  "42:17.1#0": {
+   "qid": "42:17.1#0",
+   "q": "מהו \"משמר\" לפי רש״י?",
+   "options": [
+    "בית האסורים",
+    "משמרת חיילים",
+    "מחסן תבואה"
+   ],
+   "en": {
+    "q": "What is \"mishmar\" according to Rashi?",
+    "o": [
+     "Prison",
+     "Guard post",
+     "Grain storage"
+    ]
+   }
+  },
+  "42:19.1#0": {
+   "qid": "42:19.1#0",
+   "q": "מהו \"בית משמרכם\" לפי רש״י?",
+   "options": [
+    "מקום אסירתם",
+    "בית שיוסף הקצה",
+    "ביתם בכנען"
+   ],
+   "en": {
+    "q": "What is \"your guardhouse\" per Rashi?",
+    "o": [
+     "Their prison",
+     "House Yosef assigned",
+     "Their home in Canaan"
+    ]
+   }
+  },
+  "42:19.2#0": {
+   "qid": "42:19.2#0",
+   "q": "לאן יוליכו את השבר לפי רש״י?",
+   "options": [
+    "בית אביהם",
+    "בית המשמר",
+    "ערי מסחר"
+   ],
+   "en": {
+    "q": "Where should they bring the grain?",
+    "o": [
+     "Father's house",
+     "Prison",
+     "Trade cities"
+    ]
+   }
+  },
+  "42:19.3#0": {
+   "qid": "42:19.3#0",
+   "q": "\"שבר רעבון בתיכם\" נקנה עבור מי?",
+   "options": [
+    "אנשי בתיהם",
+    "חיילי מצרים",
+    "סוחרי כנען"
+   ],
+   "en": {
+    "q": "\"Grain for your houses' famine\" bought for whom?",
+    "o": [
+     "Their households",
+     "Egyptian soldiers",
+     "Canaan's merchants"
+    ]
+   }
+  },
+  "42:20.1#0": {
+   "qid": "42:20.1#0",
+   "q": "מה פירוש \"ויאמנו\" לפי רש״י?",
+   "options": [
+    "יתאמתו",
+    "ייזכרו",
+    "יתקבלו"
+   ],
+   "en": {
+    "q": "What does \"ve'ye'amnu\" mean per Rashi?",
+    "o": [
+     "Be verified",
+     "Be remembered",
+     "Be accepted"
+    ]
+   }
+  },
+  "42:20.1#1": {
+   "qid": "42:20.1#1",
+   "q": "מהי הראיה הראשונה של רש״י ל\"ויאמנו\"?",
+   "options": [
+    "אמן אמן (במדבר)",
+    "נאמן הוא (במדבר)",
+    "והאמין בה׳ (בראשית)"
+   ],
+   "en": {
+    "q": "What is Rashi's first proof for \"ve'ye'amnu\"?",
+    "o": [
+     "Amen amen (Bamidbar)",
+     "He is faithful (Bamidbar)",
+     "Believed in God (Bereishit)"
+    ]
+   }
+  },
+  "42:21.1#0": {
+   "qid": "42:21.1#0",
+   "q": "מה פירוש \"אבל\" כאן לפי רש״י?",
+   "options": [
+    "בקושטא — אמת",
+    "תפלה",
+    "אבלות"
+   ],
+   "en": {
+    "q": "What does \"aval\" mean here per Rashi?",
+    "o": [
+     "Truth",
+     "Prayer",
+     "Mourning"
+    ]
+   }
+  },
+  "42:21.1#1": {
+   "qid": "42:21.1#1",
+   "q": "מהיכן למד רש״י שאבל הוא לשון רומית?",
+   "options": [
+    "בראשית רבה",
+    "תרגום אונקלוס",
+    "מדרש תנחומא"
+   ],
+   "en": {
+    "q": "Where did Rashi learn \"aval\" is Roman?",
+    "o": [
+     "Bereishit Rabbah",
+     "Targum Onkelos",
+     "Midrash Tanchuma"
+    ]
+   }
+  },
+  "42:21.1#2": {
+   "qid": "42:21.1#2",
+   "q": "\"אבל\" היא מילה באיזו שפה לפי ב״ר?",
+   "options": [
+    "רומית",
+    "יוונית",
+    "ארמית"
+   ],
+   "en": {
+    "q": "\"Aval\" is a word in what language per B\"R?",
+    "o": [
+     "Roman",
+     "Greek",
+     "Aramaic"
+    ]
+   }
+  },
+  "42:21.1#3": {
+   "qid": "42:21.1#3",
+   "q": "מה משמעות \"אבל\" ברומית לפי רש״י?",
+   "options": [
+    "ברם",
+    "אכן",
+    "אמנם"
+   ],
+   "en": {
+    "q": "What does \"aval\" mean in Roman per Rashi?",
+    "o": [
+     "But/however",
+     "Indeed",
+     "Truly"
+    ]
+   }
+  },
+  "42:21.2#0": {
+   "qid": "42:21.2#0",
+   "q": "מדוע טעם \"באה\" על הב׳ לפי רש״י?",
+   "options": [
+    "לשון עבר",
+    "לשון ציווי",
+    "לשון עתיד"
+   ],
+   "en": {
+    "q": "Why is the stress on the bet of \"ba'ah\"?",
+    "o": [
+     "Past tense",
+     "Imperative",
+     "Future tense"
+    ]
+   }
+  },
+  "42:20.1#2": {
+   "qid": "42:20.1#2",
+   "q": "מה הראיה השניה ל\"ויאמנו\"?",
+   "options": [
+    "יאמן נא דברך",
+    "ונאמן שמואל",
+    "לא תאמנו"
+   ],
+   "en": {
+    "q": "What is the second proof for 'veye'amnu'?",
+    "o": [
+     "ya'amen na devarkha",
+     "vene'eman Shmuel",
+     "lo ta'aminu"
+    ]
+   }
+  }
+ },
+ "kept": {}
+}

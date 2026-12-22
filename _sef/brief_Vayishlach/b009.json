@@ -1,0 +1,209 @@
+{
+ "good": {
+  "34:21.1#0": {
+   "qid": "34:21.1#0",
+   "q": "כיצד רש\"י מפרש \"שלמים\"?",
+   "options": [
+    "בשלום ובלב שלם",
+    "באמונתם ובדתם",
+    "מוכנים לשלם"
+   ],
+   "en": {
+    "q": "How does Rashi explain \"שלמים\"?",
+    "o": [
+     "In peace and wholeheartedly",
+     "In their faith",
+     "Ready to pay"
+    ]
+   }
+  },
+  "34:22.1#0": {
+   "qid": "34:22.1#0",
+   "q": "כיצד רש\"י מבאר \"בהמול\"?",
+   "options": [
+    "בהיות נמול",
+    "בזמן שימולו",
+    "על ידי מוהל"
+   ],
+   "en": {
+    "q": "How does Rashi explain \"בהמול\"?",
+    "o": [
+     "When being circumcised",
+     "When they circumcise",
+     "By a mohel"
+    ]
+   }
+  },
+  "34:23.1#0": {
+   "qid": "34:23.1#0",
+   "q": "מה פירוש \"נאותה להם\" לפי רש\"י?",
+   "options": [
+    "נסכים להם",
+    "נלחם בהם",
+    "נפייסם במתנות"
+   ],
+   "en": {
+    "q": "What does \"נאותה להם\" mean per Rashi?",
+    "o": [
+     "We will agree",
+     "We will fight them",
+     "We will appease with gifts"
+    ]
+   }
+  },
+  "34:25.2#0": {
+   "qid": "34:25.2#0",
+   "q": "מדוע נקראו שמעון ולוי \"אחי דינה\"?",
+   "options": [
+    "מסרו נפשם עליה",
+    "אחיה מאותה אם",
+    "דינה ביקשה מהם"
+   ],
+   "en": {
+    "q": "Why are Shimon and Levi called \"Dinah's brothers\"?",
+    "o": [
+     "Risked their lives for her",
+     "Same mother",
+     "Dinah asked them"
+    ]
+   }
+  },
+  "34:27.1#0": {
+   "qid": "34:27.1#0",
+   "q": "מה פירוש \"באו על החללים\"?",
+   "options": [
+    "לפשוט רכושם",
+    "לקבור אותם",
+    "להלחם בנותרים"
+   ],
+   "en": {
+    "q": "What does \"came upon the slain\" mean?",
+    "o": [
+     "To strip their goods",
+     "To bury them",
+     "To fight survivors"
+    ]
+   }
+  },
+  "34:29.1#0": {
+   "qid": "34:29.1#0",
+   "q": "מה פירוש \"חילם\" לפי רש\"י?",
+   "options": [
+    "ממונם",
+    "צבאם",
+    "כוחם"
+   ],
+   "en": {
+    "q": "What does \"חילם\" mean per Rashi?",
+    "o": [
+     "Their wealth",
+     "Their army",
+     "Their strength"
+    ]
+   }
+  },
+  "34:29.2#0": {
+   "qid": "34:29.2#0",
+   "q": "כיצד מוכיח רש\"י ש\"שבו\" היא לשון שביה?",
+   "options": [
+    "הטעם מלרע",
+    "הטעם מלעיל",
+    "מההקשר בלבד"
+   ],
+   "en": {
+    "q": "How does Rashi prove \"שבו\" means captivity?",
+    "o": [
+     "Stress is milra",
+     "Stress is mil'el",
+     "From context alone"
+    ]
+   }
+  },
+  "34:16.1#0": {
+   "qid": "34:16.1#0",
+   "q": "הנו\"ן הדגושה ב\"ונתנו\" במקום כמה נוני\"ן?",
+   "options": [
+    "שתיים",
+    "שלוש",
+    "אחת"
+   ],
+   "en": {
+    "q": "The dagesh nun in \"וְנָתַנּוּ\" replaces how many nuns?",
+    "o": [
+     "Two",
+     "Three",
+     "One"
+    ]
+   }
+  },
+  "34:21.2#0": {
+   "qid": "34:21.2#0",
+   "q": "\"רחבת ידים\" לפי רש\"י — כיד שהיא:",
+   "options": [
+    "ותרנית",
+    "גדולה",
+    "חזקה"
+   ],
+   "en": {
+    "q": "\"Broad of hands\" per Rashi — like a hand that is:",
+    "o": [
+     "Generous",
+     "Large",
+     "Strong"
+    ]
+   }
+  },
+  "34:25.1#0": {
+   "qid": "34:25.1#0",
+   "q": "\"שני בני יעקב\" — נהגו כמי שלא:",
+   "options": [
+    "נועצו בו",
+    "הכירוהו",
+    "ירשוהו"
+   ],
+   "en": {
+    "q": "\"Two sons of Jacob\" — acted as if they didn't:",
+    "o": [
+     "Consult him",
+     "Know him",
+     "Inherit him"
+    ]
+   }
+  },
+  "34:25.3#0": {
+   "qid": "34:25.3#0",
+   "q": "\"בטח\" — שכם כואבים; ובמדרש סמכו על:",
+   "options": [
+    "הזקן",
+    "אברהם",
+    "האחים"
+   ],
+   "en": {
+    "q": "\"Safely\" — Shechem in pain; midrash: relied on:",
+    "o": [
+     "The elder",
+     "Abraham",
+     "The brothers"
+    ]
+   }
+  },
+  "34:16.2#0": {
+   "qid": "34:16.2#0",
+   "q": "חמור ושכם הפכו לאנשי עירם את בחירת הבנות לטובת:",
+   "options": [
+    "אנשי שכם",
+    "בני יעקב",
+    "שני הצדדים"
+   ],
+   "en": {
+    "q": "Hamor and Shechem reversed the marriage terms to favor:",
+    "o": [
+     "Shechem's men",
+     "Jacob's sons",
+     "both sides"
+    ]
+   }
+  }
+ },
+ "kept": {}
+}

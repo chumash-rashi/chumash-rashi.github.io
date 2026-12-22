@@ -1,0 +1,209 @@
+{
+ "good": {
+  "12:1.1#0": {
+   "qid": "12:1.1#0",
+   "q": "\"לך לך\" - ההליכה היא לטובת מי?",
+   "options": [
+    "אברם",
+    "האנושות",
+    "הקב\"ה"
+   ],
+   "en": {
+    "q": "\"Lech Lecha\" – the journey benefits whom?",
+    "o": [
+     "Abram",
+     "humanity",
+     "God"
+    ]
+   }
+  },
+  "12:2.1#0": {
+   "qid": "12:2.1#0",
+   "q": "מה הדרך ממעטת לפי רש\"י?",
+   "options": [
+    "ילדים, ממון ושם",
+    "תורה, תפילה וצדקה",
+    "בריאות, שמחה וחכמה"
+   ],
+   "en": {
+    "q": "What does travel diminish according to Rashi?",
+    "o": [
+     "children, wealth, fame",
+     "Torah, prayer, charity",
+     "health, joy, wisdom"
+    ]
+   }
+  },
+  "12:2.2#0": {
+   "qid": "12:2.2#0",
+   "q": "\"ואברכך\" - באיזה תחום?",
+   "options": [
+    "ממון",
+    "בנים",
+    "בריאות"
+   ],
+   "en": {
+    "q": "\"Va'avarechecha\" – in what area?",
+    "o": [
+     "wealth",
+     "children",
+     "health"
+    ]
+   }
+  },
+  "12:2.3#0": {
+   "qid": "12:2.3#0",
+   "q": "\"והיה ברכה\" - למי נמסרו הברכות?",
+   "options": [
+    "לאברם",
+    "למלאכים",
+    "לנח"
+   ],
+   "en": {
+    "q": "\"Vehyeh bracha\" – to whom were blessings given?",
+    "o": [
+     "Abram",
+     "angels",
+     "Noah"
+    ]
+   }
+  },
+  "12:2.3#1": {
+   "qid": "12:2.3#1",
+   "q": "בד\"א, חותמים ברכה ראשונה בשם מי?",
+   "options": [
+    "אברהם",
+    "שלושת האבות",
+    "יעקב"
+   ],
+   "en": {
+    "q": "Per D.A., first blessing concludes with whom?",
+    "o": [
+     "Abraham",
+     "all three patriarchs",
+     "Jacob"
+    ]
+   }
+  },
+  "12:2.5#0": {
+   "qid": "12:2.5#0",
+   "q": "למה לא גילה ה' לאברם את הארץ מיד?",
+   "options": [
+    "לחבבה בעיניו",
+    "שלא יספר לאחרים",
+    "שלא יפחד מהדרך"
+   ],
+   "en": {
+    "q": "Why didn't God reveal the land to Abram immediately?",
+    "o": [
+     "to endear it",
+     "to keep it secret",
+     "to prevent fear"
+    ]
+   }
+  },
+  "12:3.1#0": {
+   "qid": "12:3.1#0",
+   "q": "\"ונברכו בך\" בפשט - מה יאמר אדם לבנו?",
+   "options": [
+    "תהא כאברהם",
+    "תהא כנח",
+    "תהא כאדם"
+   ],
+   "en": {
+    "q": "\"Nivrechu vecha\" plainly – what will one say to his son?",
+    "o": [
+     "be like Abraham",
+     "be like Noah",
+     "be like Adam"
+    ]
+   }
+  },
+  "12:5.1#0": {
+   "qid": "12:5.1#0",
+   "q": "\"הנפש אשר עשו\" במדרש - מה עשו?",
+   "options": [
+    "גיירו",
+    "הולידו",
+    "שחררו"
+   ],
+   "en": {
+    "q": "\"The souls they made\" per Midrash – what did they do?",
+    "o": [
+     "converted",
+     "bore",
+     "freed"
+    ]
+   }
+  },
+  "12:5.1#1": {
+   "qid": "12:5.1#1",
+   "q": "\"עשו\" בפשט הוא לשון מה?",
+   "options": [
+    "קנייה",
+    "לידה",
+    "גיור"
+   ],
+   "en": {
+    "q": "\"Made\" in the plain sense means what?",
+    "o": [
+     "acquisition",
+     "birth",
+     "conversion"
+    ]
+   }
+  },
+  "12:6.1#0": {
+   "qid": "12:6.1#0",
+   "q": "\"ויעבר אברם בארץ\" - מה עשה?",
+   "options": [
+    "נכנס לתוכה",
+    "יצא ממנה",
+    "עבר בגבולה"
+   ],
+   "en": {
+    "q": "\"Avram passed through the land\" – meaning?",
+    "o": [
+     "entered it",
+     "exited it",
+     "passed its border"
+    ]
+   }
+  },
+  "12:2.4#0": {
+   "qid": "12:2.4#0",
+   "q": "מדוע קשה הציווי \"מארצך\" לרש\"י?",
+   "options": [
+    "כבר יצא",
+    "לא נקראה",
+    "לא נצטווה"
+   ],
+   "en": {
+    "q": "Why is the command 'from your land' difficult for Rashi?",
+    "o": [
+     "Already left",
+     "Not named",
+     "Not commanded"
+    ]
+   }
+  },
+  "12:6.2#0": {
+   "qid": "12:6.2#0",
+   "q": "למה הלך אברם \"עד מקום שכם\"?",
+   "options": [
+    "להתפלל",
+    "לקנות",
+    "לרעות"
+   ],
+   "en": {
+    "q": "Why did Abram go 'to the place of Shechem'?",
+    "o": [
+     "To pray",
+     "To buy",
+     "To graze"
+    ]
+   }
+  }
+ },
+ "kept": {}
+}

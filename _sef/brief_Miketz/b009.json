@@ -1,0 +1,209 @@
+{
+ "good": {
+  "41:44.1#1": {
+   "qid": "41:44.1#1",
+   "q": "מה פירוש \"בלעדיך\" לפי רש\"י?",
+   "options": [
+    "שלא ברשותך",
+    "בלי עזרתך",
+    "חוץ מלפניך"
+   ],
+   "en": {
+    "q": "What does 'without you' mean per Rashi?",
+    "o": [
+     "Without your permission",
+     "Without your help",
+     "Except before you"
+    ]
+   }
+  },
+  "41:44.1#2": {
+   "qid": "41:44.1#2",
+   "q": "בד\"א, \"אני פרעה\" דוגמת מה?",
+   "options": [
+    "רק הכסא",
+    "רק הארץ",
+    "רק השם"
+   ],
+   "en": {
+    "q": "In the alternate reading, 'I am Pharaoh' parallels what?",
+    "o": [
+     "Only the throne",
+     "Only the land",
+     "Only the name"
+    ]
+   }
+  },
+  "41:44.2#0": {
+   "qid": "41:44.2#0",
+   "q": "\"את ידו ואת רגלו\" מתפרש כיצד?",
+   "options": [
+    "כתרגומו",
+    "כמדרשו",
+    "כפשוטו"
+   ],
+   "en": {
+    "q": "How is 'his hand and foot' interpreted?",
+    "o": [
+     "Per Targum",
+     "Per Midrash",
+     "Per plain meaning"
+    ]
+   }
+  },
+  "41:45.1#0": {
+   "qid": "41:45.1#0",
+   "q": "\"צפנת פענח\" פירושו לפי רש\"י?",
+   "options": [
+    "מפרש הצפונות",
+    "שומר המזון",
+    "יועץ המלך"
+   ],
+   "en": {
+    "q": "What does 'Tzafenat Paneach' mean per Rashi?",
+    "o": [
+     "Revealer of secrets",
+     "Guardian of food",
+     "Royal advisor"
+    ]
+   }
+  },
+  "41:45.1#1": {
+   "qid": "41:45.1#1",
+   "q": "מה מציין רש\"י על המילה \"פענח\"?",
+   "options": [
+    "אין דמיון במקרא",
+    "מופיעה בדניאל",
+    "שורשה ארמי"
+   ],
+   "en": {
+    "q": "What does Rashi note about the word 'paneach'?",
+    "o": [
+     "No parallel in Scripture",
+     "Appears in Daniel",
+     "Aramaic root"
+    ]
+   }
+  },
+  "41:45.2#0": {
+   "qid": "41:45.2#0",
+   "q": "מדוע נקרא פוטיפר \"פוטיפרע\"?",
+   "options": [
+    "שנסתרס",
+    "שעלה לגדולה",
+    "ששינה דתו"
+   ],
+   "en": {
+    "q": "Why was Potiphar called 'Potiphera'?",
+    "o": [
+     "He was castrated",
+     "He was promoted",
+     "He changed religion"
+    ]
+   }
+  },
+  "41:45.2#1": {
+   "qid": "41:45.2#1",
+   "q": "כיצד נסתרס פוטיפר לפי רש\"י?",
+   "options": [
+    "מאליו",
+    "בידי מלאך",
+    "בידי אדם"
+   ],
+   "en": {
+    "q": "How was Potiphar castrated per Rashi?",
+    "o": [
+     "By itself",
+     "By an angel",
+     "By a person"
+    ]
+   }
+  },
+  "41:45.2#2": {
+   "qid": "41:45.2#2",
+   "q": "פוטיפר חמד את יוסף למה?",
+   "options": [
+    "משכב זכר",
+    "עבודת בית",
+    "ייעוץ מלכותי"
+   ],
+   "en": {
+    "q": "Potiphar desired Joseph for what?",
+    "o": [
+     "Male intercourse",
+     "Household service",
+     "Royal counsel"
+    ]
+   }
+  },
+  "41:45.2#3": {
+   "qid": "41:45.2#3",
+   "q": "מקור דברי רש\"י על פוטיפרע?",
+   "options": [
+    "סוטה י\"ג",
+    "סוטה ל\"ו",
+    "בראשית רבה"
+   ],
+   "en": {
+    "q": "Source of Rashi's statement on Potiphera?",
+    "o": [
+     "Sotah 13",
+     "Sotah 36",
+     "Bereishit Rabbah"
+    ]
+   }
+  },
+  "41:47.1#0": {
+   "qid": "41:47.1#0",
+   "q": "\"ותעש הארץ\" נעקרת מלשון עשייה?",
+   "options": [
+    "לא",
+    "כן",
+    "לא ברור"
+   ],
+   "en": {
+    "q": "Does 'the land produced' lose its sense of 'making'?",
+    "o": [
+     "No",
+     "Yes",
+     "Unclear"
+    ]
+   }
+  },
+  "41:47.2#0": {
+   "qid": "41:47.2#0",
+   "q": "מה פירוש \"לקמצים\" לפי רש\"י?",
+   "options": [
+    "קמץ על קמץ",
+    "מעט מעט",
+    "ערימה גדולה"
+   ],
+   "en": {
+    "q": "What does 'likmutzim' mean per Rashi?",
+    "o": [
+     "Handful upon handful",
+     "Little by little",
+     "A large heap"
+    ]
+   }
+  },
+  "41:48.1#0": {
+   "qid": "41:48.1#0",
+   "q": "מדוע נתנו עפר המקום בתבואה?",
+   "options": [
+    "למנוע ריקבון",
+    "לסמן מקורה",
+    "להוסיף משקל"
+   ],
+   "en": {
+    "q": "Why was local soil placed in the grain?",
+    "o": [
+     "Prevent rotting",
+     "Mark its origin",
+     "Add weight"
+    ]
+   }
+  }
+ },
+ "kept": {}
+}

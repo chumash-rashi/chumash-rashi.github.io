@@ -1,0 +1,209 @@
+{
+ "good": {
+  "15:17.2#0": {
+   "qid": "15:17.2#0",
+   "q": "מה פירוש \"השמש באה\"?",
+   "options": [
+    "שקעה",
+    "זרחה",
+    "נעלמה"
+   ],
+   "en": {
+    "q": "What does \"the sun came\" mean?",
+    "o": [
+     "Set",
+     "Rose",
+     "Disappeared"
+    ]
+   }
+  },
+  "15:17.3#0": {
+   "qid": "15:17.3#0",
+   "q": "מה פירוש \"ועלטה היה\"?",
+   "options": [
+    "חשכה",
+    "ערפל",
+    "סערה"
+   ],
+   "en": {
+    "q": "What does \"and it was dark\" mean?",
+    "o": [
+     "Darkness",
+     "Fog",
+     "Storm"
+    ]
+   }
+  },
+  "15:17.4#0": {
+   "qid": "15:17.4#0",
+   "q": "\"תנור עשן\" רמז שהמלכויות ייפלו לאן?",
+   "options": [
+    "גיהנם",
+    "מדבר",
+    "ים"
+   ],
+   "en": {
+    "q": "\"Smoking furnace\" hinted nations will fall where?",
+    "o": [
+     "Gehenna",
+     "Desert",
+     "Sea"
+    ]
+   }
+  },
+  "15:17.5#0": {
+   "qid": "15:17.5#0",
+   "q": "טעם למעלה ב\"באה\" מלמד שהשמש כבר:",
+   "options": [
+    "שקעה",
+    "שוקעת",
+    "עומדת לשקוע"
+   ],
+   "en": {
+    "q": "Upper stress on \"ba'ah\" teaches the sun already:",
+    "o": [
+     "Set",
+     "Was setting",
+     "Was about to set"
+    ]
+   }
+  },
+  "15:17.5#1": {
+   "qid": "15:17.5#1",
+   "q": "טעם למעלה במילה כמו \"באה\" מורה על לשון:",
+   "options": [
+    "עבר",
+    "הווה",
+    "עתיד"
+   ],
+   "en": {
+    "q": "Upper stress on words like \"ba'ah\" indicates which tense?",
+    "o": [
+     "Past",
+     "Present",
+     "Future"
+    ]
+   }
+  },
+  "15:18.2#0": {
+   "qid": "15:18.2#0",
+   "q": "מדוע פרת נקרא \"הנהר הגדול\"?",
+   "options": [
+    "דבוק לארץ ישראל",
+    "הרחב בנהרות עדן",
+    "הראשון מנהרות עדן"
+   ],
+   "en": {
+    "q": "Why is the Euphrates called \"the great river\"?",
+    "o": [
+     "Attached to Israel",
+     "Widest of Eden's rivers",
+     "First of Eden's rivers"
+    ]
+   }
+  },
+  "15:19.1#0": {
+   "qid": "15:19.1#0",
+   "q": "קיני קנזי וקדמוני הם לפי רש\"י:",
+   "options": [
+    "אדום מואב ועמון",
+    "חתי פרזי וחוי",
+    "מצרים אשור ובבל"
+   ],
+   "en": {
+    "q": "Kenite, Kenizzite, Kadmonite are according to Rashi:",
+    "o": [
+     "Edom Moab Ammon",
+     "Hittite Perizzite Hivite",
+     "Egypt Assyria Babylon"
+    ]
+   }
+  },
+  "15:20.1#0": {
+   "qid": "15:20.1#0",
+   "q": "ארץ \"הרפאים\" היא ארץ מי?",
+   "options": [
+    "עוג",
+    "סיחון",
+    "אבימלך"
+   ],
+   "en": {
+    "q": "Whose land is the land of \"Rephaim\"?",
+    "o": [
+     "Og",
+     "Sihon",
+     "Abimelech"
+    ]
+   }
+  },
+  "16:1.1#0": {
+   "qid": "16:1.1#0",
+   "q": "לפי רש\"י, הגר הייתה בתו של מי?",
+   "options": [
+    "פרעה",
+    "אברם",
+    "לוט"
+   ],
+   "en": {
+    "q": "According to Rashi, Hagar was whose daughter?",
+    "o": [
+     "Pharaoh",
+     "Abram",
+     "Lot"
+    ]
+   }
+  },
+  "16:2.1#0": {
+   "qid": "16:2.1#0",
+   "q": "\"אבנה\" מלמד שמי שאין לו בנים הוא:",
+   "options": [
+    "הרוס",
+    "עני",
+    "גולה"
+   ],
+   "en": {
+    "q": "\"I will be built\" teaches one without children is:",
+    "o": [
+     "Demolished",
+     "Poor",
+     "Exiled"
+    ]
+   }
+  },
+  "16:2.2#0": {
+   "qid": "16:2.2#0",
+   "q": "במה קיוותה שרה להיבנות?",
+   "options": [
+    "בזכות הכנסת צרתה",
+    "בזכות תפילתה",
+    "בזכות צדקתה"
+   ],
+   "en": {
+    "q": "Through what merit did Sarah hope to be built?",
+    "o": [
+     "Bringing in her rival",
+     "Her prayer",
+     "Her charity"
+    ]
+   }
+  },
+  "15:18.1#0": {
+   "qid": "15:18.1#0",
+   "q": "מדוע \"נתתי\" בלשון עבר?",
+   "options": [
+    "כנעשתה",
+    "ניתנה כבר",
+    "לשון בקשה"
+   ],
+   "en": {
+    "q": "Why is \"I gave\" in past tense?",
+    "o": [
+     "As done",
+     "Already given",
+     "Request form"
+    ]
+   }
+  }
+ },
+ "kept": {}
+}

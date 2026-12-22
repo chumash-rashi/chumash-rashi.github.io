@@ -1,0 +1,209 @@
+{
+ "good": {
+  "44:7.1#2": {
+   "qid": "44:7.1#2",
+   "q": "מהו תרגום \"חלילה\" לפי רש\"י?",
+   "options": [
+    "חס לעבדיך",
+    "חלין לעבדיך",
+    "לא יהא כן"
+   ],
+   "en": {
+    "q": "What is the Targum of 'chalila' per Rashi?",
+    "o": [
+     "chas",
+     "chalin",
+     "not so"
+    ]
+   }
+  },
+  "44:8.1#0": {
+   "qid": "44:8.1#0",
+   "q": "\"הן כסף\" היא דוגמה לאיזה דבר?",
+   "options": [
+    "קל וחומר",
+    "תפילה",
+    "הבטחה"
+   ],
+   "en": {
+    "q": "'The money we found' exemplifies what?",
+    "o": [
+     "kal vachomer",
+     "prayer",
+     "promise"
+    ]
+   }
+  },
+  "44:8.1#1": {
+   "qid": "44:8.1#1",
+   "q": "היכן מנויים עשרת הקל וחומר?",
+   "options": [
+    "בראשית רבה",
+    "סנהדרין",
+    "ספרי"
+   ],
+   "en": {
+    "q": "Where are the ten kal vachomer listed?",
+    "o": [
+     "Bereishit Rabba",
+     "Sanhedrin",
+     "Sifrei"
+    ]
+   }
+  },
+  "44:10.1#0": {
+   "qid": "44:10.1#0",
+   "q": "מהו הדין שמנהל בית יוסף ויתר עליו?",
+   "options": [
+    "כולם נתפסים",
+    "הגנב נהרג",
+    "משלמים כפל"
+   ],
+   "en": {
+    "q": "What law did Yosef's steward waive?",
+    "o": [
+     "all seized",
+     "thief killed",
+     "double payment"
+    ]
+   }
+  },
+  "44:10.1#1": {
+   "qid": "44:10.1#1",
+   "q": "כיצד נהג מנהל בית יוסף עם האחים?",
+   "options": [
+    "לפנים משורת הדין",
+    "מידת הרחמים",
+    "דרך ארץ מצרים"
+   ],
+   "en": {
+    "q": "How did Yosef's steward treat the brothers?",
+    "o": [
+     "beyond the law",
+     "attribute of mercy",
+     "Egyptian custom"
+    ]
+   }
+  },
+  "44:10.1#2": {
+   "qid": "44:10.1#2",
+   "q": "מה פירוש \"גם עתה כדבריכם כן הוא\"?",
+   "options": [
+    "שכולם חייבים",
+    "שמסכים לתנאם",
+    "שמאמין להם"
+   ],
+   "en": {
+    "q": "What does 'also now as you say' mean?",
+    "o": [
+     "all are liable",
+     "agrees to terms",
+     "believes them"
+    ]
+   }
+  },
+  "44:12.1#0": {
+   "qid": "44:12.1#0",
+   "q": "מדוע החל לחפש מהגדול?",
+   "options": [
+    "שלא ירגישו שיודע",
+    "לכבוד הבכור",
+    "להפחיד את כולם"
+   ],
+   "en": {
+    "q": "Why did he start searching from the eldest?",
+    "o": [
+     "hide his knowledge",
+     "honor the firstborn",
+     "frighten everyone"
+    ]
+   }
+  },
+  "44:13.1#0": {
+   "qid": "44:13.1#0",
+   "q": "מה מלמדת \"איש\" על האחים?",
+   "options": [
+    "בעלי כוח",
+    "דאגו לעצמם",
+    "חילקו בשווה"
+   ],
+   "en": {
+    "q": "What does 'each man' teach about the brothers?",
+    "o": [
+     "physically strong",
+     "self-concerned",
+     "shared equally"
+    ]
+   }
+  },
+  "44:13.1#1": {
+   "qid": "44:13.1#1",
+   "q": "באיזה ביטוי רש\"י מתאר כוח האחים?",
+   "options": [
+    "בעלי זרוע",
+    "בעלי כוח",
+    "גיבורי חיל"
+   ],
+   "en": {
+    "q": "How does Rashi describe the brothers' strength?",
+    "o": [
+     "baalei zeroa",
+     "baalei koach",
+     "gibborei chayil"
+    ]
+   }
+  },
+  "44:13.1#2": {
+   "qid": "44:13.1#2",
+   "q": "מה לא הוצרכו האחים לעשות זה לזה?",
+   "options": [
+    "לסייע לטעון",
+    "לסייע לפרוק",
+    "לסייע לקרוע"
+   ],
+   "en": {
+    "q": "What didn't the brothers need to help each other do?",
+    "o": [
+     "load",
+     "unload",
+     "tear"
+    ]
+   }
+  },
+  "44:13.2#0": {
+   "qid": "44:13.2#0",
+   "q": "מדוע נקראת מצרים סתם \"העירה\"?",
+   "options": [
+    "נחשבה כעיר קטנה",
+    "להמעיט בחשיבותה",
+    "לא הכירו גודלה"
+   ],
+   "en": {
+    "q": "Why is Egypt called merely 'the city'?",
+    "o": [
+     "seemed small to them",
+     "to diminish it",
+     "didn't know its size"
+    ]
+   }
+  },
+  "44:13.2#1": {
+   "qid": "44:13.2#1",
+   "q": "לכמה בני אדם דימו האחים את מצרים?",
+   "options": [
+    "עשרה",
+    "מאה",
+    "אלף"
+   ],
+   "en": {
+    "q": "To how many people did the brothers liken Egypt?",
+    "o": [
+     "ten",
+     "hundred",
+     "thousand"
+    ]
+   }
+  }
+ },
+ "kept": {}
+}

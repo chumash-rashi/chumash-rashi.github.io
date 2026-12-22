@@ -1,0 +1,209 @@
+{
+ "good": {
+  "43:33.1#2": {
+   "qid": "43:33.1#2",
+   "q": "לפי מה קיבץ יוסף את האחים בגביע?",
+   "options": [
+    "אם משותפת",
+    "גיל",
+    "גובה"
+   ],
+   "en": {
+    "q": "How did Joseph group the brothers using the goblet?",
+    "o": [
+     "Shared mother",
+     "Age",
+     "Height"
+    ]
+   }
+  },
+  "43:33.1#3": {
+   "qid": "43:33.1#3",
+   "q": "מה עשה יוסף אחרי הושבת בני לאה?",
+   "options": [
+    "כן לכולם",
+    "שחררם לבחור",
+    "עצר"
+   ],
+   "en": {
+    "q": "What did Joseph do after seating Leah's sons?",
+    "o": [
+     "Same for all",
+     "Let them choose",
+     "Stopped"
+    ]
+   }
+  },
+  "43:33.1#4": {
+   "qid": "43:33.1#4",
+   "q": "אילו אחים נקראו בשם בגביע?",
+   "options": [
+    "בני לאה",
+    "בני בלהה",
+    "בני זלפה"
+   ],
+   "en": {
+    "q": "Which brothers were called by name via the goblet?",
+    "o": [
+     "Leah's sons",
+     "Bilhah's sons",
+     "Zilpah's sons"
+    ]
+   }
+  },
+  "43:33.1#5": {
+   "qid": "43:33.1#5",
+   "q": "מה אמר יוסף כשהושיבם?",
+   "options": [
+    "סדר תולדותיכם",
+    "סדר גדולתכם",
+    "סדר שמותיכם"
+   ],
+   "en": {
+    "q": "What did Joseph say when seating them?",
+    "o": [
+     "Birth order",
+     "Rank order",
+     "Name order"
+    ]
+   }
+  },
+  "43:34.1#0": {
+   "qid": "43:34.1#0",
+   "q": "מהי \"משאת\" לפי רש״י?",
+   "options": [
+    "מנות",
+    "ברכות",
+    "מטבעות"
+   ],
+   "en": {
+    "q": "What does \"masot\" mean per Rashi?",
+    "o": [
+     "Portions",
+     "Blessings",
+     "Coins"
+    ]
+   }
+  },
+  "43:34.3#0": {
+   "qid": "43:34.3#0",
+   "q": "מתי הפסיקו האחים לשתות יין?",
+   "options": [
+    "מיום המכירה",
+    "מיום ירידתם למצרים",
+    "מיום מות רחל"
+   ],
+   "en": {
+    "q": "When did the brothers stop drinking wine?",
+    "o": [
+     "From the sale",
+     "From descent to Egypt",
+     "From Rachel's death"
+    ]
+   }
+  },
+  "43:34.3#1": {
+   "qid": "43:34.3#1",
+   "q": "מלבד האחים, מי נמנע מיין מיום המכירה?",
+   "options": [
+    "יוסף",
+    "יעקב",
+    "בנימין"
+   ],
+   "en": {
+    "q": "Besides the brothers, who abstained from wine since the sale?",
+    "o": [
+     "Joseph",
+     "Jacob",
+     "Benjamin"
+    ]
+   }
+  },
+  "43:34.3#2": {
+   "qid": "43:34.3#2",
+   "q": "מקור רש״י לאי-שתיית היין מאז המכירה?",
+   "options": [
+    "בראשית רבה",
+    "מגילה",
+    "פרקי דרבי אליעזר"
+   ],
+   "en": {
+    "q": "Rashi's source for abstaining from wine since the sale?",
+    "o": [
+     "Bereishit Rabbah",
+     "Megillah",
+     "Pirkei DeRabbi Eliezer"
+    ]
+   }
+  },
+  "44:2.1#0": {
+   "qid": "44:2.1#0",
+   "q": "מהו \"גביע\" לפי רש״י?",
+   "options": [
+    "כוס ארוך",
+    "קערה עמוקה",
+    "צלחת רחבה"
+   ],
+   "en": {
+    "q": "What is a \"gavia\" per Rashi?",
+    "o": [
+     "Tall cup",
+     "Deep bowl",
+     "Wide plate"
+    ]
+   }
+  },
+  "44:7.1#0": {
+   "qid": "44:7.1#0",
+   "q": "שני פירושי רש״י ל\"חלילה\"?",
+   "options": [
+    "גנאי וחס",
+    "שבועה ותפילה",
+    "מחילה וכעס"
+   ],
+   "en": {
+    "q": "Rashi's two meanings of \"chalilah\"?",
+    "o": [
+     "Disgrace and God-forbid",
+     "Oath and prayer",
+     "Forgiveness and anger"
+    ]
+   }
+  },
+  "43:34.2#0": {
+   "qid": "43:34.2#0",
+   "q": "ממי קיבל בנימין את חמש המנות?",
+   "options": [
+    "יוסף ומשפחתו",
+    "פרעה ושריו",
+    "כל האחים"
+   ],
+   "en": {
+    "q": "From whom did Binyamin receive the five portions?",
+    "o": [
+     "Yosef and family",
+     "Pharaoh and ministers",
+     "All brothers"
+    ]
+   }
+  },
+  "44:7.1#1": {
+   "qid": "44:7.1#1",
+   "q": "מהיכן סיוע ש\"חלילה\" היינו \"חס\"?",
+   "options": [
+    "התלמוד",
+    "המשנה",
+    "המכילתא"
+   ],
+   "en": {
+    "q": "What source supports 'chalila' meaning 'chas'?",
+    "o": [
+     "Talmud",
+     "Mishnah",
+     "Mechilta"
+    ]
+   }
+  }
+ },
+ "kept": {}
+}

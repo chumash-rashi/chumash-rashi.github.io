@@ -1,0 +1,209 @@
+{
+ "good": {
+  "25:22.1#0": {
+   "qid": "25:22.1#0",
+   "q": "מדוע המקרא \"ויתרוצצו\" אומר דרשני?",
+   "options": [
+    "סתם הרציצה",
+    "סתם המתחיל",
+    "סתם המשך"
+   ],
+   "en": {
+    "q": "Why does the verse 'they struggled' demand interpretation?",
+    "o": [
+     "Unclear struggle",
+     "Unclear initiator",
+     "Unclear duration"
+    ]
+   }
+  },
+  "25:22.1#1": {
+   "qid": "25:22.1#1",
+   "q": "מי מפרכס לצאת ליד בית מדרש שם ועבר?",
+   "options": [
+    "יעקב",
+    "עשו",
+    "שניהם"
+   ],
+   "en": {
+    "q": "Who struggles to emerge near Shem and Ever's study hall?",
+    "o": [
+     "Jacob",
+     "Esau",
+     "Both"
+    ]
+   }
+  },
+  "25:22.2#0": {
+   "qid": "25:22.2#0",
+   "q": "\"אם כן\" מוסב על צער מה?",
+   "options": [
+    "העיבור",
+    "הלידה",
+    "הגלות"
+   ],
+   "en": {
+    "q": "'If so' refers to the pain of what?",
+    "o": [
+     "Pregnancy",
+     "Birth",
+     "Exile"
+    ]
+   }
+  },
+  "25:22.3#0": {
+   "qid": "25:22.3#0",
+   "q": "\"למה זה אנכי\" – מתאווה ומתפללת על מה?",
+   "options": [
+    "הריון",
+    "תאומים",
+    "בנים"
+   ],
+   "en": {
+    "q": "'Why am I' – yearning and praying for what?",
+    "o": [
+     "Pregnancy",
+     "Twins",
+     "Sons"
+    ]
+   }
+  },
+  "25:22.4#0": {
+   "qid": "25:22.4#0",
+   "q": "\"ותלך לדרוש\" – לבית מדרשו של מי?",
+   "options": [
+    "שם",
+    "אברהם",
+    "עבר"
+   ],
+   "en": {
+    "q": "'She went to inquire' – to whose study hall?",
+    "o": [
+     "Shem",
+     "Abraham",
+     "Ever"
+    ]
+   }
+  },
+  "25:22.5#0": {
+   "qid": "25:22.5#0",
+   "q": "מה ביקשה רבקה לדעת כש\"דרשה את ה׳\"?",
+   "options": [
+    "סופה",
+    "מין הוולד",
+    "רפואה"
+   ],
+   "en": {
+    "q": "What did Rebecca seek to know when inquiring of God?",
+    "o": [
+     "Her fate",
+     "Baby's gender",
+     "A remedy"
+    ]
+   }
+  },
+  "25:23.1#0": {
+   "qid": "25:23.1#0",
+   "q": "דברי ה׳ נאמרו לרבקה על ידי מי?",
+   "options": [
+    "שם",
+    "מלאך",
+    "אברהם"
+   ],
+   "en": {
+    "q": "God's words were told to Rebecca through whom?",
+    "o": [
+     "Shem",
+     "An angel",
+     "Abraham"
+    ]
+   }
+  },
+  "25:23.2#0": {
+   "qid": "25:23.2#0",
+   "q": "\"גיים\" רומז לאנטונינוס ולמי?",
+   "options": [
+    "רבי",
+    "משה",
+    "דוד"
+   ],
+   "en": {
+    "q": "'Gayim' alludes to Antoninus and whom?",
+    "o": [
+     "Rabbi",
+     "Moses",
+     "David"
+    ]
+   }
+  },
+  "25:23.3#0": {
+   "qid": "25:23.3#0",
+   "q": "מה פירוש \"לאמים\" לפי רש״י?",
+   "options": [
+    "מלכויות",
+    "שבטים",
+    "לשונות"
+   ],
+   "en": {
+    "q": "What does 'le'umim' mean according to Rashi?",
+    "o": [
+     "Kingdoms",
+     "Tribes",
+     "Languages"
+    ]
+   }
+  },
+  "25:23.4#0": {
+   "qid": "25:23.4#0",
+   "q": "\"ממעיך יפרדו\" – מתי נפרדו לרשע ולתום?",
+   "options": [
+    "מהרחם",
+    "מהבגרות",
+    "מהלידה"
+   ],
+   "en": {
+    "q": "'From your womb they shall separate' – when?",
+    "o": [
+     "From the womb",
+     "From adulthood",
+     "From birth"
+    ]
+   }
+  },
+  "25:23.5#0": {
+   "qid": "25:23.5#0",
+   "q": "\"ולאם מלאם יאמץ\" – כשזה קם זה מה?",
+   "options": [
+    "נופל",
+    "עולה",
+    "נשאר"
+   ],
+   "en": {
+    "q": "'One nation shall overpower the other' – when one rises the other?",
+    "o": [
+     "Falls",
+     "Rises",
+     "Remains"
+    ]
+   }
+  },
+  "25:24.1#0": {
+   "qid": "25:24.1#0",
+   "q": "מדוע אצל תמר לא נאמר \"וימלאו ימיה\"?",
+   "options": [
+    "ילדה לשבעה",
+    "ילדה בצער",
+    "ילדה יחידה"
+   ],
+   "en": {
+    "q": "Why isn't 'her days were fulfilled' said about Tamar?",
+    "o": [
+     "Born at seven months",
+     "Born in pain",
+     "Born single"
+    ]
+   }
+  }
+ },
+ "kept": {}
+}

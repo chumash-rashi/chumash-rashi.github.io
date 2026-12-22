@@ -1,0 +1,209 @@
+{
+ "good": {
+  "42:24.3#2": {
+   "qid": "42:24.3#2",
+   "q": "למי אמר שמעון \"הנה בעל החלומות הלזה בא\"?",
+   "options": [
+    "לוי",
+    "ראובן",
+    "יהודה"
+   ],
+   "en": {
+    "q": "To whom did Shimon say \"here comes the dreamer\"?",
+    "o": [
+     "Levi",
+     "Reuben",
+     "Judah"
+    ]
+   }
+  },
+  "42:24.3#3": {
+   "qid": "42:24.3#3",
+   "q": "מקור ששמעון השליך יוסף לבור?",
+   "options": [
+    "בראשית רבה",
+    "תנחומא",
+    "פרקי דרבי אליעזר"
+   ],
+   "en": {
+    "q": "Source that Shimon threw Joseph into the pit?",
+    "o": [
+     "Bereishit Rabbah",
+     "Tanchuma",
+     "Pirkei D'Rabbi Eliezer"
+    ]
+   }
+  },
+  "42:24.3#4": {
+   "qid": "42:24.3#4",
+   "q": "ממי רצה יוסף להפריד את שמעון?",
+   "options": [
+    "לוי",
+    "ראובן",
+    "יהודה"
+   ],
+   "en": {
+    "q": "From whom did Joseph want to separate Shimon?",
+    "o": [
+     "Levi",
+     "Reuben",
+     "Judah"
+    ]
+   }
+  },
+  "42:24.4#0": {
+   "qid": "42:24.4#0",
+   "q": "כשהאחים יצאו, יוסף ___ שמעון.",
+   "options": [
+    "שחררו",
+    "הכהו",
+    "כלאו"
+   ],
+   "en": {
+    "q": "When the brothers left, Joseph ___ Shimon.",
+    "o": [
+     "Released him",
+     "Hit him",
+     "Imprisoned him"
+    ]
+   }
+  },
+  "42:24.4#1": {
+   "qid": "42:24.4#1",
+   "q": "\"ויאסר אתו\" היה רק...?",
+   "options": [
+    "לעיניהם",
+    "ביום",
+    "ברגליו"
+   ],
+   "en": {
+    "q": "\"And he bound him\" was only...?",
+    "o": [
+     "Before them",
+     "By day",
+     "On his feet"
+    ]
+   }
+  },
+  "42:24.4#2": {
+   "qid": "42:24.4#2",
+   "q": "מקור שיוסף האכילו והשקהו?",
+   "options": [
+    "בראשית רבה",
+    "תנחומא",
+    "מדרש אגדה"
+   ],
+   "en": {
+    "q": "Source that Joseph fed and gave him drink?",
+    "o": [
+     "Bereishit Rabbah",
+     "Tanchuma",
+     "Midrash Aggadah"
+    ]
+   }
+  },
+  "42:27.1#0": {
+   "qid": "42:27.1#0",
+   "q": "\"האחד\" הוא לוי כי בלי שמעון נשאר...?",
+   "options": [
+    "יחיד",
+    "ראשון",
+    "אחרון"
+   ],
+   "en": {
+    "q": "\"The one\" is Levi because without Shimon he remained...?",
+    "o": [
+     "Alone",
+     "First",
+     "Last"
+    ]
+   }
+  },
+  "42:27.2#0": {
+   "qid": "42:27.2#0",
+   "q": "מהו \"מלון\" לפי רש\"י?",
+   "options": [
+    "מקום לינה",
+    "בית מסחר",
+    "בית מלאכה"
+   ],
+   "en": {
+    "q": "What is \"malon\" according to Rashi?",
+    "o": [
+     "Lodging place",
+     "Trading house",
+     "Workshop"
+    ]
+   }
+  },
+  "42:27.3#0": {
+   "qid": "42:27.3#0",
+   "q": "מהי \"אמתחת\" לפי רש\"י?",
+   "options": [
+    "שק",
+    "ארנק",
+    "כד"
+   ],
+   "en": {
+    "q": "What is \"amtachat\" according to Rashi?",
+    "o": [
+     "Sack",
+     "Wallet",
+     "Jug"
+    ]
+   }
+  },
+  "42:28.1#0": {
+   "qid": "42:28.1#0",
+   "q": "\"וגם\" מלמד שהכסף היה עם...?",
+   "options": [
+    "התבואה",
+    "הבגדים",
+    "הכלים"
+   ],
+   "en": {
+    "q": "\"Also\" teaches the money was with the...?",
+    "o": [
+     "Grain",
+     "Clothes",
+     "Vessels"
+    ]
+   }
+  },
+  "42:28.2#0": {
+   "qid": "42:28.2#0",
+   "q": "לפי האחים, הכסף הושב כ...?",
+   "options": [
+    "עלילה",
+    "מתנה",
+    "טעות"
+   ],
+   "en": {
+    "q": "According to the brothers, the money was returned as...?",
+    "o": [
+     "Pretext",
+     "Gift",
+     "Mistake"
+    ]
+   }
+  },
+  "42:34.1#0": {
+   "qid": "42:34.1#0",
+   "q": "מהי \"תסחרו\" לפי רש\"י?",
+   "options": [
+    "תסובבו",
+    "תמכרו",
+    "תחרשו"
+   ],
+   "en": {
+    "q": "What does \"tischaru\" mean per Rashi?",
+    "o": [
+     "Travel around",
+     "Sell",
+     "Plow"
+    ]
+   }
+  }
+ },
+ "kept": {}
+}

@@ -1,0 +1,209 @@
+{
+ "good": {
+  "12:13.1#0": {
+   "qid": "12:13.1#0",
+   "q": "מה קיווה אברם לקבל בעבור שרי?",
+   "options": [
+    "מתנות",
+    "כבוד",
+    "קרקע"
+   ],
+   "en": {
+    "q": "What did Abram hope to receive for Sarai?",
+    "o": [
+     "Gifts",
+     "Honor",
+     "Land"
+    ]
+   }
+  },
+  "12:14.1#0": {
+   "qid": "12:14.1#0",
+   "q": "מה קשה בלשון \"כבוא אברם\" ולא \"כבואם\"?",
+   "options": [
+    "שרי באה עמו",
+    "הזמן לא ברור",
+    "נאמר כבר קודם"
+   ],
+   "en": {
+    "q": "Why say 'when Abram came' not 'when they came'?",
+    "o": [
+     "Sarai came too",
+     "Timing unclear",
+     "Already stated before"
+    ]
+   }
+  },
+  "12:15.1#0": {
+   "qid": "12:15.1#0",
+   "q": "למי אמרו ששרי ראויה כש\"הללו אותה\"?",
+   "options": [
+    "למלך",
+    "לאברם",
+    "לשריה"
+   ],
+   "en": {
+    "q": "For whom did they say Sarai was fitting?",
+    "o": [
+     "The king",
+     "Abram",
+     "Her officers"
+    ]
+   }
+  },
+  "12:16.1#0": {
+   "qid": "12:16.1#0",
+   "q": "מי היטיב לאברם בעבור שרי?",
+   "options": [
+    "פרעה",
+    "שריו",
+    "המצרים"
+   ],
+   "en": {
+    "q": "Who benefited Abram for Sarai's sake?",
+    "o": [
+     "Pharaoh",
+     "His ministers",
+     "The Egyptians"
+    ]
+   }
+  },
+  "12:17.1#0": {
+   "qid": "12:17.1#0",
+   "q": "באיזה נגע לקה פרעה?",
+   "options": [
+    "ראתן",
+    "צרעת",
+    "דבר"
+   ],
+   "en": {
+    "q": "What affliction struck Pharaoh?",
+    "o": [
+     "Raatan",
+     "Leprosy",
+     "Pestilence"
+    ]
+   }
+  },
+  "12:17.2#0": {
+   "qid": "12:17.2#0",
+   "q": "מה נכלל ב\"ואת ביתו\" לפי המדרש?",
+   "options": [
+    "כתלים ועמודים וכלים",
+    "בני משפחתו",
+    "שריו ועבדיו"
+   ],
+   "en": {
+    "q": "What does 'his house' include per Midrash?",
+    "o": [
+     "Walls pillars vessels",
+     "His family",
+     "His officers"
+    ]
+   }
+  },
+  "12:17.3#0": {
+   "qid": "12:17.3#0",
+   "q": "מה פירוש \"על דבר שרי\"?",
+   "options": [
+    "על פי דיבורה",
+    "בגלל לקיחתה",
+    "בגלל אברם"
+   ],
+   "en": {
+    "q": "What does 'because of Sarai' mean?",
+    "o": [
+     "By her command",
+     "Due to taking her",
+     "Because of Abram"
+    ]
+   }
+  },
+  "12:19.1#0": {
+   "qid": "12:19.1#0",
+   "q": "למה אמר פרעה \"קח ולך\" ולא הציע להישאר?",
+   "options": [
+    "המצרים שטופי זימה",
+    "פרעה כעס עליו",
+    "הרעב הסתיים"
+   ],
+   "en": {
+    "q": "Why did Pharaoh say 'go' instead of offering to stay?",
+    "o": [
+     "Egyptians are immoral",
+     "Pharaoh was angry",
+     "The famine ended"
+    ]
+   }
+  },
+  "12:20.1#0": {
+   "qid": "12:20.1#0",
+   "q": "מה פירוש \"ויצו עליו פרעה\"?",
+   "options": [
+    "ללוותו ולשמרו",
+    "לעזוב מיד",
+    "לכלאו"
+   ],
+   "en": {
+    "q": "What does 'Pharaoh commanded concerning him' mean?",
+    "o": [
+     "Escort and guard him",
+     "Leave immediately",
+     "Imprison him"
+    ]
+   }
+  },
+  "12:20.2#0": {
+   "qid": "12:20.2#0",
+   "q": "מה פירוש \"וישלחו\" לפי התרגום?",
+   "options": [
+    "ליוו",
+    "גירשו",
+    "העניקו"
+   ],
+   "en": {
+    "q": "What does 'sent him' mean per Targum?",
+    "o": [
+     "Escorted",
+     "Expelled",
+     "Gifted"
+    ]
+   }
+  },
+  "13:1.1#0": {
+   "qid": "13:1.1#0",
+   "q": "לאן הלך אברם כש\"הנגבה\" נאמר?",
+   "options": [
+    "דרום ארץ ישראל",
+    "דרום מצרים",
+    "צפון ארץ ישראל"
+   ],
+   "en": {
+    "q": "Where did Abram head when it says 'southward'?",
+    "o": [
+     "Southern Israel",
+     "Southern Egypt",
+     "Northern Israel"
+    ]
+   }
+  },
+  "13:2.1#0": {
+   "qid": "13:2.1#0",
+   "q": "מה פירוש \"כבד מאד\"?",
+   "options": [
+    "טעון משאות",
+    "מכובד",
+    "שמן"
+   ],
+   "en": {
+    "q": "What does 'very heavy' mean?",
+    "o": [
+     "Laden with goods",
+     "Respected",
+     "Fat"
+    ]
+   }
+  }
+ },
+ "kept": {}
+}

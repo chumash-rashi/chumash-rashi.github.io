@@ -1,0 +1,158 @@
+{
+ "good": {
+  "31:52.2#0": {
+   "qid": "31:52.2#0",
+   "q": "מה מותר למרות \"לרעה\"?",
+   "options": [
+    "פרקמטיא",
+    "ביקור",
+    "מלחמה"
+   ],
+   "en": {
+    "q": "What is permitted despite 'for harm'?",
+    "o": [
+     "Commerce",
+     "Visiting",
+     "War"
+    ]
+   }
+  },
+  "31:53.1#0": {
+   "qid": "31:53.1#0",
+   "q": "\"אלהי אברהם\" בדברי לבן – קודש או חול?",
+   "options": [
+    "קודש",
+    "חול",
+    "ספק"
+   ],
+   "en": {
+    "q": "'God of Abraham' in Laban's words – holy or profane?",
+    "o": [
+     "Holy",
+     "Profane",
+     "Uncertain"
+    ]
+   }
+  },
+  "31:53.2#0": {
+   "qid": "31:53.2#0",
+   "q": "\"ואלהי נחור\" – קודש או חול?",
+   "options": [
+    "חול",
+    "קודש",
+    "שופטים"
+   ],
+   "en": {
+    "q": "'God of Nahor' – holy or profane?",
+    "o": [
+     "Profane",
+     "Holy",
+     "Judges"
+    ]
+   }
+  },
+  "31:53.3#0": {
+   "qid": "31:53.3#0",
+   "q": "\"אלהי אביהם\" – קודש או חול?",
+   "options": [
+    "חול",
+    "קודש",
+    "שופטים"
+   ],
+   "en": {
+    "q": "'God of their father' – holy or profane?",
+    "o": [
+     "Profane",
+     "Holy",
+     "Judges"
+    ]
+   }
+  },
+  "31:54.1#0": {
+   "qid": "31:54.1#0",
+   "q": "מהו \"ויזבח יעקב זבח\"?",
+   "options": [
+    "שחיטת בהמות",
+    "קרבן עולה",
+    "קרבן שלמים"
+   ],
+   "en": {
+    "q": "What was 'Jacob slaughtered a feast'?",
+    "o": [
+     "Slaughtering animals",
+     "Burnt offering",
+     "Peace offering"
+    ]
+   }
+  },
+  "31:54.2#0": {
+   "qid": "31:54.2#0",
+   "q": "מיהם \"אחיו\" של יעקב כאן?",
+   "options": [
+    "אוהבי לבן",
+    "בניו",
+    "אנשי עשו"
+   ],
+   "en": {
+    "q": "Who are Jacob's 'brothers' here?",
+    "o": [
+     "Laban's friends",
+     "His sons",
+     "Esau's men"
+    ]
+   }
+  },
+  "31:54.3#0": {
+   "qid": "31:54.3#0",
+   "q": "מה פירוש \"לחם\" בפסוק?",
+   "options": [
+    "כל מאכל",
+    "לחם בלבד",
+    "לחם מצות"
+   ],
+   "en": {
+    "q": "What does 'bread' mean in the verse?",
+    "o": [
+     "Any food",
+     "Bread only",
+     "Matzah bread"
+    ]
+   }
+  },
+  "32:2.1#0": {
+   "qid": "32:2.1#0",
+   "q": "מלאכים שפגעו ביעקב – מאיזו ארץ?",
+   "options": [
+    "ארץ ישראל",
+    "חוץ לארץ",
+    "שמים"
+   ],
+   "en": {
+    "q": "Angels that met Jacob – from which land?",
+    "o": [
+     "Land of Israel",
+     "Diaspora",
+     "Heaven"
+    ]
+   }
+  },
+  "32:3.1#0": {
+   "qid": "32:3.1#0",
+   "q": "\"מחנים\" – מלאכי חו\"ל ומלאכי מי?",
+   "options": [
+    "ארץ ישראל",
+    "מצרים",
+    "בבל"
+   ],
+   "en": {
+    "q": "\"Machanayim\" – angels of abroad and angels of where?",
+    "o": [
+     "Land of Israel",
+     "Egypt",
+     "Babylon"
+    ]
+   }
+  }
+ },
+ "kept": {}
+}

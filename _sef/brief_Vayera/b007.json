@@ -1,0 +1,209 @@
+{
+ "good": {
+  "18:33.1#0": {
+   "qid": "18:33.1#0",
+   "q": "מדוע \"וילך ה'\" כשאברהם סיים?",
+   "options": [
+    "הסנגור השתתק",
+    "כעס עליו",
+    "שלח מלאכים"
+   ],
+   "en": {
+    "q": "Why did God leave when Abraham finished?",
+    "o": [
+     "Advocate silenced",
+     "Angered by him",
+     "Sent angels"
+    ]
+   }
+  },
+  "18:33.2#0": {
+   "qid": "18:33.2#0",
+   "q": "מה קרה כש\"אברהם שב למקמו\"?",
+   "options": [
+    "הקטגור קטרג",
+    "אברהם התפלל",
+    "המלאכים חזרו"
+   ],
+   "en": {
+    "q": "What happened when Abraham returned?",
+    "o": [
+     "Accuser prosecuted",
+     "Abraham prayed",
+     "Angels returned"
+    ]
+   }
+  },
+  "19:1.1#1": {
+   "qid": "19:1.1#1",
+   "q": "המלאך שהציל את לוט הוא שבא לאברהם כדי...",
+   "options": [
+    "לרפאותו",
+    "לבשרו",
+    "להשחית"
+   ],
+   "en": {
+    "q": "The angel who saved Lot came to Abraham to...",
+    "o": [
+     "Heal him",
+     "Announce tidings",
+     "Destroy"
+    ]
+   }
+  },
+  "19:1.2#0": {
+   "qid": "19:1.2#0",
+   "q": "לפי הפירוש הראשון, מתי נקראו \"אנשים\"?",
+   "options": [
+    "כשהשכינה עמהם",
+    "כשקיבלו שליחות",
+    "כשנראו כאש"
+   ],
+   "en": {
+    "q": "Per first explanation, when were they called 'men'?",
+    "o": [
+     "With the Shechina",
+     "When given mission",
+     "When appearing as fire"
+    ]
+   }
+  },
+  "19:1.3#0": {
+   "qid": "19:1.3#0",
+   "q": "למה המלאכים הגיעו רק \"בערב\"?",
+   "options": [
+    "המתינו לסנגוריית אברהם",
+    "הדרך היתה ארוכה",
+    "רצו להגיע בחשאי"
+   ],
+   "en": {
+    "q": "Why did the angels arrive only in the evening?",
+    "o": [
+     "Awaited Abraham's advocacy",
+     "Road was long",
+     "Wanted secrecy"
+    ]
+   }
+  },
+  "19:1.4#0": {
+   "qid": "19:1.4#0",
+   "q": "מה נלמד מהכתיב \"ישב\"?",
+   "options": [
+    "מינוהו שופט",
+    "חיפש אורחים",
+    "פחד להיכנס"
+   ],
+   "en": {
+    "q": "What is learned from the spelling of 'sat'?",
+    "o": [
+     "Appointed judge",
+     "Sought guests",
+     "Feared entering"
+    ]
+   }
+  },
+  "19:1.5#0": {
+   "qid": "19:1.5#0",
+   "q": "מהיכן למד לוט לחזר אחר אורחים?",
+   "options": [
+    "מבית אברהם",
+    "ממנהג סדום",
+    "מציווי ה'"
+   ],
+   "en": {
+    "q": "From whom did Lot learn hospitality?",
+    "o": [
+     "Abraham's household",
+     "Sodom's custom",
+     "God's command"
+    ]
+   }
+  },
+  "19:2.1#0": {
+   "qid": "19:2.1#0",
+   "q": "לפי הפירוש הראשון, למה קרא להם \"אדני\"?",
+   "options": [
+    "שעברו עליו",
+    "שזיהם כמלאכים",
+    "שהיו שופטים"
+   ],
+   "en": {
+    "q": "Per first explanation, why call them 'my lords'?",
+    "o": [
+     "They passed by him",
+     "Identified as angels",
+     "Were judges"
+    ]
+   }
+  },
+  "19:2.1#1": {
+   "qid": "19:2.1#1",
+   "q": "לפי דבר אחר, ממה לוט מזהיר אותם?",
+   "options": [
+    "מהרשעים שיכירום",
+    "מאוכל אסור",
+    "מהפיכת העיר"
+   ],
+   "en": {
+    "q": "Per other explanation, what does Lot warn about?",
+    "o": [
+     "Wicked recognizing them",
+     "Forbidden food",
+     "City's destruction"
+    ]
+   }
+  },
+  "19:2.2#0": {
+   "qid": "19:2.2#0",
+   "q": "מדוע לוט אומר דוקא \"סורו נא\"?",
+   "options": [
+    "שילכו בעקלתון",
+    "שיחזרו בתשובה",
+    "שילכו לפונדק"
+   ],
+   "en": {
+    "q": "Why does Lot specifically say 'turn aside'?",
+    "o": [
+     "Take roundabout path",
+     "Repent",
+     "Go to an inn"
+    ]
+   }
+  },
+  "19:1.1#0": {
+   "qid": "19:1.1#0",
+   "q": "מדוע הגיעו רק \"שני המלאכים\"?",
+   "options": [
+    "המבשר הסתלק",
+    "המרפא הסתלק",
+    "המשחית הסתלק"
+   ],
+   "en": {
+    "q": "Why did only \"two angels\" arrive?",
+    "o": [
+     "The herald departed",
+     "The healer departed",
+     "The destroyer departed"
+    ]
+   }
+  },
+  "19:1.2#1": {
+   "qid": "19:1.2#1",
+   "q": "מדוע אצל אברהם נקראו אנשים?",
+   "options": [
+    "תדירים אצלו",
+    "חלשים אצלו",
+    "נסתרים אצלו"
+   ],
+   "en": {
+    "q": "Why were they called men at Abraham's?",
+    "o": [
+     "Commonplace to him",
+     "Weakened near him",
+     "Hidden from him"
+    ]
+   }
+  }
+ },
+ "kept": {}
+}

@@ -1,0 +1,209 @@
+{
+ "good": {
+  "30:32.1#0": {
+   "qid": "30:32.1#0",
+   "q": "\"נקד\" הוא מנומר בחברבורות באיזה גודל?",
+   "options": [
+    "דקות",
+    "רחבות",
+    "בינוניות"
+   ],
+   "en": {
+    "q": "\"Nakod\" means spotted with what size marks?",
+    "o": [
+     "Small",
+     "Wide",
+     "Medium"
+    ]
+   }
+  },
+  "30:32.2#0": {
+   "qid": "30:32.2#0",
+   "q": "\"טלוא\" הוא מלשון טלאים – חברבורות באיזה גודל?",
+   "options": [
+    "רחבות",
+    "דקות",
+    "בינוניות"
+   ],
+   "en": {
+    "q": "\"Talua\" means patches of what size?",
+    "o": [
+     "Wide",
+     "Small",
+     "Medium"
+    ]
+   }
+  },
+  "30:32.3#0": {
+   "qid": "30:32.3#0",
+   "q": "\"חום\" בכשבים דומה לאיזה צבע?",
+   "options": [
+    "אדום",
+    "לבן",
+    "שחור"
+   ],
+   "en": {
+    "q": "\"Chum\" in sheep resembles what color?",
+    "o": [
+     "Red",
+     "White",
+     "Black"
+    ]
+   }
+  },
+  "30:32.4#0": {
+   "qid": "30:32.4#0",
+   "q": "שכר יעקב הוא צאן מנומר שכבר קיים או שרק?",
+   "options": [
+    "ייוולד",
+    "קיים",
+    "ייקנה"
+   ],
+   "en": {
+    "q": "Jacob's wages are spotted sheep already existing or that will be?",
+    "o": [
+     "Born later",
+     "Existing",
+     "Purchased"
+    ]
+   }
+  },
+  "30:32.4#1": {
+   "qid": "30:32.4#1",
+   "q": "יעקב ביקש להפריש את המנומרים הקיימים כדי שלבן לא יוכל לבוא ב...?",
+   "options": [
+    "טענות",
+    "שמחה",
+    "בקשות"
+   ],
+   "en": {
+    "q": "Jacob separated existing spotted ones so Laban couldn't make...?",
+    "o": [
+     "Claims",
+     "Celebration",
+     "Requests"
+    ]
+   }
+  },
+  "30:33.1#0": {
+   "qid": "30:33.1#0",
+   "q": "\"צדקתי\" של יעקב תעיד שלא לקח צאן של מי?",
+   "options": [
+    "לבן",
+    "יעקב",
+    "רחל"
+   ],
+   "en": {
+    "q": "Jacob's 'righteousness' testifies he took no sheep from whom?",
+    "o": [
+     "Laban",
+     "Jacob",
+     "Rachel"
+    ]
+   }
+  },
+  "30:34.1#0": {
+   "qid": "30:34.1#0",
+   "q": "\"הן\" בדברי לבן היא לשון מה?",
+   "options": [
+    "הסכמה",
+    "ספק",
+    "הצבעה"
+   ],
+   "en": {
+    "q": "\"Hen\" in Laban's words expresses what?",
+    "o": [
+     "Agreement",
+     "Doubt",
+     "Pointing"
+    ]
+   }
+  },
+  "30:34.2#0": {
+   "qid": "30:34.2#0",
+   "q": "\"לו יהי כדברך\" פירושו הלוואי ש...?",
+   "options": [
+    "תרצה",
+    "תעזוב",
+    "תפסיד"
+   ],
+   "en": {
+    "q": "\"Lu yehi kidvarekha\" means 'if only you would...'?",
+    "o": [
+     "Want this",
+     "Leave",
+     "Lose"
+    ]
+   }
+  },
+  "30:35.1#0": {
+   "qid": "30:35.1#0",
+   "q": "מי הסיר את התישים העקדים?",
+   "options": [
+    "לבן",
+    "יעקב",
+    "בניו"
+   ],
+   "en": {
+    "q": "Who removed the streaked he-goats?",
+    "o": [
+     "Laban",
+     "Jacob",
+     "His sons"
+    ]
+   }
+  },
+  "30:35.2#0": {
+   "qid": "30:35.2#0",
+   "q": "\"התישים\" הם עזים מאיזה מין?",
+   "options": [
+    "זכרים",
+    "נקבות",
+    "גורים"
+   ],
+   "en": {
+    "q": "\"The he-goats\" are goats of what sex?",
+    "o": [
+     "Males",
+     "Females",
+     "Young"
+    ]
+   }
+  },
+  "30:35.3#0": {
+   "qid": "30:35.3#0",
+   "q": "\"כל אשרלבן בו\" היינו בהמה עם כתם בצבע?",
+   "options": [
+    "לבן",
+    "שחור",
+    "חום"
+   ],
+   "en": {
+    "q": "\"All that had white in it\" means an animal with a spot of what color?",
+    "o": [
+     "White",
+     "Black",
+     "Brown"
+    ]
+   }
+  },
+  "30:35.4#0": {
+   "qid": "30:35.4#0",
+   "q": "מי נתן את הצאן ביד בניו?",
+   "options": [
+    "לבן",
+    "יעקב",
+    "רחל"
+   ],
+   "en": {
+    "q": "Who gave the sheep to his sons?",
+    "o": [
+     "Laban",
+     "Jacob",
+     "Rachel"
+    ]
+   }
+  }
+ },
+ "kept": {}
+}

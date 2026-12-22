@@ -1,0 +1,209 @@
+{
+ "good": {
+  "17:19.1#0": {
+   "qid": "17:19.1#0",
+   "q": "מה פירוש \"אבל\" לפי רש\"י?",
+   "options": [
+    "אמת",
+    "ניגוד",
+    "צער"
+   ],
+   "en": {
+    "q": "What does \"aval\" mean according to Rashi?",
+    "o": [
+     "Truth",
+     "Contrast",
+     "Grief"
+    ]
+   }
+  },
+  "17:19.2#0": {
+   "qid": "17:19.2#0",
+   "q": "על שם מה נקרא יצחק (פירוש ראשון)?",
+   "options": [
+    "הצחוק",
+    "הברית",
+    "מקום לידתו"
+   ],
+   "en": {
+    "q": "What is Yitzchak named after (first explanation)?",
+    "o": [
+     "Laughter",
+     "Covenant",
+     "Birthplace"
+    ]
+   }
+  },
+  "17:19.2#1": {
+   "qid": "17:19.2#1",
+   "q": "אותיות \"יצחק\" לפי הי\"א רומזות ל...?",
+   "options": [
+    "ניסיונות גילאים ומילה",
+    "דורות מנח לאברהם",
+    "שנות ההבטחה"
+   ],
+   "en": {
+    "q": "What do letters of \"Yitzchak\" hint at (alt. view)?",
+    "o": [
+     "Trials ages circumcision",
+     "Generations Noah-Abraham",
+     "Years of promise"
+    ]
+   }
+  },
+  "17:19.3#0": {
+   "qid": "17:19.3#0",
+   "q": "\"והקמתי את בריתי אתו\" ממעט את מי?",
+   "options": [
+    "בני ישמעאל וקטורה",
+    "בני יעקב",
+    "בני לוט"
+   ],
+   "en": {
+    "q": "\"I will establish My covenant with him\" excludes whom?",
+    "o": [
+     "Ishmael and Keturah's sons",
+     "Jacob's sons",
+     "Lot's sons"
+    ]
+   }
+  },
+  "17:19.4#0": {
+   "qid": "17:19.4#0",
+   "q": "ברית המילה נמסרה לזרע מי?",
+   "options": [
+    "יצחק",
+    "ישמעאל",
+    "קטורה"
+   ],
+   "en": {
+    "q": "Circumcision's covenant was given to whose seed?",
+    "o": [
+     "Isaac",
+     "Ishmael",
+     "Keturah"
+    ]
+   }
+  },
+  "17:20.1#0": {
+   "qid": "17:20.1#0",
+   "q": "למה נמשלו \"נשיאם\" של ישמעאל?",
+   "options": [
+    "עננים",
+    "כוכבים",
+    "הרים"
+   ],
+   "en": {
+    "q": "To what are Ishmael's \"princes\" compared?",
+    "o": [
+     "Clouds",
+     "Stars",
+     "Mountains"
+    ]
+   }
+  },
+  "17:22.1#0": {
+   "qid": "17:22.1#0",
+   "q": "מה נלמד מ\"ויעל אלהים מעל אברהם\"?",
+   "options": [
+    "צדיקים מרכבתו",
+    "אברהם עלה לשמים",
+    "השכינה כעסה"
+   ],
+   "en": {
+    "q": "What is learned from \"God went up from above Abraham\"?",
+    "o": [
+     "Righteous are His chariot",
+     "Abraham ascended to heaven",
+     "God was angry"
+    ]
+   }
+  },
+  "17:23.1#0": {
+   "qid": "17:23.1#0",
+   "q": "מה מלמד \"בעצם היום הזה\"?",
+   "options": [
+    "מל בגלוי",
+    "מל בלילה",
+    "המתין ימים"
+   ],
+   "en": {
+    "q": "What does \"on that very day\" teach?",
+    "o": [
+     "Circumcised openly",
+     "Circumcised at night",
+     "Waited days"
+    ]
+   }
+  },
+  "17:23.2#0": {
+   "qid": "17:23.2#0",
+   "q": "מהי צורת \"וימל\" לפי רש\"י?",
+   "options": [
+    "פעיל",
+    "סביל",
+    "ציווי"
+   ],
+   "en": {
+    "q": "What is the form of \"vayamal\" per Rashi?",
+    "o": [
+     "Active",
+     "Passive",
+     "Imperative"
+    ]
+   }
+  },
+  "17:24.1#0": {
+   "qid": "17:24.1#0",
+   "q": "מהי צורת \"בהמלו\" לפי רש\"י?",
+   "options": [
+    "סביל",
+    "פעיל",
+    "ציווי"
+   ],
+   "en": {
+    "q": "What is the form of \"behimolo\" per Rashi?",
+    "o": [
+     "Passive",
+     "Active",
+     "Imperative"
+    ]
+   }
+  },
+  "17:25.1#0": {
+   "qid": "17:25.1#0",
+   "q": "למה נאמר \"את\" במילת ישמעאל ולא באברהם?",
+   "options": [
+    "הוצרך חיתוך ופריעה",
+    "נימול לפני אברהם",
+    "נימול בידי אחר"
+   ],
+   "en": {
+    "q": "Why does \"et\" appear for Ishmael's circumcision but not Abraham's?",
+    "o": [
+     "Needed cutting and uncovering",
+     "Circumcised before Abraham",
+     "Circumcised by another"
+    ]
+   }
+  },
+  "17:19.3#1": {
+   "qid": "17:19.3#1",
+   "q": "מה לומדים מ\"ואת בריתי אקים את יצחק\"?",
+   "options": [
+    "קדוש מבטן",
+    "נימול בשמיני",
+    "נולד בגלות"
+   ],
+   "en": {
+    "q": "What do we learn from 'and My covenant I will establish with Isaac'?",
+    "o": [
+     "Holy from womb",
+     "Circumcised eighth day",
+     "Born in exile"
+    ]
+   }
+  }
+ },
+ "kept": {}
+}

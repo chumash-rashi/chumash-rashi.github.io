@@ -1,0 +1,209 @@
+{
+ "good": {
+  "38:15.2#1": {
+   "qid": "38:15.2#1",
+   "q": "מדוע לא חשד בה יהודה לפי המדרש?",
+   "options": [
+    "צנועה",
+    "נעלמה",
+    "משונה"
+   ],
+   "en": {
+    "q": "Why didn't Judah suspect her (Midrash)?",
+    "o": [
+     "Modest",
+     "Disappeared",
+     "Disguised"
+    ]
+   }
+  },
+  "38:16.1#0": {
+   "qid": "38:16.1#0",
+   "q": "מה עשה יהודה כש\"ויט אליה\"?",
+   "options": [
+    "סטה מדרכו",
+    "עצר במקומו",
+    "הסתכל אליה"
+   ],
+   "en": {
+    "q": "What did Judah do when he 'turned to her'?",
+    "o": [
+     "Detoured",
+     "Stopped",
+     "Looked"
+    ]
+   }
+  },
+  "38:16.2#0": {
+   "qid": "38:16.2#0",
+   "q": "מהו פירוש \"הבה\" לפי רש״י?",
+   "options": [
+    "הזמנה",
+    "נתינה",
+    "קריאה"
+   ],
+   "en": {
+    "q": "What does 'hava' mean per Rashi?",
+    "o": [
+     "Preparation",
+     "Giving",
+     "Calling"
+    ]
+   }
+  },
+  "38:17.1#0": {
+   "qid": "38:17.1#0",
+   "q": "מהו \"ערבון\" לפי רש״י?",
+   "options": [
+    "משכון",
+    "מתנה",
+    "הבטחה"
+   ],
+   "en": {
+    "q": "What is 'eravon' per Rashi?",
+    "o": [
+     "Collateral",
+     "Gift",
+     "Promise"
+    ]
+   }
+  },
+  "38:18.1#0": {
+   "qid": "38:18.1#0",
+   "q": "מהו \"פתילך\" לפי רש״י?",
+   "options": [
+    "שמלה",
+    "חוט",
+    "צמיד"
+   ],
+   "en": {
+    "q": "What is 'petilekha' per Rashi?",
+    "o": [
+     "Garment",
+     "Thread",
+     "Bracelet"
+    ]
+   }
+  },
+  "38:18.2#0": {
+   "qid": "38:18.2#0",
+   "q": "\"ותהר לו\" — מה דורש רש״י מ\"לו\"?",
+   "options": [
+    "דומים לו",
+    "מביאה ראשונה",
+    "הכיר בהם"
+   ],
+   "en": {
+    "q": "What does Rashi derive from 'lo' in 'she conceived for him'?",
+    "o": [
+     "Like him",
+     "First union",
+     "Recognized them"
+    ]
+   }
+  },
+  "38:21.1#0": {
+   "qid": "38:21.1#0",
+   "q": "מדוע נקראת זונה \"קדשה\" לפי רש״י?",
+   "options": [
+    "מזומנת לזנות",
+    "יושבת במקום קדוש",
+    "נודרת נדר"
+   ],
+   "en": {
+    "q": "Why is a harlot called 'kedesha' per Rashi?",
+    "o": [
+     "Designated for harlotry",
+     "Sits near holy site",
+     "Makes a vow"
+    ]
+   }
+  },
+  "38:23.1#0": {
+   "qid": "38:23.1#0",
+   "q": "מהו \"תקח לה\" לפי רש״י?",
+   "options": [
+    "תשמור לעצמה",
+    "תלך לחפש",
+    "תחזיר המשכון"
+   ],
+   "en": {
+    "q": "What does 'let her take it' mean per Rashi?",
+    "o": [
+     "Keep for herself",
+     "Go search",
+     "Return collateral"
+    ]
+   }
+  },
+  "38:23.2#0": {
+   "qid": "38:23.2#0",
+   "q": "מדוע אמר יהודה להפסיק לחפש?",
+   "options": [
+    "גנאי",
+    "חיסכון",
+    "עזבה"
+   ],
+   "en": {
+    "q": "Why did Judah say to stop searching?",
+    "o": [
+     "Disgrace",
+     "Saving money",
+     "She left"
+    ]
+   }
+  },
+  "38:23.3#0": {
+   "qid": "38:23.3#0",
+   "q": "מה הקשר בין הגדי למעשה יוסף?",
+   "options": [
+    "מידה כנגד מידה",
+    "תיקון על המכירה",
+    "אותו עדר"
+   ],
+   "en": {
+    "q": "What links the goat kid to the Joseph story?",
+    "o": [
+     "Measure for measure",
+     "Atonement for sale",
+     "Same flock"
+    ]
+   }
+  },
+  "38:24.1#0": {
+   "qid": "38:24.1#0",
+   "q": "כמה זמן עבר ב\"כמשלש חדשים\"?",
+   "options": [
+    "רוב שלושה חודשים",
+    "שלושה מלאים",
+    "חודשיים וחצי"
+   ],
+   "en": {
+    "q": "How long is 'about three months'?",
+    "o": [
+     "Most of three months",
+     "Three full months",
+     "Two and a half"
+    ]
+   }
+  },
+  "38:24.1#1": {
+   "qid": "38:24.1#1",
+   "q": "מהי צורת \"כמשלש\" לפי רש״י?",
+   "options": [
+    "השתלשות",
+    "שליש",
+    "משולש"
+   ],
+   "en": {
+    "q": "What is the form of 'kimeshalesh' per Rashi?",
+    "o": [
+     "Tripling",
+     "A third",
+     "Triangle"
+    ]
+   }
+  }
+ },
+ "kept": {}
+}

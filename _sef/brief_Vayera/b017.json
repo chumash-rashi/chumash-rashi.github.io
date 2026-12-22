@@ -1,0 +1,209 @@
+{
+ "good": {
+  "21:7.2#0": {
+   "qid": "21:7.2#0",
+   "q": "מדוע נאמר \"מלל\" ולא \"דבר\"?",
+   "options": [
+    "גימטריה מאה",
+    "לשון רכה",
+    "לשון חשאי"
+   ],
+   "en": {
+    "q": "Why does it say \"milel\" instead of \"diber\"?",
+    "o": [
+     "Gematria hundred",
+     "Soft expression",
+     "Secret speech"
+    ]
+   }
+  },
+  "21:7.3#0": {
+   "qid": "21:7.3#0",
+   "q": "מדוע \"בנים\" בלשון רבים?",
+   "options": [
+    "הניקה ילדי השרות",
+    "תלד עוד בנים",
+    "רמז לצאצאים"
+   ],
+   "en": {
+    "q": "Why \"banim\" in plural?",
+    "o": [
+     "Nursed noblewomen's children",
+     "Will bear more sons",
+     "Hint to descendants"
+    ]
+   }
+  },
+  "21:8.1#0": {
+   "qid": "21:8.1#0",
+   "q": "בן כמה חודשים נגמל יצחק?",
+   "options": [
+    "עשרים וארבעה",
+    "שנים עשר",
+    "שלושים ושש"
+   ],
+   "en": {
+    "q": "At how many months was Isaac weaned?",
+    "o": [
+     "Twenty-four",
+     "Twelve",
+     "Thirty-six"
+    ]
+   }
+  },
+  "21:8.2#0": {
+   "qid": "21:8.2#0",
+   "q": "מדוע נקרא \"משתה גדול\"?",
+   "options": [
+    "גדולי הדור השתתפו",
+    "מאכלים יקרים",
+    "נמשך שבעה ימים"
+   ],
+   "en": {
+    "q": "Why is it called \"great feast\"?",
+    "o": [
+     "Great men attended",
+     "Expensive foods",
+     "Lasted seven days"
+    ]
+   }
+  },
+  "21:9.1#0": {
+   "qid": "21:9.1#0",
+   "q": "\"מצחק\" מתפרש כאילו שלוש עבירות?",
+   "options": [
+    "ע\"ז, עריות, רציחה",
+    "גזל, ליצנות, שקר",
+    "קללה, גנבה, שבועה"
+   ],
+   "en": {
+    "q": "\"Metzachek\" is interpreted as which three sins?",
+    "o": [
+     "Idolatry, immorality, murder",
+     "Robbery, mockery, lying",
+     "Cursing, theft, oath"
+    ]
+   }
+  },
+  "21:9.1#1": {
+   "qid": "21:9.1#1",
+   "q": "בפירוש רציחה, מה עשה ישמעאל?",
+   "options": [
+    "ירה חצים",
+    "דחף באבנים",
+    "הכה במקל"
+   ],
+   "en": {
+    "q": "In the murder interpretation, what did Ishmael do?",
+    "o": [
+     "Shot arrows",
+     "Pushed with stones",
+     "Struck with stick"
+    ]
+   }
+  },
+  "21:11.1#0": {
+   "qid": "21:11.1#0",
+   "q": "לפי המדרש, מדוע הצטער אברהם?",
+   "options": [
+    "תרבות רעה",
+    "מחלה",
+    "עוני"
+   ],
+   "en": {
+    "q": "According to Midrash, why was Abraham distressed?",
+    "o": [
+     "Bad conduct",
+     "Illness",
+     "Poverty"
+    ]
+   }
+  },
+  "21:11.1#1": {
+   "qid": "21:11.1#1",
+   "q": "לפי הפשט, מה הרע בעיני אברהם?",
+   "options": [
+    "לשלח ישמעאל",
+    "מות הגר",
+    "עזיבת ביתו"
+   ],
+   "en": {
+    "q": "According to pshat, what distressed Abraham?",
+    "o": [
+     "Sending Ishmael away",
+     "Hagar's death",
+     "Leaving his home"
+    ]
+   }
+  },
+  "21:12.1#0": {
+   "qid": "21:12.1#0",
+   "q": "מה נלמד מ\"שמע בקלה\"?",
+   "options": [
+    "אברהם טפל בנבואה",
+    "שרה טפלה בנבואה",
+    "שניהם שווים בנבואה"
+   ],
+   "en": {
+    "q": "What is learned from \"listen to her voice\"?",
+    "o": [
+     "Abraham secondary in prophecy",
+     "Sarah secondary in prophecy",
+     "Both equal in prophecy"
+    ]
+   }
+  },
+  "21:14.1#0": {
+   "qid": "21:14.1#0",
+   "q": "מדוע לא נתן אברהם כסף וזהב?",
+   "options": [
+    "שנאו לתרבות רעה",
+    "לא היה לו",
+    "חשש מגזלנים"
+   ],
+   "en": {
+    "q": "Why didn't Abraham give silver and gold?",
+    "o": [
+     "Hated his bad conduct",
+     "Had none",
+     "Feared robbers"
+    ]
+   }
+  },
+  "21:14.2#0": {
+   "qid": "21:14.2#0",
+   "q": "מדוע הושם הילד על כתף הגר?",
+   "options": [
+    "חלה בחום",
+    "היה תינוק",
+    "פחדה שיברח"
+   ],
+   "en": {
+    "q": "Why was the child placed on Hagar's shoulder?",
+    "o": [
+     "Fell ill with fever",
+     "Was an infant",
+     "Feared he'd flee"
+    ]
+   }
+  },
+  "21:10.1#0": {
+   "qid": "21:10.1#0",
+   "q": "מה מלמד הכפל \"עם בני עם יצחק\"?",
+   "options": [
+    "קל וחומר",
+    "בכורה",
+    "הבטחה"
+   ],
+   "en": {
+    "q": "What does the repetition 'with my son, with Isaac' teach?",
+    "o": [
+     "A fortiori",
+     "Birthright",
+     "Promise"
+    ]
+   }
+  }
+ },
+ "kept": {}
+}

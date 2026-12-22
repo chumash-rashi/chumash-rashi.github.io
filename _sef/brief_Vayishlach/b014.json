@@ -1,0 +1,209 @@
+{
+ "good": {
+  "36:2.2#0": {
+   "qid": "36:2.2#0",
+   "q": "מדוע כינה עשו את אהליבמה \"יהודית\"?",
+   "options": [
+    "להטעות אביו",
+    "לכבד אותה",
+    "להסתיר מוצאה"
+   ],
+   "en": {
+    "q": "Why did Esav call Oholivamah 'Yehudit'?",
+    "o": [
+     "Deceive his father",
+     "Honor her",
+     "Hide her origin"
+    ]
+   }
+  },
+  "36:2.3#0": {
+   "qid": "36:2.3#0",
+   "q": "מה הקושי ב\"בת ענה בת צבעון\"?",
+   "options": [
+    "כפילות מיותרת",
+    "סדר הפוך",
+    "סתירה לגילה"
+   ],
+   "en": {
+    "q": "What difficulty in 'daughter of Anah daughter of Tziv'on'?",
+    "o": [
+     "Redundant lineage",
+     "Reversed order",
+     "Age contradiction"
+    ]
+   }
+  },
+  "36:2.3#1": {
+   "qid": "36:2.3#1",
+   "q": "מה לומד רש\"י מכפילות הייחוס על בני עשו?",
+   "options": [
+    "בני ממזרות",
+    "בני גדולה",
+    "בני גרים"
+   ],
+   "en": {
+    "q": "What does Rashi learn from the double lineage about Esav's sons?",
+    "o": [
+     "Illegitimate",
+     "Noble",
+     "Converts"
+    ]
+   }
+  },
+  "36:3.1#0": {
+   "qid": "36:3.1#0",
+   "q": "מדוע נקראת בשמת גם \"מחלת\"?",
+   "options": [
+    "נמחלו עוונותיו",
+    "חלתה והתרפאה",
+    "שם מקורי"
+   ],
+   "en": {
+    "q": "Why is Basmat also called 'Machalat'?",
+    "o": [
+     "Sins forgiven",
+     "Illness healed",
+     "Original name"
+    ]
+   }
+  },
+  "36:3.2#0": {
+   "qid": "36:3.2#0",
+   "q": "מדוע בשמת מיוחסת לנביות ולא לישמעאל?",
+   "options": [
+    "נביות השיאה",
+    "נביות גידלה",
+    "ישמעאל התנגד"
+   ],
+   "en": {
+    "q": "Why is Basmat attributed to Nevayot, not Yishmael?",
+    "o": [
+     "Nevayot married her off",
+     "Nevayot raised her",
+     "Yishmael objected"
+    ]
+   }
+  },
+  "36:6.1#0": {
+   "qid": "36:6.1#0",
+   "q": "לפי רש\"י, לאן הלך עשו מכנען?",
+   "options": [
+    "באשר ימצא",
+    "להר שעיר",
+    "לארץ מצרים"
+   ],
+   "en": {
+    "q": "According to Rashi, where did Esav go from Canaan?",
+    "o": [
+     "Wherever he'd find",
+     "Mount Seir",
+     "Egypt"
+    ]
+   }
+  },
+  "36:7.1#0": {
+   "qid": "36:7.1#0",
+   "q": "לפי הפשט, מדוע לא יכלה הארץ לשאתם?",
+   "options": [
+    "חוסר מרעה",
+    "מריבות ירושה",
+    "התנגדות תושבים"
+   ],
+   "en": {
+    "q": "According to the plain reading, why couldn't the land hold them?",
+    "o": [
+     "Lack of pasture",
+     "Inheritance disputes",
+     "Residents' opposition"
+    ]
+   }
+  },
+  "36:9.1#0": {
+   "qid": "36:9.1#0",
+   "q": "מתי נולדו התולדות המנויים כאן?",
+   "options": [
+    "אחרי הליכתו לשעיר",
+    "בארץ כנען",
+    "בבית יצחק"
+   ],
+   "en": {
+    "q": "When were these descendants born?",
+    "o": [
+     "After going to Seir",
+     "In Canaan",
+     "At Yitzchak's home"
+    ]
+   }
+  },
+  "36:12.1#0": {
+   "qid": "36:12.1#0",
+   "q": "מדוע התורה מספרת שתמנע היתה פילגש?",
+   "options": [
+    "גדולת אברהם",
+    "שנאת עמלק",
+    "תולדות שעיר"
+   ],
+   "en": {
+    "q": "Why does the Torah mention Timna was a concubine?",
+    "o": [
+     "Avraham's greatness",
+     "Amalek's hatred",
+     "Seir's lineage"
+    ]
+   }
+  },
+  "36:5.1#0": {
+   "qid": "36:5.1#0",
+   "q": "מי אביו של \"קרח\" הממזר?",
+   "options": [
+    "אליפז",
+    "רעואל",
+    "ענה"
+   ],
+   "en": {
+    "q": "Who is the father of Korach the mamzer?",
+    "o": [
+     "Eliphaz",
+     "Reuel",
+     "Anah"
+    ]
+   }
+  },
+  "36:7.1#1": {
+   "qid": "36:7.1#1",
+   "q": "מפני מי עזב עשו את כנען לפי המדרש?",
+   "options": [
+    "יעקב",
+    "ישמעאל",
+    "לוט"
+   ],
+   "en": {
+    "q": "Because of whom did Esav leave Canaan per the Midrash?",
+    "o": [
+     "Jacob",
+     "Ishmael",
+     "Lot"
+    ]
+   }
+  },
+  "36:12.1#1": {
+   "qid": "36:12.1#1",
+   "q": "מי אביה של תמנע לפי רש\"י?",
+   "options": [
+    "אליפז",
+    "שעיר",
+    "לוטן"
+   ],
+   "en": {
+    "q": "Who is Timna's father per Rashi?",
+    "o": [
+     "Eliphaz",
+     "Seir",
+     "Lotan"
+    ]
+   }
+  }
+ },
+ "kept": {}
+}

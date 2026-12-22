@@ -1,0 +1,209 @@
+{
+ "good": {
+  "36:15.1#0": {
+   "qid": "36:15.1#0",
+   "q": "מהם \"אלופים\" ברש\"י?",
+   "options": [
+    "ראשי משפחות",
+    "שרי צבא",
+    "מלכי עמים"
+   ],
+   "en": {
+    "q": "What are 'alufim' per Rashi?",
+    "o": [
+     "Clan heads",
+     "Army officers",
+     "Kings of nations"
+    ]
+   }
+  },
+  "36:20.1#0": {
+   "qid": "36:20.1#0",
+   "q": "מהו \"ישבי הארץ\" בפשט ברש\"י?",
+   "options": [
+    "לפני עשו",
+    "בקיאי קרקע",
+    "יורשי אבות"
+   ],
+   "en": {
+    "q": "What does 'inhabitants of the land' mean in peshat?",
+    "o": [
+     "Before Esau",
+     "Land experts",
+     "Ancestral heirs"
+    ]
+   }
+  },
+  "36:20.1#1": {
+   "qid": "36:20.1#1",
+   "q": "במה היו החורים בקיאים לפי הדרש?",
+   "options": [
+    "ישוב הארץ",
+    "חפירת מערות",
+    "גידול בהמות"
+   ],
+   "en": {
+    "q": "What were the Horites expert in per the drash?",
+    "o": [
+     "Land cultivation",
+     "Digging caves",
+     "Raising livestock"
+    ]
+   }
+  },
+  "36:24.1#0": {
+   "qid": "36:24.1#0",
+   "q": "מהי הבעיה בתיבת \"ואיה\"?",
+   "options": [
+    "וי\"ו יתרה",
+    "שם כפול",
+    "אות חסרה"
+   ],
+   "en": {
+    "q": "What is the problem with 'va-Ayah'?",
+    "o": [
+     "Extra vav",
+     "Duplicate name",
+     "Missing letter"
+    ]
+   }
+  },
+  "36:24.2#0": {
+   "qid": "36:24.2#0",
+   "q": "מדוע ענה גם אח וגם בן לצבעון?",
+   "options": [
+    "בא על אמו",
+    "שני אנשים",
+    "אח שבטי"
+   ],
+   "en": {
+    "q": "Why is Anah both brother and son of Tzivon?",
+    "o": [
+     "Took his mother",
+     "Two people",
+     "Tribal brother"
+    ]
+   }
+  },
+  "36:24.3#0": {
+   "qid": "36:24.3#0",
+   "q": "מהם \"הימם\" ומדוע נקראו כך?",
+   "options": [
+    "פרדים מאיימים",
+    "מעיינות חמים",
+    "חיות נדירות"
+   ],
+   "en": {
+    "q": "What are 'ha-yeimim' and why called so?",
+    "o": [
+     "Frightening mules",
+     "Hot springs",
+     "Rare animals"
+    ]
+   }
+  },
+  "36:24.3#1": {
+   "qid": "36:24.3#1",
+   "q": "מדוע נכתבו משפחות החורי בתורה?",
+   "options": [
+    "בגלל תמנע",
+    "למנות עמים",
+    "לפרט צאצאים"
+   ],
+   "en": {
+    "q": "Why does the Torah list Horite families?",
+    "o": [
+     "Because of Timna",
+     "To count nations",
+     "To detail descendants"
+    ]
+   }
+  },
+  "36:31.1#0": {
+   "qid": "36:31.1#0",
+   "q": "כמה מלכים מלכו באדום?",
+   "options": [
+    "שמונה",
+    "שבעה",
+    "עשרה"
+   ],
+   "en": {
+    "q": "How many kings reigned in Edom?",
+    "o": [
+     "Eight",
+     "Seven",
+     "Ten"
+    ]
+   }
+  },
+  "36:33.1#0": {
+   "qid": "36:33.1#0",
+   "q": "מדוע עתידה בצרה ללקות עם אדום?",
+   "options": [
+    "העמידה מלך",
+    "סייעה במלחמה",
+    "בתוך גבולה"
+   ],
+   "en": {
+    "q": "Why will Bozrah be punished with Edom?",
+    "o": [
+     "Provided a king",
+     "Aided in war",
+     "Within its border"
+    ]
+   }
+  },
+  "36:35.1#0": {
+   "qid": "36:35.1#0",
+   "q": "מה היחס בין מדין למואב לפי רש\"י?",
+   "options": [
+    "יריבות",
+    "ברית",
+    "אחווה"
+   ],
+   "en": {
+    "q": "What was the Midian-Moab relationship per Rashi?",
+    "o": [
+     "Rivalry",
+     "Alliance",
+     "Brotherhood"
+    ]
+   }
+  },
+  "36:39.1#0": {
+   "qid": "36:39.1#0",
+   "q": "מדוע נקרא \"מי זהב\"?",
+   "options": [
+    "עשיר מאוד",
+    "חיפש זהב",
+    "צרף זהב"
+   ],
+   "en": {
+    "q": "Why was he called 'Mei Zahav'?",
+    "o": [
+     "Very wealthy",
+     "Sought gold",
+     "Refined gold"
+    ]
+   }
+  },
+  "36:40.1#0": {
+   "qid": "36:40.1#0",
+   "q": "על שם מה נקראו האלופים כאן?",
+   "options": [
+    "מדינותיהם",
+    "מלחמותיהם",
+    "אבותיהם"
+   ],
+   "en": {
+    "q": "What were these alufim named after?",
+    "o": [
+     "Their provinces",
+     "Their wars",
+     "Their fathers"
+    ]
+   }
+  }
+ },
+ "kept": {}
+}

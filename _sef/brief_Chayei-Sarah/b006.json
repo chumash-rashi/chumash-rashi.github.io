@@ -1,0 +1,198 @@
+{
+ "good": {
+  "24:44.1#0": {
+   "qid": "24:44.1#0",
+   "q": "מה מרבה \"גם\" אתה שתה?",
+   "options": [
+    "אנשיו",
+    "גמליו",
+    "בהמותיו"
+   ],
+   "en": {
+    "q": "What does \"gam\" (also) include?",
+    "o": [
+     "His men",
+     "His camels",
+     "His animals"
+    ]
+   }
+  },
+  "24:44.2#0": {
+   "qid": "24:44.2#0",
+   "q": "מה פרוש \"הכיח\" לפי רש\"י?",
+   "options": [
+    "ברר",
+    "הוכיח",
+    "הביא ראיה"
+   ],
+   "en": {
+    "q": "What does \"hokhiach\" mean per Rashi?",
+    "o": [
+     "Clarified",
+     "Rebuked",
+     "Proved"
+    ]
+   }
+  },
+  "24:45.1#0": {
+   "qid": "24:45.1#0",
+   "q": "\"טרם אכלה\" — באיזה זמן דקדוקי?",
+   "options": [
+    "הווה",
+    "עבר",
+    "עתיד"
+   ],
+   "en": {
+    "q": "\"Terem akhaleh\" — what tense?",
+    "o": [
+     "Present",
+     "Past",
+     "Future"
+    ]
+   }
+  },
+  "24:47.1#0": {
+   "qid": "24:47.1#0",
+   "q": "מדוע שנה אליעזר את סדר הארועים?",
+   "options": [
+    "שלא יתפסוהו",
+    "שכח הסדר",
+    "להדגיש נדיבותה"
+   ],
+   "en": {
+    "q": "Why did Eliezer change the order of events?",
+    "o": [
+     "Avoid being caught",
+     "Forgot the order",
+     "Emphasize her generosity"
+    ]
+   }
+  },
+  "24:49.1#0": {
+   "qid": "24:49.1#0",
+   "q": "\"ימין\" מתיחס לבנות מי?",
+   "options": [
+    "ישמעאל",
+    "לוט",
+    "פרעה"
+   ],
+   "en": {
+    "q": "\"Right\" refers to daughters of whom?",
+    "o": [
+     "Ishmael",
+     "Lot",
+     "Pharaoh"
+    ]
+   }
+  },
+  "24:49.2#0": {
+   "qid": "24:49.2#0",
+   "q": "\"שמאל\" מתיחס לבנות מי?",
+   "options": [
+    "לוט",
+    "ישמעאל",
+    "נחור"
+   ],
+   "en": {
+    "q": "\"Left\" refers to daughters of whom?",
+    "o": [
+     "Lot",
+     "Ishmael",
+     "Nachor"
+    ]
+   }
+  },
+  "24:50.1#0": {
+   "qid": "24:50.1#0",
+   "q": "מדוע נזכר לבן לפני בתואל?",
+   "options": [
+    "קפץ להשיב כרשע",
+    "היה הבכור",
+    "קבל רשות מאביו"
+   ],
+   "en": {
+    "q": "Why is Lavan mentioned before Betuel?",
+    "o": [
+     "Brazenly answered first",
+     "Was firstborn",
+     "Got father's permission"
+    ]
+   }
+  },
+  "24:50.2#0": {
+   "qid": "24:50.2#0",
+   "q": "מה כונת \"לא נוכל דבר אליך\"?",
+   "options": [
+    "אין בידנו לסרב",
+    "צריכים להתיעץ",
+    "המומים מדי"
+   ],
+   "en": {
+    "q": "What does \"we cannot speak to you\" mean?",
+    "o": [
+     "Cannot refuse",
+     "Need to consult",
+     "Too stunned"
+    ]
+   }
+  },
+  "24:53.1#0": {
+   "qid": "24:53.1#0",
+   "q": "מהן \"מגדנות\" לפי רש\"י?",
+   "options": [
+    "פרות ארץ ישראל",
+    "תכשיטים",
+    "בשמים"
+   ],
+   "en": {
+    "q": "What are \"migdanot\" per Rashi?",
+    "o": [
+     "Fruits of Israel",
+     "Jewelry",
+     "Spices"
+    ]
+   }
+  },
+  "24:54.1#0": {
+   "qid": "24:54.1#0",
+   "q": "\"וילינו\" מלמד על כמה לילות?",
+   "options": [
+    "אחד",
+    "כמה",
+    "שבעה"
+   ],
+   "en": {
+    "q": "\"Vayalinu\" indicates how many nights?",
+    "o": [
+     "One",
+     "Several",
+     "Seven"
+    ]
+   }
+  },
+  "24:55.1#0": {
+   "qid": "24:55.1#0",
+   "q": "מדוע לא נזכר בתואל בפסוק?",
+   "options": [
+    "מלאך המיתו",
+    "כבר עזב",
+    "היה זקן מדי"
+   ],
+   "en": {
+    "q": "Why isn't Betuel mentioned in the verse?",
+    "o": [
+     "Angel killed him",
+     "Already left",
+     "Too old"
+    ]
+   }
+  }
+ },
+ "kept": {
+  "24:52.1#0": {
+   "q": null,
+   "options": null,
+   "why": "too long or malformed: one or two words per answer"
+  }
+ }
+}

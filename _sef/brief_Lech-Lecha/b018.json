@@ -1,0 +1,209 @@
+{
+ "good": {
+  "17:14.2#1": {
+   "qid": "17:14.2#1",
+   "q": "מה דין אב שלא מל בנו?",
+   "options": [
+    "עובר בעשה",
+    "נענש בכרת",
+    "פטור לגמרי"
+   ],
+   "en": {
+    "q": "What is the father's liability for not circumcising his son?",
+    "o": [
+     "Positive commandment",
+     "Karet punishment",
+     "Completely exempt"
+    ]
+   }
+  },
+  "17:16.1#0": {
+   "qid": "17:16.1#0",
+   "q": "מהי ברכת \"וברכתי אתה\" לשרה?",
+   "options": [
+    "חזרה לנעוריה",
+    "עושר וכבוד",
+    "אריכות ימים"
+   ],
+   "en": {
+    "q": "What was the blessing of Sarah in 'and I blessed her'?",
+    "o": [
+     "Returned to youth",
+     "Wealth and honor",
+     "Long life"
+    ]
+   }
+  },
+  "17:16.2#0": {
+   "qid": "17:16.2#0",
+   "q": "מהי ברכת \"וברכתיה\" לפי רש\"י?",
+   "options": [
+    "הנקת שדים",
+    "בן צדיק",
+    "ראיית נכדים"
+   ],
+   "en": {
+    "q": "What is the blessing of 'and I blessed her' per Rashi?",
+    "o": [
+     "Nursing ability",
+     "Righteous son",
+     "Seeing grandchildren"
+    ]
+   }
+  },
+  "17:17.1#0": {
+   "qid": "17:17.1#0",
+   "q": "מה פירוש \"ויצחק\" אצל אברהם?",
+   "options": [
+    "שמחה",
+    "לעג",
+    "פחד"
+   ],
+   "en": {
+    "q": "What does 'and he laughed' mean for Avraham?",
+    "o": [
+     "Joy",
+     "Mockery",
+     "Fear"
+    ]
+   }
+  },
+  "17:17.2#0": {
+   "qid": "17:17.2#0",
+   "q": "מה פירוש \"הלבן מאה שנה יולד\"?",
+   "options": [
+    "התפעלות מהחסד",
+    "ספק אם ייוולד",
+    "בקשה להאריך ימים"
+   ],
+   "en": {
+    "q": "What does 'shall a 100-year-old have a child' mean?",
+    "o": [
+     "Amazement at the kindness",
+     "Doubt about the birth",
+     "Request for longevity"
+    ]
+   }
+  },
+  "17:18.2#0": {
+   "qid": "17:18.2#0",
+   "q": "מה פירוש \"יחיה לפניך\"?",
+   "options": [
+    "יחיה ביראת ה'",
+    "יחיה שנים רבות",
+    "יחיה ליד המקדש"
+   ],
+   "en": {
+    "q": "What does 'live before You' mean?",
+    "o": [
+     "Live in God's fear",
+     "Live many years",
+     "Live near the Temple"
+    ]
+   }
+  },
+  "17:14.3#0": {
+   "qid": "17:14.3#0",
+   "q": "\"ונכרתה הנפש\" — מה קורה לו?",
+   "options": [
+    "ערירי ומת מוקדם",
+    "נהרג בסקילה",
+    "גולה לנכר"
+   ],
+   "en": {
+    "q": "\"The soul shall be cut off\" — what happens?",
+    "o": [
+     "childless, early death",
+     "killed by stoning",
+     "exiled abroad"
+    ]
+   }
+  },
+  "17:15.1#0": {
+   "qid": "17:15.1#0",
+   "q": "\"שרי\" משמעותה שרה למי?",
+   "options": [
+    "לאברהם בלבד",
+    "לבני חרן",
+    "לנשים בלבד"
+   ],
+   "en": {
+    "q": "\"Sarai\" means princess to whom?",
+    "o": [
+     "Abraham only",
+     "people of Haran",
+     "women only"
+    ]
+   }
+  },
+  "17:16.2#1": {
+   "qid": "17:16.2#1",
+   "q": "למה הניקה שרה בני אחרות במשתה?",
+   "options": [
+    "להפריך טענת אסופי",
+    "לקיים מצוה",
+    "לרפא חולים"
+   ],
+   "en": {
+    "q": "Why did Sarah nurse others' children at the feast?",
+    "o": [
+     "disprove foundling claim",
+     "fulfill commandment",
+     "heal the sick"
+    ]
+   }
+  },
+  "17:17.1#1": {
+   "qid": "17:17.1#1",
+   "q": "\"ויצחק\" של אברהם לשון מה?",
+   "options": [
+    "שמחה",
+    "בכי",
+    "תפילה"
+   ],
+   "en": {
+    "q": "Abraham's \"laughter\" expresses what?",
+    "o": [
+     "joy",
+     "weeping",
+     "prayer"
+    ]
+   }
+  },
+  "17:17.3#0": {
+   "qid": "17:17.3#0",
+   "q": "למה לידה בגיל תשעים קשה בימי אברהם?",
+   "options": [
+    "נחלש הכוח",
+    "נאסר בהלכה",
+    "שרה נדרה"
+   ],
+   "en": {
+    "q": "Why was birth at ninety difficult in Abraham's era?",
+    "o": [
+     "strength diminished",
+     "forbidden by law",
+     "Sarah vowed"
+    ]
+   }
+  },
+  "17:18.1#0": {
+   "qid": "17:18.1#0",
+   "q": "למה אמר אברהם \"לו ישמעאל יחיה\"?",
+   "options": [
+    "אינו ראוי לשכר",
+    "שונא את שרה",
+    "מעדיף בכור"
+   ],
+   "en": {
+    "q": "Why did Abraham say \"if only Ishmael would live\"?",
+    "o": [
+     "unworthy of reward",
+     "hates Sarah",
+     "prefers firstborn"
+    ]
+   }
+  }
+ },
+ "kept": {}
+}

@@ -1,0 +1,209 @@
+{
+ "good": {
+  "41:56.2#0": {
+   "qid": "41:56.2#0",
+   "q": "מה פירוש \"את כל אשר בהם\"?",
+   "options": [
+    "שיש בהם תבואה",
+    "שהם ריקים",
+    "שיש בהם כסף"
+   ],
+   "en": {
+    "q": "What does 'all that was in them' mean?",
+    "o": [
+     "Had grain",
+     "Were empty",
+     "Had silver"
+    ]
+   }
+  },
+  "41:56.3#0": {
+   "qid": "41:56.3#0",
+   "q": "\"שבר\" משמש בשני לשונות — אלו?",
+   "options": [
+    "מכר וקנין",
+    "שבירה וחלוקה",
+    "מתנה והלוואה"
+   ],
+   "en": {
+    "q": "'Shever' serves two meanings — which?",
+    "o": [
+     "Sale and purchase",
+     "Breaking and division",
+     "Gift and loan"
+    ]
+   }
+  },
+  "41:56.3#1": {
+   "qid": "41:56.3#1",
+   "q": "\"וישבר למצרים\" — באיזה לשון?",
+   "options": [
+    "מכר",
+    "קנין",
+    "שבירה"
+   ],
+   "en": {
+    "q": "'Vayishbor laMitzrayim' — which meaning?",
+    "o": [
+     "Sale",
+     "Purchase",
+     "Breaking"
+    ]
+   }
+  },
+  "41:57.1#0": {
+   "qid": "41:57.1#0",
+   "q": "מה היה צריך לכתוב במקום \"לשבר אל יוסף\"?",
+   "options": [
+    "לשבר מן יוסף",
+    "לקנות מפרעה",
+    "לשבר ממצרים"
+   ],
+   "en": {
+    "q": "What should have been written instead of 'to buy to Yosef'?",
+    "o": [
+     "To buy from Yosef",
+     "To buy from Pharaoh",
+     "To buy from Egypt"
+    ]
+   }
+  },
+  "42:1.1#0": {
+   "qid": "42:1.1#0",
+   "q": "מה ראה יעקב באספקלריא של קודש?",
+   "options": [
+    "שבר במצרים",
+    "יוסף חי",
+    "שיירות תבואה"
+   ],
+   "en": {
+    "q": "What did Yaakov see in holy vision?",
+    "o": [
+     "Hope in Egypt",
+     "Yosef alive",
+     "Grain caravans"
+    ]
+   }
+  },
+  "42:1.1#1": {
+   "qid": "42:1.1#1",
+   "q": "מאיזה פסוק מוכח שיעקב שמע ולא ראה?",
+   "options": [
+    "הנה שמעתי",
+    "וירא יעקב",
+    "וישמע יעקב"
+   ],
+   "en": {
+    "q": "Which verse proves Yaakov heard, not saw?",
+    "o": [
+     "Behold I heard",
+     "And Yaakov saw",
+     "And Yaakov heard"
+    ]
+   }
+  },
+  "42:1.1#2": {
+   "qid": "42:1.1#2",
+   "q": "מה לא נודע ליעקב באספקלריא?",
+   "options": [
+    "שזה יוסף",
+    "שהרעב ארוך",
+    "שבניו יירדו"
+   ],
+   "en": {
+    "q": "What wasn't revealed to Yaakov in the vision?",
+    "o": [
+     "That it's Yosef",
+     "Famine duration",
+     "Sons' descent"
+    ]
+   }
+  },
+  "42:1.1#3": {
+   "qid": "42:1.1#3",
+   "q": "האם ראיית יעקב היתה נבואה ממש?",
+   "options": [
+    "לא",
+    "כן",
+    "ספק"
+   ],
+   "en": {
+    "q": "Was Yaakov's vision an actual prophecy?",
+    "o": [
+     "No",
+     "Yes",
+     "Uncertain"
+    ]
+   }
+  },
+  "42:1.2#0": {
+   "qid": "42:1.2#0",
+   "q": "בפני מי לא רצה יעקב שבניו יראו שבעים?",
+   "options": [
+    "בני ישמעאל ועשו",
+    "המצרים",
+    "הכנענים"
+   ],
+   "en": {
+    "q": "Before whom shouldn't the sons appear satiated?",
+    "o": [
+     "Yishmael and Esav's sons",
+     "Egyptians",
+     "Canaanites"
+    ]
+   }
+  },
+  "42:1.2#1": {
+   "qid": "42:1.2#1",
+   "q": "מה פירוש \"תתראו\" לפי הפירוש השלישי?",
+   "options": [
+    "כחישות",
+    "הסתכלות",
+    "יראה"
+   ],
+   "en": {
+    "q": "What does 'titro'u' mean per the third interpretation?",
+    "o": [
+     "Emaciation",
+     "Gazing",
+     "Fear"
+    ]
+   }
+  },
+  "41:56.3#2": {
+   "qid": "41:56.3#2",
+   "q": "\"שברו לנו מעט אכל\" היא דוגמה ל\"שבר\" בלשון?",
+   "options": [
+    "קנין",
+    "מכר",
+    "הלוואה"
+   ],
+   "en": {
+    "q": "\"Buy us some food\" exemplifies 'shever' as?",
+    "o": [
+     "buying",
+     "selling",
+     "lending"
+    ]
+   }
+  },
+  "41:56.3#3": {
+   "qid": "41:56.3#3",
+   "q": "מאיזה ספר מוכח ש\"שבר\" נאמר גם על יין וחלב?",
+   "options": [
+    "ישעיהו",
+    "ירמיהו",
+    "יחזקאל"
+   ],
+   "en": {
+    "q": "Which book proves 'shever' applies also to wine and milk?",
+    "o": [
+     "Isaiah",
+     "Jeremiah",
+     "Ezekiel"
+    ]
+   }
+  }
+ },
+ "kept": {}
+}

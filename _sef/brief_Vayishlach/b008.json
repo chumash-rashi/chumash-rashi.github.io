@@ -1,0 +1,209 @@
+{
+ "good": {
+  "34:1.1#0": {
+   "qid": "34:1.1#0",
+   "q": "מדוע נקראת דינה \"בת לאה\"?",
+   "options": [
+    "יצאנית",
+    "למדנית",
+    "בכורה"
+   ],
+   "en": {
+    "q": "Why is Dinah called 'daughter of Leah'?",
+    "o": [
+     "Outgoing",
+     "Scholarly",
+     "Firstborn"
+    ]
+   }
+  },
+  "34:2.1#0": {
+   "qid": "34:2.1#0",
+   "q": "\"וישכב אתה\" הוא ביאה באיזה אופן?",
+   "options": [
+    "כדרכה",
+    "שלא כדרכה",
+    "בלי ביאה"
+   ],
+   "en": {
+    "q": "'And he lay with her' — in what manner?",
+    "o": [
+     "Normal way",
+     "Unnatural way",
+     "No intercourse"
+    ]
+   }
+  },
+  "34:2.2#0": {
+   "qid": "34:2.2#0",
+   "q": "\"ויענה\" הוא ביאה באיזה אופן?",
+   "options": [
+    "שלא כדרכה",
+    "כדרכה",
+    "בדברים"
+   ],
+   "en": {
+    "q": "'And he afflicted her' — in what manner?",
+    "o": [
+     "Unnatural way",
+     "Normal way",
+     "Verbally"
+    ]
+   }
+  },
+  "34:3.1#0": {
+   "qid": "34:3.1#0",
+   "q": "במה פיתה שכם את דינה?",
+   "options": [
+    "עיר שלמה",
+    "כבוד מלכותי",
+    "שלום עולמי"
+   ],
+   "en": {
+    "q": "How did Shechem entice Dinah?",
+    "o": [
+     "Entire city",
+     "Royal honor",
+     "World peace"
+    ]
+   }
+  },
+  "34:7.1#0": {
+   "qid": "34:7.1#0",
+   "q": "מי גדרו עצמן מעריות אחרי המבול?",
+   "options": [
+    "האומות",
+    "בני יעקב",
+    "בני נח"
+   ],
+   "en": {
+    "q": "Who fenced themselves from immorality after the flood?",
+    "o": [
+     "The nations",
+     "Jacob's sons",
+     "Noah's sons"
+    ]
+   }
+  },
+  "34:8.1#0": {
+   "qid": "34:8.1#0",
+   "q": "רש\"י מפרש \"חשקה\" כ...?",
+   "options": [
+    "חפצה",
+    "נקשרה",
+    "נדבקה"
+   ],
+   "en": {
+    "q": "Rashi explains 'chashka' as...?",
+    "o": [
+     "Desired",
+     "Bonded",
+     "Clung"
+    ]
+   }
+  },
+  "34:12.1#0": {
+   "qid": "34:12.1#0",
+   "q": "רש\"י מפרש \"מהר\" כ...?",
+   "options": [
+    "כתובה",
+    "מתנות",
+    "מזומן"
+   ],
+   "en": {
+    "q": "Rashi explains 'mohar' as...?",
+    "o": [
+     "Marriage contract",
+     "Gifts",
+     "Cash"
+    ]
+   }
+  },
+  "34:13.1#0": {
+   "qid": "34:13.1#0",
+   "q": "רש\"י מפרש \"במרמה\" כ...?",
+   "options": [
+    "בחכמה",
+    "בשקר",
+    "בכעס"
+   ],
+   "en": {
+    "q": "Rashi explains 'with deceit' as...?",
+    "o": [
+     "With wisdom",
+     "With lies",
+     "With anger"
+    ]
+   }
+  },
+  "34:13.2#0": {
+   "qid": "34:13.2#0",
+   "q": "מדוע מציין הכתוב \"אשר טמא את דינה\"?",
+   "options": [
+    "שלא היתה רמאות",
+    "שכעסו עליו",
+    "שהסכימו לשידוך"
+   ],
+   "en": {
+    "q": "Why does the verse mention 'who defiled Dinah'?",
+    "o": [
+     "No real deceit",
+     "They were angry",
+     "They agreed to marry"
+    ]
+   }
+  },
+  "34:14.1#0": {
+   "qid": "34:14.1#0",
+   "q": "רש\"י מפרש \"חרפה\" כ...?",
+   "options": [
+    "גידוף",
+    "בושה",
+    "עונש"
+   ],
+   "en": {
+    "q": "Rashi explains 'cherpah' as...?",
+    "o": [
+     "Disgrace",
+     "Shame",
+     "Punishment"
+    ]
+   }
+  },
+  "34:15.1#0": {
+   "qid": "34:15.1#0",
+   "q": "רש\"י מפרש \"נאות\" כ...?",
+   "options": [
+    "נתרצה",
+    "נתייפה",
+    "ננוח"
+   ],
+   "en": {
+    "q": "Rashi explains 'ne'ot' as...?",
+    "o": [
+     "Consent",
+     "Beautify",
+     "Rest"
+    ]
+   }
+  },
+  "34:15.2#0": {
+   "qid": "34:15.2#0",
+   "q": "\"להמל\" הוא לשון איזה בניין?",
+   "options": [
+    "נפעל",
+    "פעל",
+    "פיעל"
+   ],
+   "en": {
+    "q": "'Lehimol' is in which grammatical form?",
+    "o": [
+     "Nif'al",
+     "Pa'al",
+     "Pi'el"
+    ]
+   }
+  }
+ },
+ "kept": {}
+}

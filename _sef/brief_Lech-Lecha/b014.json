@@ -1,0 +1,209 @@
+{
+ "good": {
+  "16:2.3#0": {
+   "qid": "16:2.3#0",
+   "q": "\"לקול שרי\" - לאיזה קול שמע אברם?",
+   "options": [
+    "רוח הקודש",
+    "בקשה אישית",
+    "עצת חכמים"
+   ],
+   "en": {
+    "q": "\"To Sarai's voice\" - what voice did Abram heed?",
+    "o": [
+     "Divine inspiration",
+     "Personal request",
+     "Sages' advice"
+    ]
+   }
+  },
+  "16:3.1#0": {
+   "qid": "16:3.1#0",
+   "q": "כיצד \"לקחה\" שרה את הגר?",
+   "options": [
+    "בדברים",
+    "בכוח",
+    "בכסף"
+   ],
+   "en": {
+    "q": "How did Sarah \"take\" Hagar?",
+    "o": [
+     "Persuasion",
+     "By force",
+     "With money"
+    ]
+   }
+  },
+  "16:3.2#0": {
+   "qid": "16:3.2#0",
+   "q": "מה המשמעות של \"מקץ עשר שנים\" לפי רש\"י?",
+   "options": [
+    "מועד לשאת אחרת",
+    "זמן נבואה",
+    "זמן מיציאת מצרים"
+   ],
+   "en": {
+    "q": "What is the significance of \"after ten years\"?",
+    "o": [
+     "Deadline to remarry",
+     "Prophecy timing",
+     "Time since Egypt"
+    ]
+   }
+  },
+  "16:4.1#0": {
+   "qid": "16:4.1#0",
+   "q": "ממתי הרתה הגר לפי רש\"י?",
+   "options": [
+    "ביאה ראשונה",
+    "אחרי זמן רב",
+    "בזכות תפילה"
+   ],
+   "en": {
+    "q": "When did Hagar conceive per Rashi?",
+    "o": [
+     "First encounter",
+     "After long time",
+     "Through prayer"
+    ]
+   }
+  },
+  "16:4.2#0": {
+   "qid": "16:4.2#0",
+   "q": "מדוע זלזלה הגר בשרה לפי רש\"י?",
+   "options": [
+    "אינה צדקת",
+    "זקנה מדי",
+    "מקנאה בה"
+   ],
+   "en": {
+    "q": "Why did Hagar disrespect Sarah per Rashi?",
+    "o": [
+     "Not righteous",
+     "Too old",
+     "Jealous of her"
+    ]
+   }
+  },
+  "16:5.1#0": {
+   "qid": "16:5.1#0",
+   "q": "במה האשימה שרה את תפילת אברם?",
+   "options": [
+    "התפלל רק לעצמו",
+    "לא התפלל כלל",
+    "התפלל לבן מהגר"
+   ],
+   "en": {
+    "q": "What did Sarah blame about Abram's prayer?",
+    "o": [
+     "Prayed only for himself",
+     "Never prayed",
+     "Prayed for Hagar's son"
+    ]
+   }
+  },
+  "16:5.1#1": {
+   "qid": "16:5.1#1",
+   "q": "מהו העוול הנוסף שתלתה שרה באברם?",
+   "options": [
+    "שותק לביזיונה",
+    "מעדיף את הגר",
+    "הפר הבטחה"
+   ],
+   "en": {
+    "q": "What additional wrong did Sarah blame on Abram?",
+    "o": [
+     "Silent at her shame",
+     "Prefers Hagar",
+     "Broke a promise"
+    ]
+   }
+  },
+  "16:5.2#0": {
+   "qid": "16:5.2#0",
+   "q": "מדוע נדרשת \"וביניך\" כרמז לבנים?",
+   "options": [
+    "כתובה מלאה",
+    "מדברת על בנים",
+    "חוזרת פעמיים"
+   ],
+   "en": {
+    "q": "Why is \"uveinekha\" interpreted as hinting to sons?",
+    "o": [
+     "Spelled full",
+     "Discusses sons",
+     "Repeated twice"
+    ]
+   }
+  },
+  "16:5.2#1": {
+   "qid": "16:5.2#1",
+   "q": "מה קרה להריון הראשון של הגר?",
+   "options": [
+    "הפילה",
+    "ברחה במדבר",
+    "נולד ומת"
+   ],
+   "en": {
+    "q": "What happened to Hagar's first pregnancy?",
+    "o": [
+     "Miscarried",
+     "Fled to desert",
+     "Born and died"
+    ]
+   }
+  },
+  "16:6.1#0": {
+   "qid": "16:6.1#0",
+   "q": "מה פירוש \"ותענה שרי\" לפי רש\"י?",
+   "options": [
+    "שעבוד בקושי",
+    "הכאה",
+    "גירוש"
+   ],
+   "en": {
+    "q": "What does \"Sarai afflicted her\" mean per Rashi?",
+    "o": [
+     "Hard labor",
+     "Beating",
+     "Expulsion"
+    ]
+   }
+  },
+  "16:8.1#0": {
+   "qid": "16:8.1#0",
+   "q": "מדוע שאל המלאך \"אימזה באת\" אם ידע?",
+   "options": [
+    "לפתוח שיחה",
+    "לא ידע",
+    "לבדוק אמיתותה"
+   ],
+   "en": {
+    "q": "Why did the angel ask \"where from\" if he knew?",
+    "o": [
+     "Open conversation",
+     "Didn't know",
+     "Test her honesty"
+    ]
+   }
+  },
+  "16:3.3#0": {
+   "qid": "16:3.3#0",
+   "q": "ישיבת חוצה לארץ לענין המנין?",
+   "options": [
+    "אינה עולה",
+    "נחשבת כפול",
+    "מוסיפה שנה"
+   ],
+   "en": {
+    "q": "Does living outside Israel count toward the years?",
+    "o": [
+     "Doesn't count",
+     "Counts double",
+     "Adds a year"
+    ]
+   }
+  }
+ },
+ "kept": {}
+}

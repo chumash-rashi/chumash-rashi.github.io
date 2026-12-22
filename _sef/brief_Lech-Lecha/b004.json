@@ -1,0 +1,209 @@
+{
+ "good": {
+  "13:10.1#0": {
+   "qid": "13:10.1#0",
+   "q": "\"כי כלה משקה\" – מהו המשקה?",
+   "options": [
+    "נחלי מים",
+    "גשמי ברכה",
+    "מעיינות חמים"
+   ],
+   "en": {
+    "q": "\"Ki kulah mashkeh\" – what watering?",
+    "o": [
+     "Water streams",
+     "Blessed rains",
+     "Hot springs"
+    ]
+   }
+  },
+  "13:10.2#0": {
+   "qid": "13:10.2#0",
+   "q": "\"לפני שחת ה'\" מלמד שהמישור היה פורה לפני –",
+   "options": [
+    "החורבן",
+    "המבול",
+    "הרעב"
+   ],
+   "en": {
+    "q": "\"Before God destroyed\" teaches the plain was fertile before –",
+    "o": [
+     "The destruction",
+     "The flood",
+     "The famine"
+    ]
+   }
+  },
+  "13:10.3#0": {
+   "qid": "13:10.3#0",
+   "q": "\"כגן ה'\" – במה דומה הככר לגן?",
+   "options": [
+    "באילנות",
+    "בנהרות",
+    "בחיות"
+   ],
+   "en": {
+    "q": "\"Like God's garden\" – in what way?",
+    "o": [
+     "Trees",
+     "Rivers",
+     "Animals"
+    ]
+   }
+  },
+  "13:10.4#0": {
+   "qid": "13:10.4#0",
+   "q": "\"כארץ מצרים\" – במה דומה הככר למצרים?",
+   "options": [
+    "בזרעים",
+    "באילנות",
+    "בנהרות"
+   ],
+   "en": {
+    "q": "\"Like Egypt\" – in what way?",
+    "o": [
+     "Seeds",
+     "Trees",
+     "Rivers"
+    ]
+   }
+  },
+  "13:10.5#0": {
+   "qid": "13:10.5#0",
+   "q": "\"באכה צער\" בפשט פירושו –",
+   "options": [
+    "עד צער",
+    "לפני צער",
+    "מתוך צער"
+   ],
+   "en": {
+    "q": "\"Bo'akha Tzo'ar\" literally means –",
+    "o": [
+     "Up to Tzo'ar",
+     "Before Tzo'ar",
+     "From within Tzo'ar"
+    ]
+   }
+  },
+  "13:10.5#1": {
+   "qid": "13:10.5#1",
+   "q": "לפי המדרש, לוט בחר במקום כי תושביו היו –",
+   "options": [
+    "שטופי זמה",
+    "עשירים מאוד",
+    "לוחמים גיבורים"
+   ],
+   "en": {
+    "q": "Per Midrash, Lot chose the place because its people were –",
+    "o": [
+     "Immoral",
+     "Very wealthy",
+     "Mighty warriors"
+    ]
+   }
+  },
+  "13:11.1#0": {
+   "qid": "13:11.1#0",
+   "q": "\"ככר\" הירדן פירושו –",
+   "options": [
+    "מישור",
+    "עיר",
+    "הר"
+   ],
+   "en": {
+    "q": "\"Kikar\" of the Jordan means –",
+    "o": [
+     "Plain",
+     "City",
+     "Mountain"
+    ]
+   }
+  },
+  "13:11.2#0": {
+   "qid": "13:11.2#0",
+   "q": "\"ויסע לוט מקדם\" בפשט – לאיזה כיוון נסע?",
+   "options": [
+    "למערב",
+    "למזרח",
+    "לדרום"
+   ],
+   "en": {
+    "q": "\"Lot journeyed from the east\" – which direction?",
+    "o": [
+     "Westward",
+     "Eastward",
+     "Southward"
+    ]
+   }
+  },
+  "13:11.2#1": {
+   "qid": "13:11.2#1",
+   "q": "לפי המדרש, \"מקדם\" – ממה הסיע לוט עצמו?",
+   "options": [
+    "מקדמונו של עולם",
+    "מארץ קדם",
+    "ממזרח הירדן"
+   ],
+   "en": {
+    "q": "Per Midrash, \"mikedem\" – from what did Lot remove himself?",
+    "o": [
+     "God",
+     "Eastern land",
+     "East of Jordan"
+    ]
+   }
+  },
+  "13:12.1#0": {
+   "qid": "13:12.1#0",
+   "q": "\"ויאהל עדסדם\" – למי נטה אוהלים?",
+   "options": [
+    "לרועיו ולמקנהו",
+    "לאשתו ולבנותיו",
+    "לאורחים ולעוברים"
+   ],
+   "en": {
+    "q": "\"He tented toward Sodom\" – for whom?",
+    "o": [
+     "His shepherds and flocks",
+     "His wife and daughters",
+     "Guests and travelers"
+    ]
+   }
+  },
+  "13:13.2#0": {
+   "qid": "13:13.2#0",
+   "q": "אנשי סדום היו \"רעים\" –",
+   "options": [
+    "בגופם",
+    "בממונם",
+    "בדיבורם"
+   ],
+   "en": {
+    "q": "The people of Sodom were \"evil\" –",
+    "o": [
+     "Physically",
+     "Financially",
+     "Verbally"
+    ]
+   }
+  },
+  "13:13.1#0": {
+   "qid": "13:13.1#0",
+   "q": "מה לומדים מציון רשעת סדום כאן?",
+   "options": [
+    "לוט לא נמנע",
+    "לוט לא ידע",
+    "אברם סירב"
+   ],
+   "en": {
+    "q": "What do we learn from mentioning Sodom's wickedness here?",
+    "o": [
+     "Lot stayed anyway",
+     "Lot didn't know",
+     "Abram refused"
+    ]
+   }
+  }
+ },
+ "kept": {}
+}

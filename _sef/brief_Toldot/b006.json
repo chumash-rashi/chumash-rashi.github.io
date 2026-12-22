@@ -1,0 +1,209 @@
+{
+ "good": {
+  "26:13.1#0": {
+   "qid": "26:13.1#0",
+   "q": "עושר יצחק נמשל לזבל של?",
+   "options": [
+    "פרדותיו",
+    "גמליו",
+    "כבשיו"
+   ],
+   "en": {
+    "q": "Yitzchak's wealth was compared to dung of?",
+    "o": [
+     "His mules",
+     "His camels",
+     "His sheep"
+    ]
+   }
+  },
+  "26:14.1#0": {
+   "qid": "26:14.1#0",
+   "q": "\"עבדה\" מורה על כמה מלאכות?",
+   "options": [
+    "רבות",
+    "אחת",
+    "שלוש"
+   ],
+   "en": {
+    "q": "\"Avdah\" indicates how many tasks?",
+    "o": [
+     "Many",
+     "One",
+     "Three"
+    ]
+   }
+  },
+  "26:15.1#0": {
+   "qid": "26:15.1#0",
+   "q": "הבארות תקלה לפלשתים מפני מה?",
+   "options": [
+    "גייסות",
+    "שריפות",
+    "מגפות"
+   ],
+   "en": {
+    "q": "The wells were a hazard because of?",
+    "o": [
+     "Armies",
+     "Fires",
+     "Plagues"
+    ]
+   }
+  },
+  "26:15.1#1": {
+   "qid": "26:15.1#1",
+   "q": "\"טמונון\" בתרגום \"סתמום\" - לשון מה?",
+   "options": [
+    "סתימה",
+    "הטמנה",
+    "טומאה"
+   ],
+   "en": {
+    "q": "\"Tamnunun\" translating \"setamum\" means?",
+    "o": [
+     "Blocking",
+     "Hiding",
+     "Defilement"
+    ]
+   }
+  },
+  "26:17.1#0": {
+   "qid": "26:17.1#0",
+   "q": "\"בנחל גרר\" - קרוב או רחוק מהעיר?",
+   "options": [
+    "רחוק",
+    "קרוב",
+    "בתוכה"
+   ],
+   "en": {
+    "q": "\"In Nachal Gerar\" - near or far from the city?",
+    "o": [
+     "Far",
+     "Near",
+     "Inside"
+    ]
+   }
+  },
+  "26:18.1#0": {
+   "qid": "26:18.1#0",
+   "q": "\"וישב ויחפר\" - בארות של מי?",
+   "options": [
+    "אברהם",
+    "אבימלך",
+    "לוט"
+   ],
+   "en": {
+    "q": "\"He re-dug\" - whose wells?",
+    "o": [
+     "Avraham",
+     "Avimelech",
+     "Lot"
+    ]
+   }
+  },
+  "26:20.1#0": {
+   "qid": "26:20.1#0",
+   "q": "מה פירוש \"עשק\"?",
+   "options": [
+    "ערעור",
+    "גזל",
+    "עמל"
+   ],
+   "en": {
+    "q": "What does \"Esek\" mean?",
+    "o": [
+     "Contention",
+     "Robbery",
+     "Toil"
+    ]
+   }
+  },
+  "26:20.2#0": {
+   "qid": "26:20.2#0",
+   "q": "\"התעשקו עמו\" - לשון מה?",
+   "options": [
+    "מריבה",
+    "גזל",
+    "עזרה"
+   ],
+   "en": {
+    "q": "\"Hit'aseku imo\" means?",
+    "o": [
+     "Quarrel",
+     "Robbery",
+     "Help"
+    ]
+   }
+  },
+  "26:21.1#0": {
+   "qid": "26:21.1#0",
+   "q": "מה פירוש השם \"שטנה\"?",
+   "options": [
+    "הפרעה",
+    "חורבן",
+    "גלות"
+   ],
+   "en": {
+    "q": "What does the name \"Sitnah\" mean?",
+    "o": [
+     "Obstruction",
+     "Destruction",
+     "Exile"
+    ]
+   }
+  },
+  "26:22.1#0": {
+   "qid": "26:22.1#0",
+   "q": "\"ופרינו\" בתרגום - לשון מה?",
+   "options": [
+    "ריבוי",
+    "פירות",
+    "פיזור"
+   ],
+   "en": {
+    "q": "\"U'farinu\" in Targum means?",
+    "o": [
+     "Multiplication",
+     "Fruits",
+     "Dispersal"
+    ]
+   }
+  },
+  "26:26.1#0": {
+   "qid": "26:26.1#0",
+   "q": "מ׳ של \"מרעהו\" לפי רש״י במשמעות?",
+   "options": [
+    "מן",
+    "שורש",
+    "כינוי"
+   ],
+   "en": {
+    "q": "The mem in \"mere'ehu\" per Rashi means?",
+    "o": [
+     "From",
+     "Root letter",
+     "Pronoun"
+    ]
+   }
+  },
+  "26:26.1#1": {
+   "qid": "26:26.1#1",
+   "q": "מדוע נדחה הפירוש שמ׳ של \"מרעהו\" משורש?",
+   "options": [
+    "אין דרך ארץ",
+    "אין דוגמה במקרא",
+    "הדקדוק שגוי"
+   ],
+   "en": {
+    "q": "Why reject the reading of mem as root?",
+    "o": [
+     "Disrespectful to royalty",
+     "No biblical parallel",
+     "Bad grammar"
+    ]
+   }
+  }
+ },
+ "kept": {}
+}

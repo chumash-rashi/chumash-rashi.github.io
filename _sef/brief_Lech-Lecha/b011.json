@@ -1,0 +1,209 @@
+{
+ "good": {
+  "15:9.1#0": {
+   "qid": "15:9.1#0",
+   "q": "כמה עגלים ב\"עגלה משלשת\"?",
+   "options": [
+    "שלושה",
+    "אחת",
+    "שתיים"
+   ],
+   "en": {
+    "q": "How many calves in \"a triple heifer\"?",
+    "o": [
+     "Three",
+     "One",
+     "Two"
+    ]
+   }
+  },
+  "15:9.2#0": {
+   "qid": "15:9.2#0",
+   "q": "\"עז משלשת\" רומזת לשעיר הנעשה ב...?",
+   "options": [
+    "פנים",
+    "חוץ",
+    "במדבר"
+   ],
+   "en": {
+    "q": "\"Triple goat\" hints to the inner...?",
+    "o": [
+     "Goat",
+     "Outer",
+     "Desert"
+    ]
+   }
+  },
+  "15:9.3#0": {
+   "qid": "15:9.3#0",
+   "q": "\"איל משלש\" רומז לאשם ודאי, אשם תלוי ו...?",
+   "options": [
+    "כבשת חטאת",
+    "עולת תמיד",
+    "שעיר נשיא"
+   ],
+   "en": {
+    "q": "\"Triple ram\" hints to guilt, doubtful guilt, and...?",
+    "o": [
+     "Sin ewe-lamb",
+     "Daily offering",
+     "Prince's goat"
+    ]
+   }
+  },
+  "15:9.4#0": {
+   "qid": "15:9.4#0",
+   "q": "מהו \"גוזל\" לפי רש\"י?",
+   "options": [
+    "בן יונה",
+    "אפרוח תור",
+    "אפרוח נשר"
+   ],
+   "en": {
+    "q": "What is \"gozal\" according to Rashi?",
+    "o": [
+     "Young pigeon",
+     "Turtledove chick",
+     "Eagle chick"
+    ]
+   }
+  },
+  "15:10.1#0": {
+   "qid": "15:10.1#0",
+   "q": "מדוע ביתר אברם את הבהמות?",
+   "options": [
+    "כריתת ברית",
+    "הקרבת קרבן",
+    "חלוקת הארץ"
+   ],
+   "en": {
+    "q": "Why did Abram split the animals?",
+    "o": [
+     "Covenant rite",
+     "Sacrificial offering",
+     "Land division"
+    ]
+   }
+  },
+  "15:10.2#0": {
+   "qid": "15:10.2#0",
+   "q": "ישראל נמשלו לאיזה עוף?",
+   "options": [
+    "יונה",
+    "נשר",
+    "תור"
+   ],
+   "en": {
+    "q": "Israel is compared to which bird?",
+    "o": [
+     "Dove",
+     "Eagle",
+     "Turtledove"
+    ]
+   }
+  },
+  "15:11.1#0": {
+   "qid": "15:11.1#0",
+   "q": "מדוע נקרא העוף \"עיט\"?",
+   "options": [
+    "שעט לנבלות",
+    "שעף גבוה",
+    "שקולו עז"
+   ],
+   "en": {
+    "q": "Why is the bird called \"ayit\"?",
+    "o": [
+     "Swoops on carrion",
+     "Flies high",
+     "Has loud call"
+    ]
+   }
+  },
+  "15:11.2#0": {
+   "qid": "15:11.2#0",
+   "q": "התרגום הנכון של \"הפגרים\" הוא?",
+   "options": [
+    "פגליא",
+    "פלגיא",
+    "נבליא"
+   ],
+   "en": {
+    "q": "The correct translation of \"the carcasses\" is?",
+    "o": [
+     "Paglaya",
+     "Palgaya",
+     "Niblaya"
+    ]
+   }
+  },
+  "15:11.3#0": {
+   "qid": "15:11.3#0",
+   "q": "\"וישב\" הוא לשון...?",
+   "options": [
+    "נשיבה והפרחה",
+    "ישיבה ושמירה",
+    "השבה למקום"
+   ],
+   "en": {
+    "q": "\"Vayashev\" means...?",
+    "o": [
+     "Blowing away",
+     "Sitting guard",
+     "Returning"
+    ]
+   }
+  },
+  "15:11.3#1": {
+   "qid": "15:11.3#1",
+   "q": "הברחת העיט רומזת שדוד לא יכלה האומות עד בוא...?",
+   "options": [
+    "המשיח",
+    "שלמה",
+    "אליהו"
+   ],
+   "en": {
+    "q": "Chasing the bird hints David can't finish nations until...?",
+    "o": [
+     "Messiah",
+     "Solomon",
+     "Elijah"
+    ]
+   }
+  },
+  "15:12.1#0": {
+   "qid": "15:12.1#0",
+   "q": "\"אימה חשכה\" רומזת ל...?",
+   "options": [
+    "צרות הגלויות",
+    "מלחמת המלכים",
+    "חשכת השקיעה"
+   ],
+   "en": {
+    "q": "\"Dread and darkness\" symbolize...?",
+    "o": [
+     "Exiles' suffering",
+     "Kings' war",
+     "Sunset darkness"
+    ]
+   }
+  },
+  "15:13.1#0": {
+   "qid": "15:13.1#0",
+   "q": "ארבע מאות שנה נמנות מלידת...?",
+   "options": [
+    "יצחק",
+    "יעקב",
+    "משה"
+   ],
+   "en": {
+    "q": "The 400 years are counted from the birth of...?",
+    "o": [
+     "Isaac",
+     "Jacob",
+     "Moses"
+    ]
+   }
+  }
+ },
+ "kept": {}
+}

@@ -1,0 +1,209 @@
+{
+ "good": {
+  "15:13.1#1": {
+   "qid": "15:13.1#1",
+   "q": "כמה שנות קהת, עמרם ומשה לכל היותר?",
+   "options": [
+    "שלוש-מאות-וחמישים",
+    "ארבע-מאות",
+    "מאתיים-ועשר"
+   ],
+   "en": {
+    "q": "Max total years of Kohath, Amram & Moses?",
+    "o": [
+     "350",
+     "400",
+     "210"
+    ]
+   }
+  },
+  "15:13.2#0": {
+   "qid": "15:13.2#0",
+   "q": "\"בארץ לא להם\" – הגרות החלה מלידת מי?",
+   "options": [
+    "יצחק",
+    "יעקב",
+    "משה"
+   ],
+   "en": {
+    "q": "\"In a land not theirs\" – exile began from whose birth?",
+    "o": [
+     "Isaac",
+     "Jacob",
+     "Moses"
+    ]
+   }
+  },
+  "15:14.1#0": {
+   "qid": "15:14.1#0",
+   "q": "\"וגם\" מרבה את מי לפי רש\"י?",
+   "options": [
+    "ארבע מלכויות",
+    "עשרת השבטים",
+    "שבעים אומות"
+   ],
+   "en": {
+    "q": "\"And also\" includes whom per Rashi?",
+    "o": [
+     "Four kingdoms",
+     "Ten tribes",
+     "Seventy nations"
+    ]
+   }
+  },
+  "15:14.2#0": {
+   "qid": "15:14.2#0",
+   "q": "\"דן אנכי\" – במה ידון ה' את מצרים?",
+   "options": [
+    "עשר מכות",
+    "טביעה בים",
+    "רעב ודבר"
+   ],
+   "en": {
+    "q": "\"I will judge\" – how will God judge Egypt?",
+    "o": [
+     "Ten plagues",
+     "Drowning at sea",
+     "Famine and plague"
+    ]
+   }
+  },
+  "15:14.3#0": {
+   "qid": "15:14.3#0",
+   "q": "\"רכש גדול\" היינו מה לפי רש\"י?",
+   "options": [
+    "ממון",
+    "בהמות",
+    "כבוד"
+   ],
+   "en": {
+    "q": "\"Great wealth\" means what per Rashi?",
+    "o": [
+     "Money",
+     "Livestock",
+     "Honor"
+    ]
+   }
+  },
+  "15:15.1#0": {
+   "qid": "15:15.1#0",
+   "q": "\"ואתה תבוא\" – אברם לא יראה מה?",
+   "options": [
+    "הצרות",
+    "הגאולה",
+    "הירושה"
+   ],
+   "en": {
+    "q": "\"And you shall come\" – Abram won't see what?",
+    "o": [
+     "The suffering",
+     "The redemption",
+     "The inheritance"
+    ]
+   }
+  },
+  "15:15.2#0": {
+   "qid": "15:15.2#0",
+   "q": "\"אל אבותיך\" מלמד שתרח עשה מה?",
+   "options": [
+    "תשובה",
+    "ברית",
+    "נבואה"
+   ],
+   "en": {
+    "q": "\"To your fathers\" teaches that Terah did what?",
+    "o": [
+     "Repentance",
+     "Covenant",
+     "Prophecy"
+    ]
+   }
+  },
+  "15:15.3#0": {
+   "qid": "15:15.3#0",
+   "q": "\"שיבה טובה\" – מי יעשה תשובה בימיו?",
+   "options": [
+    "ישמעאל",
+    "עשו",
+    "לוט"
+   ],
+   "en": {
+    "q": "\"Good old age\" – who repents in his lifetime?",
+    "o": [
+     "Ishmael",
+     "Esau",
+     "Lot"
+    ]
+   }
+  },
+  "15:15.3#1": {
+   "qid": "15:15.3#1",
+   "q": "אברהם מת חמש שנים מוקדם כדי שלא יראה את מי?",
+   "options": [
+    "עשו",
+    "ישמעאל",
+    "יעקב"
+   ],
+   "en": {
+    "q": "Abraham died five years early to not see whom?",
+    "o": [
+     "Esau",
+     "Ishmael",
+     "Jacob"
+    ]
+   }
+  },
+  "15:16.1#0": {
+   "qid": "15:16.1#0",
+   "q": "מי הוא הדור הרביעי שישוב לארץ?",
+   "options": [
+    "כלב",
+    "משה",
+    "יהושע"
+   ],
+   "en": {
+    "q": "Who is the fourth generation returning to the land?",
+    "o": [
+     "Caleb",
+     "Moses",
+     "Joshua"
+    ]
+   }
+  },
+  "15:16.2#0": {
+   "qid": "15:16.2#0",
+   "q": "מדוע ה' ממתין לעון האמורי?",
+   "options": [
+    "שתתמלא סאתם",
+    "שישראל יתחזקו",
+    "שיחזרו בתשובה"
+   ],
+   "en": {
+    "q": "Why does God wait for the Amorites' sin?",
+    "o": [
+     "Their measure fills",
+     "Israel strengthens",
+     "They repent"
+    ]
+   }
+  },
+  "15:17.1#0": {
+   "qid": "15:17.1#0",
+   "q": "\"ויהי השמש באה\" – מה פירוש \"ויהי\"?",
+   "options": [
+    "קרה הדבר",
+    "נבראה מחדש",
+    "זמן רב אחרי"
+   ],
+   "en": {
+    "q": "\"And it was the sun setting\" – what does \"vayehi\" mean?",
+    "o": [
+     "It happened",
+     "Was created anew",
+     "Long time after"
+    ]
+   }
+  }
+ },
+ "kept": {}
+}

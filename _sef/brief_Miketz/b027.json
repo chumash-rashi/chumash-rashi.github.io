@@ -1,0 +1,209 @@
+{
+ "good": {
+  "43:18.4#6": {
+   "qid": "43:18.4#6",
+   "q": "כיצד תרגם אונקלוס \"להתגלל\" לפי רש\"י?",
+   "options": [
+    "להתעולל",
+    "להתגולל",
+    "להתנפל"
+   ],
+   "en": {
+    "q": "How did Onkelos translate 'lehitgalel' per Rashi?",
+    "o": [
+     "to oppress",
+     "to roll upon",
+     "to attack"
+    ]
+   }
+  },
+  "43:18.4#7": {
+   "qid": "43:18.4#7",
+   "q": "\"גלת הזהב\" מאיזה ספר?",
+   "options": [
+    "קהלת",
+    "משלי",
+    "דניאל"
+   ],
+   "en": {
+    "q": "\"Gulat hazahav\" is from which book?",
+    "o": [
+     "Ecclesiastes",
+     "Proverbs",
+     "Daniel"
+    ]
+   }
+  },
+  "43:20.1#0": {
+   "qid": "43:20.1#0",
+   "q": "\"בי\" לפי רש\"י היא לשון?",
+   "options": [
+    "תחנונים",
+    "שבועה",
+    "פנייה"
+   ],
+   "en": {
+    "q": "\"Bi\" according to Rashi is a term of?",
+    "o": [
+     "supplication",
+     "oath",
+     "address"
+    ]
+   }
+  },
+  "43:20.1#1": {
+   "qid": "43:20.1#1",
+   "q": "\"ביא ביא\" מאילו מסכתות?",
+   "options": [
+    "יבמות וסנהדרין",
+    "שבת וסנהדרין",
+    "יבמות וגיטין"
+   ],
+   "en": {
+    "q": "\"Biya biya\" from which tractates?",
+    "o": [
+     "Yevamot & Sanhedrin",
+     "Shabbat & Sanhedrin",
+     "Yevamot & Gittin"
+    ]
+   }
+  },
+  "43:20.2#0": {
+   "qid": "43:20.2#0",
+   "q": "\"ירד ירדנו\" — ירידה במה?",
+   "options": [
+    "מעמד",
+    "גובה",
+    "קדושה"
+   ],
+   "en": {
+    "q": "\"Yarod yaradnu\" — decline in what?",
+    "o": [
+     "status",
+     "altitude",
+     "holiness"
+    ]
+   }
+  },
+  "43:20.2#1": {
+   "qid": "43:20.2#1",
+   "q": "מקור דרשת \"ירד ירדנו\"?",
+   "options": [
+    "בראשית רבה",
+    "תנחומא",
+    "מדרש אגדה"
+   ],
+   "en": {
+    "q": "Source for the drasha on 'yarod yaradnu'?",
+    "o": [
+     "Bereishit Rabbah",
+     "Tanchuma",
+     "Midrash Aggadah"
+    ]
+   }
+  },
+  "43:23.1#0": {
+   "qid": "43:23.1#0",
+   "q": "\"ואלהי אביכם\" נאמר בזכות מי?",
+   "options": [
+    "אביהם",
+    "משה",
+    "אברהם"
+   ],
+   "en": {
+    "q": "\"God of your father\" invokes whose merit?",
+    "o": [
+     "their father",
+     "Moses",
+     "Abraham"
+    ]
+   }
+  },
+  "43:24.1#0": {
+   "qid": "43:24.1#0",
+   "q": "מדוע נכתבה הבאה אחר הבאה?",
+   "options": [
+    "דחפוהו החוצה",
+    "סירבו להיכנס",
+    "המתינו להזמנה"
+   ],
+   "en": {
+    "q": "Why is entry mentioned twice?",
+    "o": [
+     "they pushed him out",
+     "they refused entry",
+     "they awaited invitation"
+    ]
+   }
+  },
+  "43:24.1#1": {
+   "qid": "43:24.1#1",
+   "q": "היכן דיברו האחים אל הממונה?",
+   "options": [
+    "פתח הבית",
+    "תוך הבית",
+    "חצר הבית"
+   ],
+   "en": {
+    "q": "Where did the brothers speak to the steward?",
+    "o": [
+     "house entrance",
+     "inside the house",
+     "house courtyard"
+    ]
+   }
+  },
+  "43:24.1#2": {
+   "qid": "43:24.1#2",
+   "q": "מה עשו האחים כששמעו \"שלום לכם\"?",
+   "options": [
+    "נמשכו אחריו",
+    "נכנסו מיד",
+    "עמדו במקומם"
+   ],
+   "en": {
+    "q": "What did the brothers do after hearing 'peace'?",
+    "o": [
+     "followed him",
+     "entered immediately",
+     "stood in place"
+    ]
+   }
+  },
+  "43:25.1#0": {
+   "qid": "43:25.1#0",
+   "q": "כיצד הכינו האחים את המנחה?",
+   "options": [
+    "עיטרוה בכלים",
+    "עטפוה בבדים",
+    "הוסיפו מתנות"
+   ],
+   "en": {
+    "q": "How did the brothers prepare the gift?",
+    "o": [
+     "adorned with vessels",
+     "wrapped in fabrics",
+     "added gifts"
+    ]
+   }
+  },
+  "43:25.1#1": {
+   "qid": "43:25.1#1",
+   "q": "רש\"י מפרש \"ויכינו\" במילה?",
+   "options": [
+    "הזמינו",
+    "סידרו",
+    "תיקנו"
+   ],
+   "en": {
+    "q": "Rashi explains 'vayakhinu' as?",
+    "o": [
+     "prepared",
+     "arranged",
+     "repaired"
+    ]
+   }
+  }
+ },
+ "kept": {}
+}

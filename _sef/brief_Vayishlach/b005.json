@@ -1,0 +1,209 @@
+{
+ "good": {
+  "33:4.2#1": {
+   "qid": "33:4.2#1",
+   "q": "לפי רשב״י, מה נכמרו אצל עשו באותה שעה?",
+   "options": [
+    "רחמיו",
+    "כעסיו",
+    "פחדיו"
+   ],
+   "en": {
+    "q": "According to R' Shimon, what was stirred in Esav?",
+    "o": [
+     "His mercy",
+     "His anger",
+     "His fears"
+    ]
+   }
+  },
+  "33:5.1#0": {
+   "qid": "33:5.1#0",
+   "q": "\"מי אלה לך\" — \"לך\" במשמעות...",
+   "options": [
+    "שייכות",
+    "הליכה",
+    "שליחות"
+   ],
+   "en": {
+    "q": "'Mi eleh lakh' — 'lakh' means...",
+    "o": [
+     "Belonging",
+     "Walking",
+     "Mission"
+    ]
+   }
+  },
+  "33:7.1#0": {
+   "qid": "33:7.1#0",
+   "q": "יוסף נגש לפני רחל למנוע מעשו...",
+   "options": [
+    "הסתכלות",
+    "דיבור",
+    "נגיעה"
+   ],
+   "en": {
+    "q": "Joseph went before Rachel to prevent Esav from...",
+    "o": [
+     "Looking",
+     "Speaking",
+     "Touching"
+    ]
+   }
+  },
+  "33:7.1#1": {
+   "qid": "33:7.1#1",
+   "q": "יוסף זכה בזכות זו לברכת...",
+   "options": [
+    "עלי עין",
+    "פרי בטן",
+    "ראשית און"
+   ],
+   "en": {
+    "q": "Joseph merited the blessing of...",
+    "o": [
+     "Alei ayin",
+     "Pri veten",
+     "Reishit on"
+    ]
+   }
+  },
+  "33:8.1#0": {
+   "qid": "33:8.1#0",
+   "q": "המלאכים חדלו כששמעו שעשו הוא...",
+   "options": [
+    "אחי יעקב",
+    "בן יצחק",
+    "נכד אברהם"
+   ],
+   "en": {
+    "q": "Angels stopped when they heard Esav is...",
+    "o": [
+     "Jacob's brother",
+     "Isaac's son",
+     "Abraham's grandson"
+    ]
+   }
+  },
+  "33:9.1#0": {
+   "qid": "33:9.1#0",
+   "q": "\"יהי לך אשר לך\" — עשו הודה על...",
+   "options": [
+    "הברכות",
+    "המנחה",
+    "הבכורה"
+   ],
+   "en": {
+    "q": "'Let you have what is yours' — Esav acknowledged the...",
+    "o": [
+     "Blessings",
+     "Gift",
+     "Birthright"
+    ]
+   }
+  },
+  "33:10.1#0": {
+   "qid": "33:10.1#0",
+   "q": "\"אל נא\" פירושו אל נא...",
+   "options": [
+    "תאמר כן",
+    "תכעס",
+    "תלך"
+   ],
+   "en": {
+    "q": "'Al na' means please don't...",
+    "o": [
+     "Say that",
+     "Get angry",
+     "Leave"
+    ]
+   }
+  },
+  "33:10.2#0": {
+   "qid": "33:10.2#0",
+   "q": "יעקב השווה פני עשו לפני אלהים כי ראה...",
+   "options": [
+    "שרו",
+    "חסדו",
+    "גבורתו"
+   ],
+   "en": {
+    "q": "Jacob compared Esav's face to God's because he saw his...",
+    "o": [
+     "Angel",
+     "Kindness",
+     "Might"
+    ]
+   }
+  },
+  "33:10.2#1": {
+   "qid": "33:10.2#1",
+   "q": "יעקב הזכיר לעשו ראיית מלאך כדי...",
+   "options": [
+    "להפחידו",
+    "לכבדו",
+    "לנחמו"
+   ],
+   "en": {
+    "q": "Jacob mentioned the angel to...",
+    "o": [
+     "Frighten him",
+     "Honor him",
+     "Comfort him"
+    ]
+   }
+  },
+  "33:10.3#0": {
+   "qid": "33:10.3#0",
+   "q": "רש״י מפרש \"ותרצני\" כלשון...",
+   "options": [
+    "פיוס",
+    "אהבה",
+    "ציווי"
+   ],
+   "en": {
+    "q": "Rashi explains 'vatirtzeni' as...",
+    "o": [
+     "Appeasement",
+     "Love",
+     "Command"
+    ]
+   }
+  },
+  "33:11.1#0": {
+   "qid": "33:11.1#0",
+   "q": "יעקב קרא למנחתו \"ברכתי\" כי היא ברכת...",
+   "options": [
+    "שלום",
+    "עושר",
+    "תודה"
+   ],
+   "en": {
+    "q": "Jacob called his gift 'my blessing' as it's a blessing of...",
+    "o": [
+     "Greeting",
+     "Wealth",
+     "Thanks"
+    ]
+   }
+  },
+  "33:11.2#0": {
+   "qid": "33:11.2#0",
+   "q": "\"אשר הבאת לך\" מדגיש שעשו לא...",
+   "options": [
+    "טרח",
+    "ביקש",
+    "ידע"
+   ],
+   "en": {
+    "q": "'Asher huvat lakh' emphasizes Esav didn't...",
+    "o": [
+     "Toil",
+     "Ask",
+     "Know"
+    ]
+   }
+  }
+ },
+ "kept": {}
+}

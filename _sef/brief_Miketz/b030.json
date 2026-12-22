@@ -1,0 +1,209 @@
+{
+ "good": {
+  "43:30.2#0": {
+   "qid": "43:30.2#0",
+   "q": "מה פירוש \"נכמרו\" לפי רש\"י?",
+   "options": [
+    "נתחממו",
+    "נשברו",
+    "נמסו"
+   ],
+   "en": {
+    "q": "What does \"nikhmeru\" mean according to Rashi?",
+    "o": [
+     "Heated up",
+     "Shattered",
+     "Melted"
+    ]
+   }
+  },
+  "43:30.2#1": {
+   "qid": "43:30.2#1",
+   "q": "מהו הביטוי הארמי ל\"נכמרו\" לפי רש\"י?",
+   "options": [
+    "במכמר בשרא",
+    "בחמימות בשרא",
+    "במבשל בשרא"
+   ],
+   "en": {
+    "q": "What is the Aramaic expression for \"nikhmeru\"?",
+    "o": [
+     "Bemakhmar bisra",
+     "Bechamimut bisra",
+     "Bemvashel bisra"
+    ]
+   }
+  },
+  "43:30.2#2": {
+   "qid": "43:30.2#2",
+   "q": "מאיזה ספר הפסוק \"עורנו כתנור נכמרו\"?",
+   "options": [
+    "איכה",
+    "תהלים",
+    "ישעיה"
+   ],
+   "en": {
+    "q": "From which book is \"our skin like an oven\"?",
+    "o": [
+     "Lamentations",
+     "Psalms",
+     "Isaiah"
+    ]
+   }
+  },
+  "43:30.2#3": {
+   "qid": "43:30.2#3",
+   "q": "מה קרה לעור לפי הפסוק באיכה?",
+   "options": [
+    "נקמט",
+    "נסדק",
+    "נשחר"
+   ],
+   "en": {
+    "q": "What happened to the skin per Lamentations?",
+    "o": [
+     "Shriveled",
+     "Cracked",
+     "Blackened"
+    ]
+   }
+  },
+  "43:30.2#4": {
+   "qid": "43:30.2#4",
+   "q": "מה גרם לעור להיקמט לפי רש\"י?",
+   "options": [
+    "זלעפות רעב",
+    "חום השמש",
+    "עבודת פרך"
+   ],
+   "en": {
+    "q": "What caused the skin to shrivel per Rashi?",
+    "o": [
+     "Famine",
+     "Sunlight",
+     "Hard labor"
+    ]
+   }
+  },
+  "43:30.2#5": {
+   "qid": "43:30.2#5",
+   "q": "מה קורה לעור כשמחממים אותו?",
+   "options": [
+    "נקמט",
+    "נשרף",
+    "נמתח"
+   ],
+   "en": {
+    "q": "What happens to skin when heated?",
+    "o": [
+     "Shrivels",
+     "Burns",
+     "Stretches"
+    ]
+   }
+  },
+  "43:31.1#0": {
+   "qid": "43:31.1#0",
+   "q": "מה פירוש \"ויתאפק\" לפי רש\"י?",
+   "options": [
+    "נתאמץ",
+    "נרגע",
+    "התעלף"
+   ],
+   "en": {
+    "q": "What does \"vayit'apak\" mean per Rashi?",
+    "o": [
+     "Strengthened himself",
+     "Calmed down",
+     "Fainted"
+    ]
+   }
+  },
+  "43:31.1#1": {
+   "qid": "43:31.1#1",
+   "q": "איזה פסוק נוסף מביא רש\"י ללשון \"אפיקים\"?",
+   "options": [
+    "ומזיח אפיקים רפה",
+    "ואפיקי מים נראו",
+    "באפיקי נחלים"
+   ],
+   "en": {
+    "q": "Which additional verse does Rashi cite for \"afikim\"?",
+    "o": [
+     "Umaziah afikim rifa",
+     "Va'afikei mayim nir'u",
+     "B'afikei nechalim"
+    ]
+   }
+  },
+  "43:32.1#0": {
+   "qid": "43:32.1#0",
+   "q": "מה פירוש \"תועבה\" כאן לפי רש\"י?",
+   "options": [
+    "שנאוי",
+    "טמא",
+    "אסור"
+   ],
+   "en": {
+    "q": "What does \"to'eva\" mean here per Rashi?",
+    "o": [
+     "Hateful",
+     "Impure",
+     "Forbidden"
+    ]
+   }
+  },
+  "43:32.1#1": {
+   "qid": "43:32.1#1",
+   "q": "מה מציין רש\"י על אונקלוס בענין \"תועבה\"?",
+   "options": [
+    "נתן טעם",
+    "תרגם כפשוטו",
+    "השמיט המילה"
+   ],
+   "en": {
+    "q": "What does Rashi note about Onkelos on \"to'eva\"?",
+    "o": [
+     "Gave a reason",
+     "Translated literally",
+     "Omitted the word"
+    ]
+   }
+  },
+  "43:33.1#0": {
+   "qid": "43:33.1#0",
+   "q": "כיצד קבע יוסף את סדר ישיבת האחים?",
+   "options": [
+    "הכה בגביע",
+    "שאל אותם",
+    "ניחש לפי גילם"
+   ],
+   "en": {
+    "q": "How did Yosef determine the brothers' seating?",
+    "o": [
+     "Struck the goblet",
+     "Asked them",
+     "Guessed by age"
+    ]
+   }
+  },
+  "43:33.1#1": {
+   "qid": "43:33.1#1",
+   "q": "מדוע הושיב יוסף את בנימין אצלו?",
+   "options": [
+    "שניהם חסרי אם",
+    "בנימין היה הצעיר",
+    "בנימין לא מכרו"
+   ],
+   "en": {
+    "q": "Why did Yosef seat Binyamin next to him?",
+    "o": [
+     "Both motherless",
+     "Binyamin was youngest",
+     "Binyamin didn't sell him"
+    ]
+   }
+  }
+ },
+ "kept": {}
+}

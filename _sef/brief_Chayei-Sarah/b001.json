@@ -1,0 +1,209 @@
+{
+ "good": {
+  "23:10.1#0": {
+   "qid": "23:10.1#0",
+   "q": "מדוע \"ישב\" כתוב חסר?",
+   "options": [
+    "מונה לשוטר",
+    "ישב בדין",
+    "היה עניו"
+   ],
+   "en": {
+    "q": "Why is \"yoshev\" written defectively?",
+    "o": [
+     "Appointed officer",
+     "Sat in judgment",
+     "Was humble"
+    ]
+   }
+  },
+  "23:10.2#0": {
+   "qid": "23:10.2#0",
+   "q": "מדוע באו \"כל באי שער עירו\"?",
+   "options": [
+    "לגמול חסד לשרה",
+    "להעיד על עסקה",
+    "לאספת עיר"
+   ],
+   "en": {
+    "q": "Why did all who enter the gate come?",
+    "o": [
+     "Honor Sarah",
+     "Witness a deal",
+     "Town assembly"
+    ]
+   }
+  },
+  "23:11.2#0": {
+   "qid": "23:11.2#0",
+   "q": "מדוע עפרון אומר \"נתתי\" בלשון עבר?",
+   "options": [
+    "כאלו כבר נתנה",
+    "הבטיח בעבר",
+    "העביר שטר"
+   ],
+   "en": {
+    "q": "Why does Ephron say \"natati\" in past tense?",
+    "o": [
+     "As if already given",
+     "Promised before",
+     "Transferred deed"
+    ]
+   }
+  },
+  "23:13.1#0": {
+   "qid": "23:13.1#0",
+   "q": "מה תגובת אברהם להצעת החנם?",
+   "options": [
+    "מתעקש לשלם",
+    "מקבל בשמחה",
+    "מבקש הנחה"
+   ],
+   "en": {
+    "q": "How did Avraham respond to the free offer?",
+    "o": [
+     "Insists on paying",
+     "Accepts gladly",
+     "Asks discount"
+    ]
+   }
+  },
+  "23:13.1#1": {
+   "qid": "23:13.1#1",
+   "q": "מה אברהם מבקש מעפרון?",
+   "options": [
+    "לקבל תשלום",
+    "לתת ארץ נוספת",
+    "לפרוס תשלומים"
+   ],
+   "en": {
+    "q": "What does Avraham ask of Ephron?",
+    "o": [
+     "Accept payment",
+     "Give more land",
+     "Pay installments"
+    ]
+   }
+  },
+  "23:13.2#0": {
+   "qid": "23:13.2#0",
+   "q": "מה פרוש \"אך אם אתה לו שמעני\"?",
+   "options": [
+    "הלואי שתשמעני",
+    "תנאי מחיב",
+    "ספק בהבנה"
+   ],
+   "en": {
+    "q": "What does \"if only you would hear me\" mean?",
+    "o": [
+     "A wish",
+     "A binding condition",
+     "Doubt of understanding"
+    ]
+   }
+  },
+  "23:13.2#1": {
+   "qid": "23:13.2#1",
+   "q": "מהו הטון של אברהם לעפרון?",
+   "options": [
+    "משאלה",
+    "פקודה",
+    "ציניות"
+   ],
+   "en": {
+    "q": "What is Avraham's tone toward Ephron?",
+    "o": [
+     "A wish",
+     "A command",
+     "Sarcasm"
+    ]
+   }
+  },
+  "23:13.3#0": {
+   "qid": "23:13.3#0",
+   "q": "מה כונת \"נתתי כסף השדה\"?",
+   "options": [
+    "הכסף מוכן בידי",
+    "הופקד אצל שליש",
+    "שולם בעבר"
+   ],
+   "en": {
+    "q": "What does Avraham's \"natati\" mean here?",
+    "o": [
+     "Money is ready",
+     "Deposited with third party",
+     "Already paid"
+    ]
+   }
+  },
+  "23:17.1#0": {
+   "qid": "23:17.1#0",
+   "q": "מה מצין \"ויקם\" לגבי השדה?",
+   "options": [
+    "מהדיוט למלך",
+    "עלה בגבהו",
+    "עלה במחירו"
+   ],
+   "en": {
+    "q": "What does \"vayakom\" indicate about the field?",
+    "o": [
+     "Commoner to king",
+     "Rose physically",
+     "Rose in price"
+    ]
+   }
+  },
+  "23:11.1#0": {
+   "qid": "23:11.1#0",
+   "q": "מה פירוש \"לא אדני\" לפי רש\"י?",
+   "options": [
+    "מתנה",
+    "סירוב",
+    "התמקחות"
+   ],
+   "en": {
+    "q": "What does 'lo adoni' mean per Rashi?",
+    "o": [
+     "Gift",
+     "Refusal",
+     "Bargaining"
+    ]
+   }
+  },
+  "23:15.1#0": {
+   "qid": "23:15.1#0",
+   "q": "מה כונת \"ביני ובינך\" לפי רש\"י?",
+   "options": [
+    "זניח",
+    "מעט",
+    "חלוקה"
+   ],
+   "en": {
+    "q": "What does 'between me and you' mean per Rashi?",
+    "o": [
+     "Negligible",
+     "Too little",
+     "Splitting"
+    ]
+   }
+  },
+  "23:16.1#0": {
+   "qid": "23:16.1#0",
+   "q": "מדוע \"עפרן\" חסר וי\"ו?",
+   "options": [
+    "הבטיח ולא קיים",
+    "קיצור סופרים",
+    "נדיבות עפרון"
+   ],
+   "en": {
+    "q": "Why is 'Efron' spelled without vav?",
+    "o": [
+     "Promised not fulfilled",
+     "Scribal shortening",
+     "Efron's generosity"
+    ]
+   }
+  }
+ },
+ "kept": {}
+}

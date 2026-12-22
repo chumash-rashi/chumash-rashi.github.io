@@ -1,0 +1,209 @@
+{
+ "good": {
+  "30:11.1#1": {
+   "qid": "30:11.1#1",
+   "q": "\"בגד\" במילה אחת מלשון מה?",
+   "options": [
+    "בגידה",
+    "לבוש",
+    "גדילה"
+   ],
+   "en": {
+    "q": "\"Bagad\" as one word means what?",
+    "o": [
+     "betrayal",
+     "garment",
+     "growth"
+    ]
+   }
+  },
+  "30:14.1#0": {
+   "qid": "30:14.1#0",
+   "q": "מה מלמד הציון \"בימי קציר חטים\"?",
+   "options": [
+    "שבח השבטים",
+    "עונת הדודאים",
+    "חריצות ראובן"
+   ],
+   "en": {
+    "q": "What does mentioning \"wheat harvest\" teach?",
+    "o": [
+     "tribes' virtue",
+     "dudaim season",
+     "Reuben's diligence"
+    ]
+   }
+  },
+  "30:14.2#0": {
+   "qid": "30:14.2#0",
+   "q": "מהם \"דודאים\" לפי רש\"י?",
+   "options": [
+    "עשב",
+    "פירות",
+    "שיבולים"
+   ],
+   "en": {
+    "q": "What are \"dudaim\" according to Rashi?",
+    "o": [
+     "herb",
+     "fruits",
+     "stalks"
+    ]
+   }
+  },
+  "30:15.1#0": {
+   "qid": "30:15.1#0",
+   "q": "\"ולקחת גם את דודאי\" נאמר בלשון מה?",
+   "options": [
+    "תמיהה",
+    "ציווי",
+    "עבר"
+   ],
+   "en": {
+    "q": "\"And take also my dudaim\" is said how?",
+    "o": [
+     "astonishment",
+     "command",
+     "past tense"
+    ]
+   }
+  },
+  "30:15.2#0": {
+   "qid": "30:15.2#0",
+   "q": "למה לא נקברה רחל עם יעקב?",
+   "options": [
+    "זלזלה במשכבו",
+    "גנבה תרפים",
+    "קינאה בלאה"
+   ],
+   "en": {
+    "q": "Why wasn't Rachel buried with Jacob?",
+    "o": [
+     "disrespected his bed",
+     "stole teraphim",
+     "envied Leah"
+    ]
+   }
+  },
+  "30:16.1#0": {
+   "qid": "30:16.1#0",
+   "q": "למי שילמה לאה שכר הדודאים?",
+   "options": [
+    "רחל",
+    "יעקב",
+    "ראובן"
+   ],
+   "en": {
+    "q": "To whom did Leah pay for the dudaim?",
+    "o": [
+     "Rachel",
+     "Jacob",
+     "Reuben"
+    ]
+   }
+  },
+  "30:16.2#0": {
+   "qid": "30:16.2#0",
+   "q": "\"בלילה הוא\" רומז שמי סייע?",
+   "options": [
+    "הקב\"ה",
+    "רחל",
+    "ראובן"
+   ],
+   "en": {
+    "q": "\"That night\" hints that who assisted?",
+    "o": [
+     "God",
+     "Rachel",
+     "Reuben"
+    ]
+   }
+  },
+  "30:17.1#0": {
+   "qid": "30:17.1#0",
+   "q": "מה שמע ה' מלאה?",
+   "options": [
+    "תשוקתה להרבות שבטים",
+    "תפילתה לאהבת יעקב",
+    "חרטתה על הדודאים"
+   ],
+   "en": {
+    "q": "What did God hear from Leah?",
+    "o": [
+     "desire for more tribes",
+     "prayer for Jacob's love",
+     "regret over dudaim"
+    ]
+   }
+  },
+  "30:20.2#0": {
+   "qid": "30:20.2#0",
+   "q": "\"יזבלני\" מלשון מה?",
+   "options": [
+    "דירה",
+    "מתנה",
+    "אהבה"
+   ],
+   "en": {
+    "q": "\"Yizbeleni\" derives from what?",
+    "o": [
+     "dwelling",
+     "gift",
+     "love"
+    ]
+   }
+  },
+  "30:22.1#0": {
+   "qid": "30:22.1#0",
+   "q": "איזו זכות נזכרה לרחל בפקידתה?",
+   "options": [
+    "מסירת הסימנים",
+    "תפילה יומית",
+    "נתינת בלהה"
+   ],
+   "en": {
+    "q": "What merit was recalled for Rachel?",
+    "o": [
+     "giving the signs",
+     "daily prayer",
+     "giving Bilhah"
+    ]
+   }
+  },
+  "30:20.1#0": {
+   "qid": "30:20.1#0",
+   "q": "מה פירוש \"זבד טוב\" כתרגומו?",
+   "options": [
+    "חלק טוב",
+    "שכר גדול",
+    "ברכה מיוחדת"
+   ],
+   "en": {
+    "q": "What does 'zevad tov' mean per Targum?",
+    "o": [
+     "Good portion",
+     "Great reward",
+     "Special blessing"
+    ]
+   }
+  },
+  "30:21.1#0": {
+   "qid": "30:21.1#0",
+   "q": "למה נקראה \"דינה\" בשם זה?",
+   "options": [
+    "לאה דנה דין",
+    "יעקב בחר",
+    "רחל הציעה"
+   ],
+   "en": {
+    "q": "Why was she called 'Dinah'?",
+    "o": [
+     "Leah judged herself",
+     "Jacob chose",
+     "Rachel suggested"
+    ]
+   }
+  }
+ },
+ "kept": {}
+}

@@ -1,0 +1,209 @@
+{
+ "good": {
+  "27:28.1#1": {
+   "qid": "27:28.1#1",
+   "q": "למה מוסבת \"ויתן לך\" לפי הפשט?",
+   "options": [
+    "הפסוק הקודם",
+    "ברכת אברהם",
+    "בקשת עשו"
+   ],
+   "en": {
+    "q": "What does 'and He will give you' connect to in pshat?",
+    "o": [
+     "previous verse",
+     "Abraham's blessing",
+     "Esau's request"
+    ]
+   }
+  },
+  "27:28.2#0": {
+   "qid": "27:28.2#0",
+   "q": "רש\"י מפרש \"מטל השמים\" כ?",
+   "options": [
+    "כמשמעו",
+    "משל לחכמה",
+    "רמז לנבואה"
+   ],
+   "en": {
+    "q": "How does Rashi explain 'from the dew of heaven'?",
+    "o": [
+     "literally",
+     "metaphor for wisdom",
+     "allusion to prophecy"
+    ]
+   }
+  },
+  "27:28.3#0": {
+   "qid": "27:28.3#0",
+   "q": "\"האלהים\" בברכת יעקב מורה על?",
+   "options": [
+    "דין",
+    "רחמים",
+    "שלום"
+   ],
+   "en": {
+    "q": "What does 'HaElokim' indicate in Jacob's blessing?",
+    "o": [
+     "judgment",
+     "mercy",
+     "peace"
+    ]
+   }
+  },
+  "27:28.3#1": {
+   "qid": "27:28.3#1",
+   "q": "לפי שלמה, מי מקבל רק אם ראוי?",
+   "options": [
+    "ישראל",
+    "נכרי",
+    "כהן"
+   ],
+   "en": {
+    "q": "According to Solomon, who receives only if worthy?",
+    "o": [
+     "Israel",
+     "gentile",
+     "priest"
+    ]
+   }
+  },
+  "27:29.1#0": {
+   "qid": "27:29.1#0",
+   "q": "יצחק אמר \"בני אמך\" כי היו לו נשים?",
+   "options": [
+    "אחת",
+    "שתיים",
+    "ארבע"
+   ],
+   "en": {
+    "q": "Isaac said 'your mother's sons' because he had how many wives?",
+    "o": [
+     "one",
+     "two",
+     "four"
+    ]
+   }
+  },
+  "27:29.2#0": {
+   "qid": "27:29.2#0",
+   "q": "יצחק הקדים \"ארריך\" כי צדיקים תחילתם?",
+   "options": [
+    "ייסורים",
+    "שלווה",
+    "עושר"
+   ],
+   "en": {
+    "q": "Isaac put 'cursers' first because the righteous begin with?",
+    "o": [
+     "suffering",
+     "tranquility",
+     "wealth"
+    ]
+   }
+  },
+  "27:33.1#0": {
+   "qid": "27:33.1#0",
+   "q": "\"ויחרד\" לפי התרגום פירושו?",
+   "options": [
+    "תמה",
+    "פחד",
+    "כעס"
+   ],
+   "en": {
+    "q": "What does 'vayecharad' mean per Targum?",
+    "o": [
+     "astonished",
+     "feared",
+     "angered"
+    ]
+   }
+  },
+  "27:33.1#1": {
+   "qid": "27:33.1#1",
+   "q": "לפי המדרש, מה ראה יצחק כשחרד?",
+   "options": [
+    "גיהנם",
+    "מלאך",
+    "חושך"
+   ],
+   "en": {
+    "q": "Per Midrash, what did Isaac see when he trembled?",
+    "o": [
+     "Gehinnom",
+     "angel",
+     "darkness"
+    ]
+   }
+  },
+  "27:33.2#0": {
+   "qid": "27:33.2#0",
+   "q": "\"מי אפוא\" פירושו?",
+   "options": [
+    "מי ואיפה",
+    "מי יוכל",
+    "מדוע זה"
+   ],
+   "en": {
+    "q": "What does 'mi efo' mean?",
+    "o": [
+     "who and where",
+     "who can",
+     "why this"
+    ]
+   }
+  },
+  "27:33.3#0": {
+   "qid": "27:33.3#0",
+   "q": "\"ואכל מכל\" פירושו?",
+   "options": [
+    "כל טעם שביקש",
+    "כל המאכלים",
+    "הכל ממש"
+   ],
+   "en": {
+    "q": "What does 'and I ate of all' mean?",
+    "o": [
+     "every flavor he wanted",
+     "all the dishes",
+     "literally everything"
+    ]
+   }
+  },
+  "27:33.4#0": {
+   "qid": "27:33.4#0",
+   "q": "\"גם ברוך יהיה\" מלמד שיצחק?",
+   "options": [
+    "הסכים מדעתו",
+    "לא יכל לבטל",
+    "רצה לפייס"
+   ],
+   "en": {
+    "q": "'He shall also be blessed' shows Isaac?",
+    "o": [
+     "agreed willingly",
+     "couldn't revoke",
+     "wanted to appease"
+    ]
+   }
+  },
+  "27:30.1#0": {
+   "qid": "27:30.1#0",
+   "q": "מה מלמדת הכפילות \"יצא יצא\"?",
+   "options": [
+    "זה-יוצא וזה-בא",
+    "יצא בבהלה",
+    "יצא פעמיים"
+   ],
+   "en": {
+    "q": "What does the repetition \"yatza yatza\" teach?",
+    "o": [
+     "one leaving one entering",
+     "left in panic",
+     "left twice"
+    ]
+   }
+  }
+ },
+ "kept": {}
+}

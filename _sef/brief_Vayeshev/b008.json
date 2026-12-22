@@ -1,0 +1,209 @@
+{
+ "good": {
+  "38:24.2#0": {
+   "qid": "38:24.2#0",
+   "q": "\"הרה\" היא שם תואר או פועל?",
+   "options": [
+    "תואר",
+    "פועל",
+    "עצם"
+   ],
+   "en": {
+    "q": "Is \"harah\" an adjective or verb?",
+    "o": [
+     "adjective",
+     "verb",
+     "noun"
+    ]
+   }
+  },
+  "38:24.3#0": {
+   "qid": "38:24.3#0",
+   "q": "בת מי היתה תמר שנדונה בשריפה?",
+   "options": [
+    "שם",
+    "יהודה",
+    "לבן"
+   ],
+   "en": {
+    "q": "Whose daughter was Tamar, sentenced to burning?",
+    "o": [
+     "Shem",
+     "Judah",
+     "Laban"
+    ]
+   }
+  },
+  "38:25.1#0": {
+   "qid": "38:25.1#0",
+   "q": "\"היא מוצאת\" — מוצאת לאן?",
+   "options": [
+    "להישרף",
+    "לגלות",
+    "לביתה"
+   ],
+   "en": {
+    "q": "\"She was brought out\" — where to?",
+    "o": [
+     "to burn",
+     "to exile",
+     "to home"
+    ]
+   }
+  },
+  "38:25.2#0": {
+   "qid": "38:25.2#0",
+   "q": "מדוע לא פירשה תמר שיהודה האב?",
+   "options": [
+    "שלא להלבינו",
+    "שלא יכחיש",
+    "שלא תיענש"
+   ],
+   "en": {
+    "q": "Why didn't Tamar name Judah as the father?",
+    "o": [
+     "not to shame him",
+     "not to be denied",
+     "not to be punished"
+    ]
+   }
+  },
+  "38:25.2#1": {
+   "qid": "38:25.2#1",
+   "q": "מה עדיף מלהלבין פני חברו?",
+   "options": [
+    "כבשן האש",
+    "מאסר עולם",
+    "גלות"
+   ],
+   "en": {
+    "q": "What is preferable to shaming another?",
+    "o": [
+     "fiery furnace",
+     "life imprisonment",
+     "exile"
+    ]
+   }
+  },
+  "38:25.3#0": {
+   "qid": "38:25.3#0",
+   "q": "\"נא\" ב\"הכר נא\" היא לשון מה?",
+   "options": [
+    "בקשה",
+    "ציווי",
+    "מיידיות"
+   ],
+   "en": {
+    "q": "What does \"na\" in \"haker na\" express?",
+    "o": [
+     "plea",
+     "command",
+     "immediacy"
+    ]
+   }
+  },
+  "38:26.1#0": {
+   "qid": "38:26.1#0",
+   "q": "\"צדקה\" — במה צדקה תמר?",
+   "options": [
+    "בדבריה",
+    "במעשיה",
+    "בדינה"
+   ],
+   "en": {
+    "q": "\"She was right\" — in what was Tamar right?",
+    "o": [
+     "her words",
+     "her actions",
+     "her law"
+    ]
+   }
+  },
+  "38:26.2#0": {
+   "qid": "38:26.2#0",
+   "q": "מהו פשט \"ממני\" לפי רש״י?",
+   "options": [
+    "מעוברת ממנו",
+    "בת קול אמרה",
+    "אשם בדבר"
+   ],
+   "en": {
+    "q": "What is the plain meaning of \"mimeni\"?",
+    "o": [
+     "pregnant from him",
+     "divine voice said",
+     "he is guilty"
+    ]
+   }
+  },
+  "38:26.2#1": {
+   "qid": "38:26.2#1",
+   "q": "במה זכתה תמר שיצאו ממנה מלכים?",
+   "options": [
+    "צניעותה",
+    "תפילתה",
+    "סבלנותה"
+   ],
+   "en": {
+    "q": "Why did Tamar merit kings as descendants?",
+    "o": [
+     "her modesty",
+     "her prayer",
+     "her patience"
+    ]
+   }
+  },
+  "38:26.3#0": {
+   "qid": "38:26.3#0",
+   "q": "מדוע מעשה תמר היה בדין?",
+   "options": [
+    "לא נתנה לשלה",
+    "קיימה ייבום",
+    "יהודה הסכים"
+   ],
+   "en": {
+    "q": "Why was Tamar's act justified?",
+    "o": [
+     "not given to Shelah",
+     "fulfilled levirate",
+     "Judah agreed"
+    ]
+   }
+  },
+  "38:27.1#0": {
+   "qid": "38:27.1#0",
+   "q": "תמר ילדה למלאים או לחסרים?",
+   "options": [
+    "לחסרים",
+    "למלאים",
+    "בזמנה"
+   ],
+   "en": {
+    "q": "Did Tamar deliver full-term or early?",
+    "o": [
+     "early",
+     "full-term",
+     "on time"
+    ]
+   }
+  },
+  "38:26.4#0": {
+   "qid": "38:26.4#0",
+   "q": "\"ולא יסף עוד\" פירושו לפי דעה אחת ברש\"י?",
+   "options": [
+    "לא פסק",
+    "לא התחרט",
+    "לא גירש"
+   ],
+   "en": {
+    "q": "What does 'and he did not continue' mean per one view in Rashi?",
+    "o": [
+     "did not cease",
+     "did not regret",
+     "did not divorce"
+    ]
+   }
+  }
+ },
+ "kept": {}
+}

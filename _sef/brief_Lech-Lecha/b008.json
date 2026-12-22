@@ -1,0 +1,209 @@
+{
+ "good": {
+  "14:14.1#0": {
+   "qid": "14:14.1#0",
+   "q": "מה פירוש \"וירק\" לפי רש\"י?",
+   "options": [
+    "זירז",
+    "רוקן",
+    "הוריק"
+   ],
+   "en": {
+    "q": "What does \"vayarek\" mean per Rashi?",
+    "o": [
+     "Armed",
+     "Emptied",
+     "Turned pale"
+    ]
+   }
+  },
+  "14:14.2#0": {
+   "qid": "14:14.2#0",
+   "q": "מי הוא \"חניכיו\" לפי הכתיב \"חנכו\"?",
+   "options": [
+    "אליעזר",
+    "ישמעאל",
+    "לוט"
+   ],
+   "en": {
+    "q": "Who is \"chanikav\" per the spelling \"chanako\"?",
+    "o": [
+     "Eliezer",
+     "Ishmael",
+     "Lot"
+    ]
+   }
+  },
+  "14:14.2#1": {
+   "qid": "14:14.2#1",
+   "q": "מהו לשון \"חינוך\" לפי רש\"י?",
+   "options": [
+    "התחלה",
+    "סיום",
+    "לימוד"
+   ],
+   "en": {
+    "q": "What does \"chinukh\" mean per Rashi?",
+    "o": [
+     "Beginning",
+     "Completion",
+     "Teaching"
+    ]
+   }
+  },
+  "14:14.3#0": {
+   "qid": "14:14.3#0",
+   "q": "מה גימטריית שמונה עשר ושלש מאות?",
+   "options": [
+    "אליעזר",
+    "אברהם",
+    "ישמעאל"
+   ],
+   "en": {
+    "q": "What is the gematria of 318?",
+    "o": [
+     "Eliezer",
+     "Abraham",
+     "Ishmael"
+    ]
+   }
+  },
+  "14:14.4#0": {
+   "qid": "14:14.4#0",
+   "q": "מה קרה לאברם בדן לפי רש\"י?",
+   "options": [
+    "תשש כוחו",
+    "התחזק",
+    "נח"
+   ],
+   "en": {
+    "q": "What happened to Abram at Dan per Rashi?",
+    "o": [
+     "Weakened",
+     "Strengthened",
+     "Rested"
+    ]
+   }
+  },
+  "14:15.1#0": {
+   "qid": "14:15.1#0",
+   "q": "מה עשו אברם ועבדיו לפי \"ויחלק\"?",
+   "options": [
+    "התפצלו",
+    "נחו",
+    "התחבאו"
+   ],
+   "en": {
+    "q": "What did Abram and servants do per \"vayechalek\"?",
+    "o": [
+     "Split up",
+     "Rested",
+     "Hid"
+    ]
+   }
+  },
+  "14:15.2#0": {
+   "qid": "14:15.2#0",
+   "q": "מה עשה אברם \"לילה\" לפי הפשט?",
+   "options": [
+    "רדף",
+    "התחבא",
+    "ישן"
+   ],
+   "en": {
+    "q": "What did Abram do at \"night\" per peshat?",
+    "o": [
+     "Pursued",
+     "Hid",
+     "Slept"
+    ]
+   }
+  },
+  "14:15.2#1": {
+   "qid": "14:15.2#1",
+   "q": "מה קרה ל\"לילה\" לפי המדרש?",
+   "options": [
+    "נחלק",
+    "התארך",
+    "התקצר"
+   ],
+   "en": {
+    "q": "What happened to \"night\" per the midrash?",
+    "o": [
+     "Was split",
+     "Was lengthened",
+     "Was shortened"
+    ]
+   }
+  },
+  "14:15.3#0": {
+   "qid": "14:15.3#0",
+   "q": "מהי \"חובה\" לפי רש\"י?",
+   "options": [
+    "דן",
+    "דמשק",
+    "חברון"
+   ],
+   "en": {
+    "q": "What is \"Chovah\" per Rashi?",
+    "o": [
+     "Dan",
+     "Damascus",
+     "Hebron"
+    ]
+   }
+  },
+  "14:17.1#0": {
+   "qid": "14:17.1#0",
+   "q": "מהו \"עמק שוה\" לפי רש\"י?",
+   "options": [
+    "מישור פנוי",
+    "יער סבוך",
+    "שדה חרוש"
+   ],
+   "en": {
+    "q": "What is \"Emek Shaveh\" per Rashi?",
+    "o": [
+     "Open plain",
+     "Dense forest",
+     "Plowed field"
+    ]
+   }
+  },
+  "14:17.2#0": {
+   "qid": "14:17.2#0",
+   "q": "\"עמק המלך\" לפי התרגום שימש ל...?",
+   "options": [
+    "שעשועים",
+    "קבורה",
+    "משפט"
+   ],
+   "en": {
+    "q": "\"Valley of the King\" per Targum was used for...?",
+    "o": [
+     "Recreation",
+     "Burial",
+     "Judgment"
+    ]
+   }
+  },
+  "14:17.2#1": {
+   "qid": "14:17.2#1",
+   "q": "מי המלך ב\"עמק המלך\" לפי המדרש?",
+   "options": [
+    "אברהם",
+    "כדרלעמר",
+    "מלך סדום"
+   ],
+   "en": {
+    "q": "Who is the king in \"Valley of the King\" per midrash?",
+    "o": [
+     "Abraham",
+     "Chedorlaomer",
+     "King of Sodom"
+    ]
+   }
+  }
+ },
+ "kept": {}
+}

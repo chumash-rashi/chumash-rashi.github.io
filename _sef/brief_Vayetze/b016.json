@@ -1,0 +1,209 @@
+{
+ "good": {
+  "31:38.2#0": {
+   "qid": "31:38.2#0",
+   "q": "\"ואילי צאנך\" - איל מבן כמה נקרא איל?",
+   "options": [
+    "יום",
+    "שנה",
+    "שנתיים"
+   ],
+   "en": {
+    "q": "\"Your rams\" – from what age is a ram called 'ram'?",
+    "o": [
+     "one day",
+     "one year",
+     "two years"
+    ]
+   }
+  },
+  "31:39.1#0": {
+   "qid": "31:39.1#0",
+   "q": "\"טרפה\" - על ידי מה?",
+   "options": [
+    "ארי וזאב",
+    "גנבים",
+    "מחלה"
+   ],
+   "en": {
+    "q": "\"Trefah\" – by what?",
+    "o": [
+     "lion and wolf",
+     "thieves",
+     "disease"
+    ]
+   }
+  },
+  "31:39.2#0": {
+   "qid": "31:39.2#0",
+   "q": "\"אנכי אחטנה\" - לשון מה?",
+   "options": [
+    "חסרון",
+    "חטא",
+    "חיפוש"
+   ],
+   "en": {
+    "q": "\"Achtenah\" – meaning what?",
+    "o": [
+     "loss",
+     "sin",
+     "search"
+    ]
+   }
+  },
+  "31:39.3#0": {
+   "qid": "31:39.3#0",
+   "q": "תרגום אונקלוס ל\"אחטנה\" - לשון מה?",
+   "options": [
+    "חסרון",
+    "חטא",
+    "שחיטה"
+   ],
+   "en": {
+    "q": "Onkelos' translation of 'achtenah' – meaning?",
+    "o": [
+     "deficit",
+     "sin",
+     "slaughter"
+    ]
+   }
+  },
+  "31:39.4#0": {
+   "qid": "31:39.4#0",
+   "q": "מה עשה יעקב עם גנובת יום ולילה?",
+   "options": [
+    "שילם",
+    "התפלל",
+    "ברח"
+   ],
+   "en": {
+    "q": "What did Jacob do about day/night theft?",
+    "o": [
+     "paid",
+     "prayed",
+     "fled"
+    ]
+   }
+  },
+  "31:39.5#0": {
+   "qid": "31:39.5#0",
+   "q": "\"גנבתי\" - לשון מדבר או נסתר?",
+   "options": [
+    "נסתר",
+    "מדבר",
+    "נוכח"
+   ],
+   "en": {
+    "q": "\"Gunavti\" – first or third person?",
+    "o": [
+     "third",
+     "first",
+     "second"
+    ]
+   }
+  },
+  "31:40.1#0": {
+   "qid": "31:40.1#0",
+   "q": "\"אכלני חרב\" - \"אכלני\" לשון מה?",
+   "options": [
+    "אש",
+    "מאכל",
+    "חרב"
+   ],
+   "en": {
+    "q": "\"Consumed me\" regarding heat – meaning?",
+    "o": [
+     "fire",
+     "food",
+     "sword"
+    ]
+   }
+  },
+  "31:40.2#0": {
+   "qid": "31:40.2#0",
+   "q": "\"וקרח בלילה\" - פירוש \"קרח\"?",
+   "options": [
+    "כפור",
+    "קרחת",
+    "רעב"
+   ],
+   "en": {
+    "q": "\"Kerach\" at night means?",
+    "o": [
+     "frost",
+     "baldness",
+     "hunger"
+    ]
+   }
+  },
+  "31:40.3#0": {
+   "qid": "31:40.3#0",
+   "q": "\"ותדד שנתי\" - \"שנתי\" לשון מה?",
+   "options": [
+    "שינה",
+    "שנה",
+    "שינוי"
+   ],
+   "en": {
+    "q": "\"Shnati\" in this verse means?",
+    "o": [
+     "sleep",
+     "year",
+     "change"
+    ]
+   }
+  },
+  "31:41.1#0": {
+   "qid": "31:41.1#0",
+   "q": "\"ותחלף את משכרתי\" - לבן שינה מה?",
+   "options": [
+    "תנאים",
+    "כמות",
+    "מטבע"
+   ],
+   "en": {
+    "q": "\"Changed my wages\" – Laban changed what?",
+    "o": [
+     "terms",
+     "quantity",
+     "currency"
+    ]
+   }
+  },
+  "31:42.1#0": {
+   "qid": "31:42.1#0",
+   "q": "ה' אינו מייחד שמו על צדיקים מתי?",
+   "options": [
+    "בחייהם",
+    "במותם",
+    "בזקנותם"
+   ],
+   "en": {
+    "q": "God doesn't attach His name to the righteous when?",
+    "o": [
+     "in life",
+     "in death",
+     "in old age"
+    ]
+   }
+  },
+  "31:42.1#1": {
+   "qid": "31:42.1#1",
+   "q": "למה יצחק נחשב כמת לענין ייחוד השם?",
+   "options": [
+    "כהו עיניו",
+    "גלה מארצו",
+    "היה חולה"
+   ],
+   "en": {
+    "q": "Why was Isaac considered as dead?",
+    "o": [
+     "eyes dimmed",
+     "exiled",
+     "was ill"
+    ]
+   }
+  }
+ },
+ "kept": {}
+}

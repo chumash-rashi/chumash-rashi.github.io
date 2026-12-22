@@ -1,0 +1,209 @@
+{
+ "good": {
+  "47:12.1#0": {
+   "qid": "47:12.1#0",
+   "q": "\"לפי הטף\" — לפי מה?",
+   "options": [
+    "צורכי הבית",
+    "מספר הילדים",
+    "גיל הקטנים"
+   ],
+   "en": {
+    "q": "\"According to the children\" — according to what?",
+    "o": [
+     "household needs",
+     "number of children",
+     "age of young"
+    ]
+   }
+  },
+  "47:13.1#0": {
+   "qid": "47:13.1#0",
+   "q": "\"ולחם אין\" חוזר לאיזה זמן?",
+   "options": [
+    "תחילת הרעב",
+    "המשך הסיפור",
+    "סוף הרעב"
+   ],
+   "en": {
+    "q": "\"No bread\" refers back to when?",
+    "o": [
+     "start of famine",
+     "continuation",
+     "end of famine"
+    ]
+   }
+  },
+  "47:13.2#0": {
+   "qid": "47:13.2#0",
+   "q": "\"ותלה\" לשון מה?",
+   "options": [
+    "עייפות",
+    "תלונה",
+    "תלות"
+   ],
+   "en": {
+    "q": "\"Vateilah\" means what?",
+    "o": [
+     "exhaustion",
+     "complaint",
+     "dependence"
+    ]
+   }
+  },
+  "47:14.1#0": {
+   "qid": "47:14.1#0",
+   "q": "\"בשבר אשר הם שברים\" — עשו מה?",
+   "options": [
+    "נתנו כסף",
+    "החזירו הלוואה",
+    "שילמו מס"
+   ],
+   "en": {
+    "q": "\"For the grain they bought\" — they did what?",
+    "o": [
+     "paid money",
+     "returned loans",
+     "paid tax"
+    ]
+   }
+  },
+  "47:15.1#0": {
+   "qid": "47:15.1#0",
+   "q": "\"אפס\" פירושו מה?",
+   "options": [
+    "נגמר",
+    "נגנב",
+    "הוזל"
+   ],
+   "en": {
+    "q": "What does \"efes\" mean?",
+    "o": [
+     "finished",
+     "stolen",
+     "cheapened"
+    ]
+   }
+  },
+  "47:17.1#0": {
+   "qid": "47:17.1#0",
+   "q": "\"וינהלם\" פירושו מה?",
+   "options": [
+    "הנהיגם",
+    "העבידם",
+    "הלווה"
+   ],
+   "en": {
+    "q": "What does \"vayenahalem\" mean?",
+    "o": [
+     "led them",
+     "employed them",
+     "lent them"
+    ]
+   }
+  },
+  "47:18.1#0": {
+   "qid": "47:18.1#0",
+   "q": "\"בשנה השנית\" — שנייה למה?",
+   "options": [
+    "לרעב",
+    "למלכות",
+    "לירידה"
+   ],
+   "en": {
+    "q": "\"Second year\" — second to what?",
+    "o": [
+     "famine",
+     "reign",
+     "descent"
+    ]
+   }
+  },
+  "47:18.2#0": {
+   "qid": "47:18.2#0",
+   "q": "\"כי\" כאן פירושו מה?",
+   "options": [
+    "אשר",
+    "אבל",
+    "אולי"
+   ],
+   "en": {
+    "q": "What does \"ki\" mean here?",
+    "o": [
+     "that/which",
+     "but",
+     "perhaps"
+    ]
+   }
+  },
+  "47:18.3#0": {
+   "qid": "47:18.3#0",
+   "q": "\"בלתי אם\" פירושו מה?",
+   "options": [
+    "אם לא",
+    "רק אם",
+    "עד אשר"
+   ],
+   "en": {
+    "q": "What does \"bilti im\" mean?",
+    "o": [
+     "if not",
+     "only if",
+     "until"
+    ]
+   }
+  },
+  "47:19.1#0": {
+   "qid": "47:19.1#0",
+   "q": "מדוע כלה הרעב לפי רש\"י?",
+   "options": [
+    "בזכות יעקב",
+    "בזכות התבואה",
+    "בזכות הנילוס"
+   ],
+   "en": {
+    "q": "Why did the famine end per Rashi?",
+    "o": [
+     "Jacob's merit",
+     "stored grain",
+     "Nile flooding"
+    ]
+   }
+  },
+  "47:20.1#0": {
+   "qid": "47:20.1#0",
+   "q": "\"ותהי הארץ לפרעה\" — באיזה אופן?",
+   "options": [
+    "קנויה",
+    "מושכרת",
+    "מובטחת"
+   ],
+   "en": {
+    "q": "\"The land became Pharaoh's\" — how?",
+    "o": [
+     "purchased",
+     "rented",
+     "promised"
+    ]
+   }
+  },
+  "47:19.2#0": {
+   "qid": "47:19.2#0",
+   "q": "\"לא תשם\" פירושו לפי רש\"י?",
+   "options": [
+    "שוממה",
+    "מוצפת",
+    "נגזלת"
+   ],
+   "en": {
+    "q": "What does \"lo tesham\" mean per Rashi?",
+    "o": [
+     "desolate",
+     "flooded",
+     "stolen"
+    ]
+   }
+  }
+ },
+ "kept": {}
+}

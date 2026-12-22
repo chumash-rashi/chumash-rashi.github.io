@@ -1,0 +1,22 @@
+{
+ "good": {
+  "17:26.1#0": {
+   "qid": "17:26.1#0",
+   "q": "\"בעצם היום הזה\" - מה אירע באותו יום?",
+   "options": [
+    "מלאו שנותיהם",
+    "נולד יצחק",
+    "ברית הבתרים"
+   ],
+   "en": {
+    "q": "\"On that very day\" - what happened?",
+    "o": [
+     "Birthdays reached",
+     "Isaac born",
+     "Covenant of Parts"
+    ]
+   }
+  }
+ },
+ "kept": {}
+}

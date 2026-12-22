@@ -1,0 +1,209 @@
+{
+ "good": {
+  "21:34.1#1": {
+   "qid": "21:34.1#1",
+   "q": "למה ההפרש בין חברון לפלשתים הוא שנה בלבד?",
+   "options": [
+    "שהכתוב היה מפרש",
+    "שכך נאמר בפסוק",
+    "שנצטווה לחזור"
+   ],
+   "en": {
+    "q": "Why is the difference between Hebron and Philistia only one year?",
+    "o": [
+     "Scripture would specify",
+     "Stated in verse",
+     "Commanded to return"
+    ]
+   }
+  },
+  "22:1.1#0": {
+   "qid": "22:1.1#0",
+   "q": "לדעה הראשונה, \"הדברים\" הם דברי מי?",
+   "options": [
+    "השטן",
+    "אבימלך",
+    "הגר"
+   ],
+   "en": {
+    "q": "Per the first opinion, whose words are 'the things'?",
+    "o": [
+     "Satan",
+     "Abimelech",
+     "Hagar"
+    ]
+   }
+  },
+  "22:1.1#1": {
+   "qid": "22:1.1#1",
+   "q": "מה אמר יצחק לישמעאל שהתפאר במילתו?",
+   "options": [
+    "אזבח עצמי",
+    "נימולתי קודם",
+    "אבי אוהבני יותר"
+   ],
+   "en": {
+    "q": "What did Isaac say to Ishmael who boasted of his circumcision?",
+    "o": [
+     "I'd sacrifice myself",
+     "Circumcised first",
+     "Father loves me more"
+    ]
+   }
+  },
+  "22:1.2#0": {
+   "qid": "22:1.2#0",
+   "q": "\"הנני\" היא לשון מה?",
+   "options": [
+    "ענוה",
+    "יראה",
+    "ספק"
+   ],
+   "en": {
+    "q": "\"Hineni\" expresses what?",
+    "o": [
+     "Humility",
+     "Fear",
+     "Doubt"
+    ]
+   }
+  },
+  "22:2.1#0": {
+   "qid": "22:2.1#0",
+   "q": "\"נא\" בלשון בקשה כדי שלא יאמרו מה?",
+   "options": [
+    "שהניסיונות חסרי ממש",
+    "שאברהם נכפה",
+    "שאברהם זקן"
+   ],
+   "en": {
+    "q": "\"Please\" — so they won't say what about prior tests?",
+    "o": [
+     "Lacked substance",
+     "Abraham was forced",
+     "Abraham was old"
+    ]
+   }
+  },
+  "22:2.2#0": {
+   "qid": "22:2.2#0",
+   "q": "\"את בנך את יחידך\" — כל תיאור בא כנגד מה?",
+   "options": [
+    "טענת אברהם",
+    "שבח יצחק",
+    "אי-הבנה"
+   ],
+   "en": {
+    "q": "\"Your son, your only one\" — each phrase responds to what?",
+    "o": [
+     "Abraham's claim",
+     "Isaac's praise",
+     "Misunderstanding"
+    ]
+   }
+  },
+  "22:2.2#1": {
+   "qid": "22:2.2#1",
+   "q": "למה ה' לא אמר \"את יצחק\" מיד?",
+   "options": [
+    "שלא לערבבו",
+    "לבדוק בחירתו",
+    "טרם הוחלט"
+   ],
+   "en": {
+    "q": "Why didn't God say \"Isaac\" immediately?",
+    "o": [
+     "Not to confuse him",
+     "To test his choice",
+     "Not yet decided"
+    ]
+   }
+  },
+  "22:2.3#0": {
+   "qid": "22:2.3#0",
+   "q": "\"ארץ המריה\" היא מקום מה?",
+   "options": [
+    "ירושלים",
+    "מדבר סיני",
+    "בבל"
+   ],
+   "en": {
+    "q": "\"Land of Moriah\" is which place?",
+    "o": [
+     "Jerusalem",
+     "Sinai Desert",
+     "Babylon"
+    ]
+   }
+  },
+  "22:2.4#0": {
+   "qid": "22:2.4#0",
+   "q": "\"והעלהו\" ולא \"שחטהו\" מלמד מה?",
+   "options": [
+    "להעלות בלבד",
+    "לשחוט ולשרוף",
+    "להעלות בכוח"
+   ],
+   "en": {
+    "q": "\"Bring him up\" and not \"slaughter\" teaches what?",
+    "o": [
+     "Only to elevate",
+     "Slaughter and burn",
+     "Force him up"
+    ]
+   }
+  },
+  "22:2.5#0": {
+   "qid": "22:2.5#0",
+   "q": "למה לא פורש מיד איזה הר?",
+   "options": [
+    "להרבות שכרו",
+    "טרם נבחר ההר",
+    "לבדוק אם ימצאנו"
+   ],
+   "en": {
+    "q": "Why wasn't the mountain specified immediately?",
+    "o": [
+     "To increase reward",
+     "Mountain not chosen",
+     "Test if he'd find it"
+    ]
+   }
+  },
+  "22:3.1#0": {
+   "qid": "22:3.1#0",
+   "q": "\"וישכם\" מלמד שאברהם עשה מה למצוה?",
+   "options": [
+    "נזדרז",
+    "התפלל",
+    "התייעץ"
+   ],
+   "en": {
+    "q": "\"He rose early\" shows Abraham did what for the mitzva?",
+    "o": [
+     "Hurried",
+     "Prayed",
+     "Consulted"
+    ]
+   }
+  },
+  "22:3.2#0": {
+   "qid": "22:3.2#0",
+   "q": "אברהם חבש את חמורו בעצמו כי מה מקלקלת השורה?",
+   "options": [
+    "האהבה",
+    "המהירות",
+    "הסודיות"
+   ],
+   "en": {
+    "q": "Abraham saddled himself because what disrupts protocol?",
+    "o": [
+     "Love",
+     "Haste",
+     "Secrecy"
+    ]
+   }
+  }
+ },
+ "kept": {}
+}

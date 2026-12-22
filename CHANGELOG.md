@@ -4,6 +4,10 @@ Version number is shown in the footer of every page (`APP_VERSION` in each Rashi
 
 Feedback: the footer "Feedback" link opens a pre-filled GitHub issue at https://github.com/yishairasowsky/chumash_rashi/issues (needs a free GitHub account).
 
+## 1.15.0
+- Chayei Sarah, Lech Lecha, Toldot, Vayera, Vayeshev, Vayetze and Vayishlach: questions and answers rewritten to be short, with wrong answers that are clearly wrong and far from each other. Quoted words use the pasuk's vowels, vowels proofread, and a second read fixed 7 questions. Saved progress is kept.
+- Vayechi 48:9: fixed garbled vowels in one question.
+
 ## 1.14.0
 - New parsha: Vayechi (Bereishis 47:28 – 50:26), 160 Rashis, 654 short questions covering every detail, Hebrew and English.
 

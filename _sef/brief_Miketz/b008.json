@@ -1,0 +1,209 @@
+{
+ "good": {
+  "41:42.3#3": {
+   "qid": "41:42.3#3",
+   "q": "מה פירוש \"רביד\" בלשון משנה?",
+   "options": [
+    "רצפה",
+    "כתר",
+    "שרשרת"
+   ],
+   "en": {
+    "q": "What does 'ravid' mean in Mishnaic Hebrew?",
+    "o": [
+     "pavement",
+     "crown",
+     "chain"
+    ]
+   }
+  },
+  "41:42.3#4": {
+   "qid": "41:42.3#4",
+   "q": "כיצד פירש רש\"י \"רבדתי ערשי\"?",
+   "options": [
+    "רצפתי",
+    "כיסיתי",
+    "קישטתי"
+   ],
+   "en": {
+    "q": "How does Rashi explain 'ravadeti arsi'?",
+    "o": [
+     "paved",
+     "covered",
+     "decorated"
+    ]
+   }
+  },
+  "41:43.1#0": {
+   "qid": "41:43.1#0",
+   "q": "\"מרכבת המשנה\" הלכה ליד מרכבת מי?",
+   "options": [
+    "פרעה",
+    "יוסף",
+    "השרים"
+   ],
+   "en": {
+    "q": "Whose chariot did 'the second chariot' ride beside?",
+    "o": [
+     "Pharaoh's",
+     "Joseph's",
+     "the ministers'"
+    ]
+   }
+  },
+  "41:43.2#0": {
+   "qid": "41:43.2#0",
+   "q": "מה פירוש \"רך\" בארמית לפי רש\"י?",
+   "options": [
+    "מלך",
+    "כהן",
+    "שר"
+   ],
+   "en": {
+    "q": "What does 'rakh' mean in Aramaic per Rashi?",
+    "o": [
+     "king",
+     "priest",
+     "minister"
+    ]
+   }
+  },
+  "41:43.2#1": {
+   "qid": "41:43.2#1",
+   "q": "לפי ר' יוסי בן דורמסקית, \"אברך\" לשון?",
+   "options": [
+    "ברכיים",
+    "גדולה",
+    "שררה"
+   ],
+   "en": {
+    "q": "Per R' Yosi ben Durmaskis, 'avrekh' means?",
+    "o": [
+     "knees",
+     "greatness",
+     "authority"
+    ]
+   }
+  },
+  "41:43.2#2": {
+   "qid": "41:43.2#2",
+   "q": "לפי ר' יהודה, \"אברך\" – אב ב?",
+   "options": [
+    "חכמה",
+    "גבורה",
+    "עשירות"
+   ],
+   "en": {
+    "q": "Per R' Yehuda, 'av' in 'avrekh' means father in?",
+    "o": [
+     "wisdom",
+     "strength",
+     "wealth"
+    ]
+   }
+  },
+  "41:43.2#3": {
+   "qid": "41:43.2#3",
+   "q": "לפי ר' יוסי, ר' יהודה ___ הכתובים?",
+   "options": [
+    "מעוות",
+    "שוכח",
+    "מקצר"
+   ],
+   "en": {
+    "q": "Per R' Yosi, R' Yehuda ___ the scriptures?",
+    "o": [
+     "distorts",
+     "forgets",
+     "shortens"
+    ]
+   }
+  },
+  "41:43.2#4": {
+   "qid": "41:43.2#4",
+   "q": "מי שאינו ריכא גם אינו בר?",
+   "options": [
+    "ריכא",
+    "חורין",
+    "נש"
+   ],
+   "en": {
+    "q": "One who isn't a king also isn't a son of?",
+    "o": [
+     "a king",
+     "freedom",
+     "man"
+    ]
+   }
+  },
+  "41:43.2#5": {
+   "qid": "41:43.2#5",
+   "q": "ראיית ר' יוסי לפירושו מהמילים?",
+   "options": [
+    "\"ונתון אתו\"",
+    "\"וירכב אתו\"",
+    "\"ויקראו לפניו\""
+   ],
+   "en": {
+    "q": "R' Yosi's proof for his interpretation is from?",
+    "o": [
+     "\"and set him\"",
+     "\"and rode him\"",
+     "\"and called before him\""
+    ]
+   }
+  },
+  "41:43.2#6": {
+   "qid": "41:43.2#6",
+   "q": "בנוסח אחר, \"רך\" מלך בלשון?",
+   "options": [
+    "רומי",
+    "יווני",
+    "פרסי"
+   ],
+   "en": {
+    "q": "In an alternate version, 'rakh' means king in?",
+    "o": [
+     "Roman",
+     "Greek",
+     "Persian"
+    ]
+   }
+  },
+  "41:43.2#7": {
+   "qid": "41:43.2#7",
+   "q": "דרשת ר' יהודה מובאת בדברי?",
+   "options": [
+    "אגדה",
+    "הלכה",
+    "קבלה"
+   ],
+   "en": {
+    "q": "R' Yehuda's drasha is cited from?",
+    "o": [
+     "aggada",
+     "halakha",
+     "kabbala"
+    ]
+   }
+  },
+  "41:44.1#0": {
+   "qid": "41:44.1#0",
+   "q": "\"אני פרעה\" – שיש בידי יכולת ל?",
+   "options": [
+    "לגזור",
+    "לכבוש",
+    "לסלוח"
+   ],
+   "en": {
+    "q": "'I am Pharaoh' – I have the power to?",
+    "o": [
+     "decree",
+     "conquer",
+     "forgive"
+    ]
+   }
+  }
+ },
+ "kept": {}
+}

@@ -1,0 +1,209 @@
+{
+ "good": {
+  "35:11.4#0": {
+   "qid": "35:11.4#0",
+   "q": "\"גוים\" מתייחסת לבני מי?",
+   "options": [
+    "יוסף",
+    "יעקב",
+    "בנימין"
+   ],
+   "en": {
+    "q": "\"Goyim\" refers to whose sons?",
+    "o": [
+     "Joseph",
+     "Jacob",
+     "Benjamin"
+    ]
+   }
+  },
+  "35:11.5#0": {
+   "qid": "35:11.5#0",
+   "q": "\"ומלכים\" הם משבט מי?",
+   "options": [
+    "בנימין",
+    "יהודה",
+    "אפרים"
+   ],
+   "en": {
+    "q": "\"Kings\" are from which tribe?",
+    "o": [
+     "Benjamin",
+     "Judah",
+     "Ephraim"
+    ]
+   }
+  },
+  "35:11.5#1": {
+   "qid": "35:11.5#1",
+   "q": "השבטים דרשו \"ומלכים\" כדי לקרב את מי?",
+   "options": [
+    "בנימין",
+    "יהודה",
+    "ראובן"
+   ],
+   "en": {
+    "q": "Tribes used \"kings\" to reconcile with whom?",
+    "o": [
+     "Benjamin",
+     "Judah",
+     "Reuben"
+    ]
+   }
+  },
+  "35:11.6#0": {
+   "qid": "35:11.6#0",
+   "q": "\"קהל גוים\" כמניין מה?",
+   "options": [
+    "שבעים אומות",
+    "שנות גלות",
+    "מלכי ישראל"
+   ],
+   "en": {
+    "q": "\"Congregation of nations\" matching what number?",
+    "o": [
+     "Seventy nations",
+     "Exile years",
+     "Kings of Israel"
+    ]
+   }
+  },
+  "35:11.6#1": {
+   "qid": "35:11.6#1",
+   "q": "בדבר אחר, מה יעשו בניו \"כגוים\"?",
+   "options": [
+    "יקריבו בבמות",
+    "יילחמו ביניהם",
+    "יעבדו אלילים"
+   ],
+   "en": {
+    "q": "In alternate reading, what will sons do \"like nations\"?",
+    "o": [
+     "Sacrifice at altars",
+     "Fight each other",
+     "Worship idols"
+    ]
+   }
+  },
+  "35:13.1#0": {
+   "qid": "35:13.1#0",
+   "q": "מה מלמדנו \"במקום אשר דבר אתו\"?",
+   "options": [
+    "אינו יודע",
+    "מקום המזבח",
+    "בית אל"
+   ],
+   "en": {
+    "q": "What does \"in the place He spoke\" teach?",
+    "o": [
+     "He doesn't know",
+     "Altar location",
+     "Bethel"
+    ]
+   }
+  },
+  "35:16.1#0": {
+   "qid": "35:16.1#0",
+   "q": "\"כברת\" לפי רש״י עצמו היא?",
+   "options": [
+    "מידת קרקע",
+    "מהלך רב",
+    "עונת חריש"
+   ],
+   "en": {
+    "q": "What is \"kivrat\" per Rashi himself?",
+    "o": [
+     "Land measure",
+     "Great distance",
+     "Plowing season"
+    ]
+   }
+  },
+  "35:16.1#1": {
+   "qid": "35:16.1#1",
+   "q": "רש״י דוחה האגדה בגלל פסוק של מי?",
+   "options": [
+    "נעמן",
+    "אליהו",
+    "אברהם"
+   ],
+   "en": {
+    "q": "Rashi rejects the aggadah due to whose verse?",
+    "o": [
+     "Naaman",
+     "Elijah",
+     "Abraham"
+    ]
+   }
+  },
+  "35:17.1#0": {
+   "qid": "35:17.1#0",
+   "q": "חז״ל דרשו \"גם\" — מה נולד עם בנימין?",
+   "options": [
+    "תאומה יתרה",
+    "תאום זכר",
+    "בן נוסף"
+   ],
+   "en": {
+    "q": "Sages expounded \"gam\" — what was born with Benjamin?",
+    "o": [
+     "Extra twin girl",
+     "Twin boy",
+     "Extra son"
+    ]
+   }
+  },
+  "35:18.1#0": {
+   "qid": "35:18.1#0",
+   "q": "\"אוני\" ב\"בן אוני\" פירושו?",
+   "options": [
+    "צערי",
+    "כוחי",
+    "אבלי"
+   ],
+   "en": {
+    "q": "\"Oni\" in \"Ben Oni\" means?",
+    "o": [
+     "My suffering",
+     "My strength",
+     "My mourning"
+    ]
+   }
+  },
+  "35:18.2#0": {
+   "qid": "35:18.2#0",
+   "q": "\"בנימין\" נקרא כך כי נולד ב—?",
+   "options": [
+    "דרום",
+    "מזרח",
+    "צפון"
+   ],
+   "en": {
+    "q": "\"Benjamin\" named so because born in the—?",
+    "o": [
+     "South",
+     "East",
+     "North"
+    ]
+   }
+  },
+  "35:18.3#0": {
+   "qid": "35:18.3#0",
+   "q": "\"בנימין\" מלא כי \"ימין\" מלשון?",
+   "options": [
+    "דרום",
+    "כוח",
+    "ברכה"
+   ],
+   "en": {
+    "q": "\"Benjamin\" plene because \"yamin\" means?",
+    "o": [
+     "South",
+     "Strength",
+     "Blessing"
+    ]
+   }
+  }
+ },
+ "kept": {}
+}

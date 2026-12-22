@@ -1,0 +1,209 @@
+{
+ "good": {
+  "43:26.1#0": {
+   "qid": "43:26.1#0",
+   "q": "\"הביתה\" – מהיכן להיכן?",
+   "options": [
+    "מפרוזדור לטרקלין",
+    "מרחוב לבית",
+    "מחצר לגג"
+   ],
+   "en": {
+    "q": "\"To the house\" – from where to where?",
+    "o": [
+     "Corridor to hall",
+     "Street to house",
+     "Yard to roof"
+    ]
+   }
+  },
+  "43:28.1#0": {
+   "qid": "43:28.1#0",
+   "q": "מהי קידה לפי רש\"י?",
+   "options": [
+    "כפיפת קדקד",
+    "השתטחות לארץ",
+    "כריעת ברכיים"
+   ],
+   "en": {
+    "q": "What is 'kida' according to Rashi?",
+    "o": [
+     "Bowing head",
+     "Prostrating",
+     "Kneeling"
+    ]
+   }
+  },
+  "43:28.1#1": {
+   "qid": "43:28.1#1",
+   "q": "על מה קדו האחים והשתחוו?",
+   "options": [
+    "שאלת שלום",
+    "ראיית יוסף",
+    "קבלת מנחה"
+   ],
+   "en": {
+    "q": "Why did the brothers bow?",
+    "o": [
+     "Greeting",
+     "Seeing Joseph",
+     "Receiving gift"
+    ]
+   }
+  },
+  "43:29.1#0": {
+   "qid": "43:29.1#0",
+   "q": "מדוע בירך יוסף את בנימין בחנינה?",
+   "options": [
+    "לא נולד עדיין",
+    "היה הצעיר",
+    "היה עצוב"
+   ],
+   "en": {
+    "q": "Why did Joseph bless Benjamin with grace?",
+    "o": [
+     "Not yet born",
+     "Was youngest",
+     "Was sad"
+    ]
+   }
+  },
+  "43:29.1#1": {
+   "qid": "43:29.1#1",
+   "q": "\"אשר חנן אלהים את עבדך\" מאיזה פרק?",
+   "options": [
+    "בראשית ל\"ג",
+    "בראשית ל\"ב",
+    "בראשית ל\"ה"
+   ],
+   "en": {
+    "q": "\"God has graciously given\" – which chapter?",
+    "o": [
+     "Genesis 33",
+     "Genesis 32",
+     "Genesis 35"
+    ]
+   }
+  },
+  "43:30.1#0": {
+   "qid": "43:30.1#0",
+   "q": "מדוע נכמרו רחמי יוסף?",
+   "options": [
+    "שמות בניו",
+    "בכי בנימין",
+    "זקנת אביו"
+   ],
+   "en": {
+    "q": "Why was Joseph moved?",
+    "o": [
+     "Sons' names",
+     "Benjamin's crying",
+     "Father's old age"
+    ]
+   }
+  },
+  "43:30.1#1": {
+   "qid": "43:30.1#1",
+   "q": "מה שאל יוסף את בנימין תחילה?",
+   "options": [
+    "אח מאם",
+    "בנים",
+    "שם אביו"
+   ],
+   "en": {
+    "q": "What did Joseph ask Benjamin first?",
+    "o": [
+     "Maternal brother",
+     "Children",
+     "Father's name"
+    ]
+   }
+  },
+  "43:30.1#2": {
+   "qid": "43:30.1#2",
+   "q": "מה ענה בנימין על אחיו?",
+   "options": [
+    "איני יודע היכנו",
+    "מת",
+    "אין לי"
+   ],
+   "en": {
+    "q": "What did Benjamin say about his brother?",
+    "o": [
+     "Don't know where",
+     "He died",
+     "Have none"
+    ]
+   }
+  },
+  "43:30.1#3": {
+   "qid": "43:30.1#3",
+   "q": "כמה בנים היו לבנימין?",
+   "options": [
+    "עשרה",
+    "שבעה",
+    "חמישה"
+   ],
+   "en": {
+    "q": "How many sons did Benjamin have?",
+    "o": [
+     "Ten",
+     "Seven",
+     "Five"
+    ]
+   }
+  },
+  "43:30.1#4": {
+   "qid": "43:30.1#4",
+   "q": "מה שאל יוסף לאחר שמיעת השמות?",
+   "options": [
+    "טיבן",
+    "גילם",
+    "מספרם"
+   ],
+   "en": {
+    "q": "What did Joseph ask after hearing the names?",
+    "o": [
+     "Their meaning",
+     "Their age",
+     "Their number"
+    ]
+   }
+  },
+  "43:30.1#5": {
+   "qid": "43:30.1#5",
+   "q": "על שם מה נקראו בני בנימין?",
+   "options": [
+    "אחיו וצרותיו",
+    "אבותיו ואמותיו",
+    "מקומות מגוריו"
+   ],
+   "en": {
+    "q": "After whom were Benjamin's sons named?",
+    "o": [
+     "Brother and troubles",
+     "Ancestors",
+     "Dwelling places"
+    ]
+   }
+  },
+  "43:30.1#6": {
+   "qid": "43:30.1#6",
+   "q": "\"בכר\" – בכור למי?",
+   "options": [
+    "לאמי",
+    "לאבי",
+    "לשבטו"
+   ],
+   "en": {
+    "q": "\"Bekher\" – firstborn to whom?",
+    "o": [
+     "My mother",
+     "My father",
+     "His tribe"
+    ]
+   }
+  }
+ },
+ "kept": {}
+}

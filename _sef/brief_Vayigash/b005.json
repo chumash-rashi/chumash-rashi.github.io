@@ -1,0 +1,209 @@
+{
+ "good": {
+  "46:19.1#0": {
+   "qid": "46:19.1#0",
+   "q": "מדוע רק רחל נקראת \"אשת יעקב\"?",
+   "options": [
+    "עיקרו של בית",
+    "נישאה ראשונה",
+    "אם הבכור"
+   ],
+   "en": {
+    "q": "Why is only Rachel called 'wife of Jacob'?",
+    "o": [
+     "Mainstay of home",
+     "Married first",
+     "Firstborn's mother"
+    ]
+   }
+  },
+  "46:26.1#0": {
+   "qid": "46:26.1#0",
+   "q": "\"הבאה\" הראשונה בלשון הווה כי היו עדיין בדרך. כמה היו?",
+   "options": [
+    "שישים ושש",
+    "שבעים",
+    "שמונים"
+   ],
+   "en": {
+    "q": "'Coming' is present tense—still traveling. How many were they?",
+    "o": [
+     "Sixty-six",
+     "Seventy",
+     "Eighty"
+    ]
+   }
+  },
+  "46:26.1#1": {
+   "qid": "46:26.1#1",
+   "q": "מדוע נפש יעקב ביחיד?",
+   "options": [
+    "עבדו אל אחד",
+    "היו מעטים",
+    "היו קרובים"
+   ],
+   "en": {
+    "q": "Why is Jacob's 'nefesh' singular?",
+    "o": [
+     "Served one God",
+     "Were few",
+     "Were close"
+    ]
+   }
+  },
+  "46:28.1#0": {
+   "qid": "46:28.1#0",
+   "q": "מה שלח יעקב את יהודה לעשות בגושן?",
+   "options": [
+    "להכין מקום",
+    "ללמד תורה",
+    "לשמור עליו"
+   ],
+   "en": {
+    "q": "What was Judah sent to do in Goshen?",
+    "o": [
+     "Prepare place",
+     "Teach Torah",
+     "Guard him"
+    ]
+   }
+  },
+  "46:28.2#0": {
+   "qid": "46:28.2#0",
+   "q": "מה פירוש \"לפניו\" בפשט?",
+   "options": [
+    "קודם שיגיע",
+    "לכבודו",
+    "לביתו"
+   ],
+   "en": {
+    "q": "What does 'before him' mean in peshat?",
+    "o": [
+     "Before arriving",
+     "In his honor",
+     "To his home"
+    ]
+   }
+  },
+  "46:28.2#1": {
+   "qid": "46:28.2#1",
+   "q": "לפי המדרש, מה תיקן יהודה בגושן?",
+   "options": [
+    "בית תלמוד",
+    "בית מקדש",
+    "שדות"
+   ],
+   "en": {
+    "q": "Per Midrash, what did Judah establish in Goshen?",
+    "o": [
+     "Study hall",
+     "Temple",
+     "Fields"
+    ]
+   }
+  },
+  "46:29.1#0": {
+   "qid": "46:29.1#0",
+   "q": "מדוע אסר יוסף את מרכבתו בעצמו?",
+   "options": [
+    "לכבוד אביו",
+    "מחוסר עבדים",
+    "למהר לברוח"
+   ],
+   "en": {
+    "q": "Why did Joseph harness his chariot himself?",
+    "o": [
+     "Honor his father",
+     "Lacked servants",
+     "Hurry to flee"
+    ]
+   }
+  },
+  "46:29.2#0": {
+   "qid": "46:29.2#0",
+   "q": "\"וירא אליו\" — מי נראה למי?",
+   "options": [
+    "יוסף לאביו",
+    "יעקב ליוסף",
+    "שניהם זה לזה"
+   ],
+   "en": {
+    "q": "'He appeared to him'—who appeared to whom?",
+    "o": [
+     "Joseph to father",
+     "Jacob to Joseph",
+     "Both to each other"
+    ]
+   }
+  },
+  "46:29.3#0": {
+   "qid": "46:29.3#0",
+   "q": "מה פירוש \"עוד\" ב\"ויבך על צואריו עוד\"?",
+   "options": [
+    "ריבוי",
+    "חזרה",
+    "המשכיות"
+   ],
+   "en": {
+    "q": "What does 'od' mean in 'wept on his neck od'?",
+    "o": [
+     "Abundance",
+     "Repetition",
+     "Continuity"
+    ]
+   }
+  },
+  "46:29.3#1": {
+   "qid": "46:29.3#1",
+   "q": "מדוע יעקב לא נשק ליוסף?",
+   "options": [
+    "קרא קריאת שמע",
+    "כעס עליו",
+    "חש חולשה"
+   ],
+   "en": {
+    "q": "Why didn't Jacob kiss Joseph?",
+    "o": [
+     "Reciting Shema",
+     "Angry at him",
+     "Felt weak"
+    ]
+   }
+  },
+  "46:30.1#0": {
+   "qid": "46:30.1#0",
+   "q": "מדוע חשב יעקב שימות שתי מיתות?",
+   "options": [
+    "השכינה הסתלקה",
+    "חטא בחינוך",
+    "התאבל יותר מדי"
+   ],
+   "en": {
+    "q": "Why did Jacob fear dying two deaths?",
+    "o": [
+     "Shechina departed",
+     "Sinned in parenting",
+     "Mourned excessively"
+    ]
+   }
+  },
+  "46:31.1#0": {
+   "qid": "46:31.1#0",
+   "q": "מה עוד אמר יוסף לפרעה על משפחתו?",
+   "options": [
+    "רועי צאן",
+    "סוחרים",
+    "אומנים"
+   ],
+   "en": {
+    "q": "What else did Joseph tell Pharaoh about his family?",
+    "o": [
+     "Shepherds",
+     "Merchants",
+     "Craftsmen"
+    ]
+   }
+  }
+ },
+ "kept": {}
+}

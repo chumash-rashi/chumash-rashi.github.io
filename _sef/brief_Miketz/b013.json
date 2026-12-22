@@ -1,0 +1,209 @@
+{
+ "good": {
+  "42:4.1#0": {
+   "qid": "42:4.1#0",
+   "q": "מדוע חשש יעקב לאסון בדרך ולא בבית?",
+   "options": [
+    "השטן מקטרג בסכנה",
+    "הדרך מלאה שודדים",
+    "חיות רעות בדרך"
+   ],
+   "en": {
+    "q": "Why fear disaster on the road, not at home?",
+    "o": [
+     "Satan accuses in danger",
+     "Road full of robbers",
+     "Wild beasts on road"
+    ]
+   }
+  },
+  "42:5.1#0": {
+   "qid": "42:5.1#0",
+   "q": "מדוע נכנסו האחים בפתחים נפרדים?",
+   "options": [
+    "עין הרע",
+    "חיפוש יוסף",
+    "חיסכון זמן"
+   ],
+   "en": {
+    "q": "Why did the brothers enter through separate gates?",
+    "o": [
+     "Evil eye",
+     "Searching for Yosef",
+     "Saving time"
+    ]
+   }
+  },
+  "42:5.1#1": {
+   "qid": "42:5.1#1",
+   "q": "מה פירוש \"בתוך הבאים\"?",
+   "options": [
+    "מטמינים עצמם",
+    "הולכים בגלוי",
+    "באו בשיירה"
+   ],
+   "en": {
+    "q": "What does \"among the comers\" mean?",
+    "o": [
+     "Hiding themselves",
+     "Walking openly",
+     "Came in caravan"
+    ]
+   }
+  },
+  "42:5.1#2": {
+   "qid": "42:5.1#2",
+   "q": "מי ציוה שלא יתראו בפתח אחד?",
+   "options": [
+    "אביהם",
+    "ראובן",
+    "יהודה"
+   ],
+   "en": {
+    "q": "Who commanded not to appear at one gate?",
+    "o": [
+     "Their father",
+     "Reuven",
+     "Yehuda"
+    ]
+   }
+  },
+  "42:5.1#3": {
+   "qid": "42:5.1#3",
+   "q": "אילו תכונות גרמו לחשש מעין הרע?",
+   "options": [
+    "נאים וגיבורים",
+    "חכמים וגיבורים",
+    "נאים ועשירים"
+   ],
+   "en": {
+    "q": "Which traits caused concern of evil eye?",
+    "o": [
+     "Handsome and mighty",
+     "Wise and mighty",
+     "Handsome and wealthy"
+    ]
+   }
+  },
+  "42:6.1#0": {
+   "qid": "42:6.1#0",
+   "q": "מהי השתחוואה לפי רש״י?",
+   "options": [
+    "פישוט ידים ורגלים",
+    "כריעת ברכיים",
+    "הרכנת ראש"
+   ],
+   "en": {
+    "q": "What is bowing according to Rashi?",
+    "o": [
+     "Spreading hands and feet",
+     "Kneeling",
+     "Head nod"
+    ]
+   }
+  },
+  "42:6.1#1": {
+   "qid": "42:6.1#1",
+   "q": "מה פירוש \"אפים\" לפי רש״י?",
+   "options": [
+    "פניהם",
+    "ברכיהם",
+    "ידיהם"
+   ],
+   "en": {
+    "q": "What does \"apayim\" mean per Rashi?",
+    "o": [
+     "Their faces",
+     "Their knees",
+     "Their hands"
+    ]
+   }
+  },
+  "42:6.1#2": {
+   "qid": "42:6.1#2",
+   "q": "פישוט ידים ורגלים חל על כל השתחוואה או רק כאן?",
+   "options": [
+    "כל השתחוואה",
+    "רק כאן",
+    "רק לפני מלך"
+   ],
+   "en": {
+    "q": "Does spreading limbs apply to every bowing or only here?",
+    "o": [
+     "Every bowing",
+     "Only here",
+     "Only before a king"
+    ]
+   }
+  },
+  "42:8.1#0": {
+   "qid": "42:8.1#0",
+   "q": "מדוע יוסף הכיר את אחיו?",
+   "options": [
+    "הניחם חתומי זקן",
+    "דיברו עברית",
+    "לבשו בגדי כנען"
+   ],
+   "en": {
+    "q": "Why did Yosef recognize his brothers?",
+    "o": [
+     "Left them bearded",
+     "Spoke Hebrew",
+     "Wore Canaan garb"
+    ]
+   }
+  },
+  "42:8.2#0": {
+   "qid": "42:8.2#0",
+   "q": "מדוע האחים לא הכירו את יוסף?",
+   "options": [
+    "עכשיו חתום זקן",
+    "דיבר מצרית",
+    "עברו שנים רבות"
+   ],
+   "en": {
+    "q": "Why didn't the brothers recognize Yosef?",
+    "o": [
+     "Now had a beard",
+     "Spoke Egyptian",
+     "Many years passed"
+    ]
+   }
+  },
+  "42:4.1#1": {
+   "qid": "42:4.1#1",
+   "q": "מי אמר שהשטן מקטרג בשעת הסכנה?",
+   "options": [
+    "ר\"א בן יעקב",
+    "ר\"א בן עזריה",
+    "ר\"י בן לוי"
+   ],
+   "en": {
+    "q": "Who said Satan accuses in times of danger?",
+    "o": [
+     "R. Eliezer b. Yaakov",
+     "R. Elazar b. Azariah",
+     "R. Yehoshua b. Levi"
+    ]
+   }
+  },
+  "42:7.1#0": {
+   "qid": "42:7.1#0",
+   "q": "\"ויתנכר\" — נעשה כנכרי במה?",
+   "options": [
+    "בדברים",
+    "בלבוש",
+    "במראה"
+   ],
+   "en": {
+    "q": "\"Vayitnaker\" — acted foreign in what?",
+    "o": [
+     "Speech",
+     "Clothing",
+     "Appearance"
+    ]
+   }
+  }
+ },
+ "kept": {}
+}

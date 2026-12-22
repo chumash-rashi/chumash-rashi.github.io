@@ -1,0 +1,209 @@
+{
+ "good": {
+  "12:6.3#0": {
+   "qid": "12:6.3#0",
+   "q": "מה הראה ה' לאברם ב\"אלון מורה\"?",
+   "options": [
+    "גריזים ועיבל",
+    "ארץ ישראל",
+    "המקדש"
+   ],
+   "en": {
+    "q": "What did God show Abram at 'Elon Moreh'?",
+    "o": [
+     "Gerizim and Eival",
+     "Land of Israel",
+     "The Temple"
+    ]
+   }
+  },
+  "12:6.4#0": {
+   "qid": "12:6.4#0",
+   "q": "מה עשה הכנעני כש\"הכנעני אז בארץ\"?",
+   "options": [
+    "כבש מזרע שם",
+    "ישב מאז ומעולם",
+    "עמד לצאת"
+   ],
+   "en": {
+    "q": "What was the Canaanite doing when 'the Canaanite was then in the land'?",
+    "o": [
+     "Conquering from Shem's seed",
+     "Dwelling since forever",
+     "About to leave"
+    ]
+   }
+  },
+  "12:7.1#0": {
+   "qid": "12:7.1#0",
+   "q": "על מה בנה אברם מזבח בפסוק זה?",
+   "options": [
+    "בשורת הזרע והארץ",
+    "הצלה מסכנות הדרך",
+    "כפרה על חטא"
+   ],
+   "en": {
+    "q": "Why did Abram build an altar in this verse?",
+    "o": [
+     "Tidings of seed and land",
+     "Salvation from danger",
+     "Atonement for sin"
+    ]
+   }
+  },
+  "12:8.1#0": {
+   "qid": "12:8.1#0",
+   "q": "מה העתיק אברם כש\"ויעתק משם\"?",
+   "options": [
+    "אהלו",
+    "מזבחו",
+    "צאנו"
+   ],
+   "en": {
+    "q": "What did Abram move when 'he moved from there'?",
+    "o": [
+     "His tent",
+     "His altar",
+     "His flock"
+    ]
+   }
+  },
+  "12:8.2#0": {
+   "qid": "12:8.2#0",
+   "q": "\"מקדם לביתאל\" היינו לאיזה כיוון?",
+   "options": [
+    "מזרח",
+    "צפון",
+    "דרום"
+   ],
+   "en": {
+    "q": "'East of Beit El' means which direction?",
+    "o": [
+     "East",
+     "North",
+     "South"
+    ]
+   }
+  },
+  "12:9.1#0": {
+   "qid": "12:9.1#0",
+   "q": "מה פירוש \"הלוך ונסוע\"?",
+   "options": [
+    "נסע בהפסקות",
+    "נסע ברציפות",
+    "הלך ברגל"
+   ],
+   "en": {
+    "q": "What does 'traveling and journeying' mean?",
+    "o": [
+     "Traveled intermittently",
+     "Traveled continuously",
+     "Walked on foot"
+    ]
+   }
+  },
+  "12:9.1#1": {
+   "qid": "12:9.1#1",
+   "q": "לאן כיוון אברם מסעותיו \"הנגבה\"?",
+   "options": [
+    "ירושלים",
+    "מצרים",
+    "סדום"
+   ],
+   "en": {
+    "q": "Where did Abram head going 'southward'?",
+    "o": [
+     "Jerusalem",
+     "Egypt",
+     "Sodom"
+    ]
+   }
+  },
+  "12:10.1#0": {
+   "qid": "12:10.1#0",
+   "q": "למה בא רעב בארץ כנען?",
+   "options": [
+    "לנסות אברם",
+    "להעניש הכנענים",
+    "להעשיר אברם"
+   ],
+   "en": {
+    "q": "Why did famine come to Canaan?",
+    "o": [
+     "To test Abram",
+     "To punish Canaanites",
+     "To enrich Abram"
+    ]
+   }
+  },
+  "12:8.3#0": {
+   "qid": "12:8.3#0",
+   "q": "מה לומדים מכתיב \"אהלה\" בה\"א?",
+   "options": [
+    "אשתו קודם",
+    "שרה בלבד",
+    "אוהל משותף"
+   ],
+   "en": {
+    "q": "What is learned from the spelling \"aholah\" with a heh?",
+    "o": [
+     "wife's first",
+     "Sarah's only",
+     "shared tent"
+    ]
+   }
+  },
+  "12:8.4#0": {
+   "qid": "12:8.4#0",
+   "q": "למה בנה אברם מזבח בין בית אל לעי?",
+   "options": [
+    "עון עכן",
+    "הודאה לה'",
+    "קידוש השם"
+   ],
+   "en": {
+    "q": "Why did Avram build an altar between Beit El and Ai?",
+    "o": [
+     "Achan's sin",
+     "thanksgiving",
+     "sanctifying God"
+    ]
+   }
+  },
+  "12:11.1#0": {
+   "qid": "12:11.1#0",
+   "q": "לפי הפשט, מה כוונת \"הנה נא ידעתי\"?",
+   "options": [
+    "ידע מזמן",
+    "גילה עכשיו",
+    "שמע מאחרים"
+   ],
+   "en": {
+    "q": "According to pshat, what does \"behold now I know\" mean?",
+    "o": [
+     "knew long ago",
+     "discovered now",
+     "heard from others"
+    ]
+   }
+  },
+  "12:11.1#1": {
+   "qid": "12:11.1#1",
+   "q": "לפי האגדה, למה לא הכיר ביופיה עד עכשיו?",
+   "options": [
+    "צניעות",
+    "חולשה",
+    "עיוורון"
+   ],
+   "en": {
+    "q": "Per the Aggadah, why didn't he recognize her beauty until now?",
+    "o": [
+     "modesty",
+     "weakness",
+     "blindness"
+    ]
+   }
+  }
+ },
+ "kept": {}
+}

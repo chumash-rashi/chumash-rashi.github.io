@@ -1,0 +1,107 @@
+{
+ "good": {
+  "28:4.1#0": {
+   "qid": "28:4.1#0",
+   "q": "מהי \"ברכת אברהם\" לפי רש\"י?",
+   "options": [
+    "גוי גדול",
+    "עושר רב",
+    "אריכות ימים"
+   ],
+   "en": {
+    "q": "What is 'the blessing of Abraham' per Rashi?",
+    "o": [
+     "great nation",
+     "great wealth",
+     "long life"
+    ]
+   }
+  },
+  "28:7.1#0": {
+   "qid": "28:7.1#0",
+   "q": "\"וישמע יעקב\" מחובר לאיזה ענין?",
+   "options": [
+    "ראיית עשו",
+    "ציווי רבקה",
+    "ברכת יצחק"
+   ],
+   "en": {
+    "q": "'And Jacob listened' connects to whose perspective?",
+    "o": [
+     "Esau's seeing",
+     "Rebekah's command",
+     "Isaac's blessing"
+    ]
+   }
+  },
+  "28:9.1#0": {
+   "qid": "28:9.1#0",
+   "q": "מי השיא את מחלת לעשו?",
+   "options": [
+    "נביות",
+    "ישמעאל",
+    "אברהם"
+   ],
+   "en": {
+    "q": "Who married off Machalat to Esau?",
+    "o": [
+     "Nebaioth",
+     "Ishmael",
+     "Abraham"
+    ]
+   }
+  },
+  "28:9.1#1": {
+   "qid": "28:9.1#1",
+   "q": "היכן נטמן יעקב י\"ד שנה?",
+   "options": [
+    "בית עבר",
+    "בית לבן",
+    "בית יצחק"
+   ],
+   "en": {
+    "q": "Where did Jacob hide for 14 years?",
+    "o": [
+     "house of Ever",
+     "house of Laban",
+     "house of Isaac"
+    ]
+   }
+  },
+  "28:9.2#0": {
+   "qid": "28:9.2#0",
+   "q": "מה מלמד \"על נשיו\" על עשו?",
+   "options": [
+    "הוסיף רשעה",
+    "חזר בתשובה",
+    "העדיף מחלת"
+   ],
+   "en": {
+    "q": "What does 'in addition to his wives' teach about Esau?",
+    "o": [
+     "added wickedness",
+     "repented",
+     "preferred Machalat"
+    ]
+   }
+  },
+  "28:5.1#0": {
+   "qid": "28:5.1#0",
+   "q": "מה רש\"י אומר על \"אם יעקב ועשו\"?",
+   "options": [
+    "לא ידוע",
+    "אהבת שניהם",
+    "בכורת עשו"
+   ],
+   "en": {
+    "q": "What does Rashi say about 'the mother of Jacob and Esau'?",
+    "o": [
+     "Unknown",
+     "Love of both",
+     "Esau's birthright"
+    ]
+   }
+  }
+ },
+ "kept": {}
+}

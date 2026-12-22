@@ -1,0 +1,209 @@
+{
+ "good": {
+  "17:7.1#0": {
+   "qid": "17:7.1#0",
+   "q": "\"והקמתי את בריתי\" - הברית היא להיות ל...",
+   "options": [
+    "אלהים",
+    "מלך",
+    "אב"
+   ],
+   "en": {
+    "q": "\"I will establish My covenant\" - the covenant is to be their...",
+    "o": [
+     "God",
+     "king",
+     "father"
+    ]
+   }
+  },
+  "17:8.1#0": {
+   "qid": "17:8.1#0",
+   "q": "\"והייתי להם לאלהים\" חל על הדר ב...",
+   "options": [
+    "ארץ ישראל",
+    "חוצה לארץ",
+    "מצרים"
+   ],
+   "en": {
+    "q": "\"I will be their God\" applies to those in...",
+    "o": [
+     "Land of Israel",
+     "diaspora",
+     "Egypt"
+    ]
+   }
+  },
+  "17:9.1#0": {
+   "qid": "17:9.1#0",
+   "q": "הוי\"ו ב\"ואתה\" מוסיפה על...",
+   "options": [
+    "ענין ראשון",
+    "ענין חדש",
+    "ברית שרה"
+   ],
+   "en": {
+    "q": "The vav in \"and you\" adds to the...",
+    "o": [
+     "previous matter",
+     "new matter",
+     "Sarah's covenant"
+    ]
+   }
+  },
+  "17:10.1#0": {
+   "qid": "17:10.1#0",
+   "q": "\"ביני וביניכם\" מכוון לחיים...",
+   "options": [
+    "עכשיו",
+    "בעתיד",
+    "בעבר"
+   ],
+   "en": {
+    "q": "\"Between Me and you\" refers to those alive...",
+    "o": [
+     "now",
+     "in future",
+     "in past"
+    ]
+   }
+  },
+  "17:10.2#0": {
+   "qid": "17:10.2#0",
+   "q": "\"ובין זרעך אחריך\" מכוון לעתידים...",
+   "options": [
+    "להיוולד",
+    "למות",
+    "להתגייר"
+   ],
+   "en": {
+    "q": "\"And your seed after you\" refers to those yet to...",
+    "o": [
+     "be born",
+     "die",
+     "convert"
+    ]
+   }
+  },
+  "17:10.3#0": {
+   "qid": "17:10.3#0",
+   "q": "\"המול\" לפי רש\"י משמעותו כמו...",
+   "options": [
+    "להמול",
+    "נימול",
+    "ימול"
+   ],
+   "en": {
+    "q": "\"Himol\" according to Rashi means like...",
+    "o": [
+     "to circumcise",
+     "was circumcised",
+     "will circumcise"
+    ]
+   }
+  },
+  "17:11.1#0": {
+   "qid": "17:11.1#0",
+   "q": "הנו\"ן ב\"ונמלתם\" היא...",
+   "options": [
+    "יתרה",
+    "שורשית",
+    "נסתרת"
+   ],
+   "en": {
+    "q": "The nun in \"v'nimaltem\" is...",
+    "o": [
+     "extra",
+     "root-letter",
+     "hidden"
+    ]
+   }
+  },
+  "17:12.1#0": {
+   "qid": "17:12.1#0",
+   "q": "\"יליד בית\" נולד ל...",
+   "options": [
+    "שפחה",
+    "אדון",
+    "נכרי"
+   ],
+   "en": {
+    "q": "\"Born in the house\" was born to a...",
+    "o": [
+     "maidservant",
+     "master",
+     "stranger"
+    ]
+   }
+  },
+  "17:12.2#0": {
+   "qid": "17:12.2#0",
+   "q": "עבד \"מקנת כסף\" נקנה אחרי ש...",
+   "options": [
+    "נולד",
+    "גדל",
+    "הזדקן"
+   ],
+   "en": {
+    "q": "A \"purchased\" slave was bought after being...",
+    "o": [
+     "born",
+     "grown",
+     "aged"
+    ]
+   }
+  },
+  "17:13.1#0": {
+   "qid": "17:13.1#0",
+   "q": "כפילת \"יליד ביתך\" מלמדת שיש נימול אחרי...",
+   "options": [
+    "שמונה ימים",
+    "שלושה ימים",
+    "שנה"
+   ],
+   "en": {
+    "q": "Repeating \"born in house\" teaches some circumcised after...",
+    "o": [
+     "eight days",
+     "three days",
+     "one year"
+    ]
+   }
+  },
+  "17:14.1#0": {
+   "qid": "17:14.1#0",
+   "q": "\"וערל זכר\" - המילה במקום ההבדל בין...",
+   "options": [
+    "זכר לנקבה",
+    "גדול לקטן",
+    "ישראל לגוי"
+   ],
+   "en": {
+    "q": "\"Uncircumcised male\" - circumcision where difference between...",
+    "o": [
+     "male and female",
+     "adult and child",
+     "Jew and gentile"
+    ]
+   }
+  },
+  "17:14.2#0": {
+   "qid": "17:14.2#0",
+   "q": "הערל נכרת משהגיע לגיל...",
+   "options": [
+    "עונשין",
+    "שמונה",
+    "נישואין"
+   ],
+   "en": {
+    "q": "The uncircumcised gets karet from age of...",
+    "o": [
+     "punishment",
+     "eight",
+     "marriage"
+    ]
+   }
+  }
+ },
+ "kept": {}
+}

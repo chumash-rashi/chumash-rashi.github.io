@@ -1,0 +1,209 @@
+{
+ "good": {
+  "37:35.2#0": {
+   "qid": "37:35.2#0",
+   "q": "יעקב לא התנחם כי יוסף היה",
+   "options": [
+    "חי",
+    "אהוב",
+    "שבוי"
+   ],
+   "en": {
+    "q": "Jacob couldn't be consoled because Joseph was",
+    "o": [
+     "alive",
+     "beloved",
+     "captive"
+    ]
+   }
+  },
+  "37:35.3#0": {
+   "qid": "37:35.3#0",
+   "q": "\"אל\" ב\"ארד אל בני\" משמשת בלשון",
+   "options": [
+    "על",
+    "לעבר",
+    "עם"
+   ],
+   "en": {
+    "q": "\"El\" in \"I will descend el my son\" means",
+    "o": [
+     "about",
+     "toward",
+     "with"
+    ]
+   }
+  },
+  "37:35.4#0": {
+   "qid": "37:35.4#0",
+   "q": "\"שאלה\" לפי פשוטו פירושה",
+   "options": [
+    "קבר",
+    "מדבר",
+    "ארמון"
+   ],
+   "en": {
+    "q": "\"Sheolah\" literally means",
+    "o": [
+     "grave",
+     "desert",
+     "palace"
+    ]
+   }
+  },
+  "37:35.4#1": {
+   "qid": "37:35.4#1",
+   "q": "לפי הסימן, אם לא ימות בנו לא יראה",
+   "options": [
+    "גיהנם",
+    "גלות",
+    "מלחמה"
+   ],
+   "en": {
+    "q": "Per the sign, if no son dies he won't see",
+    "o": [
+     "Gehenna",
+     "exile",
+     "war"
+    ]
+   }
+  },
+  "37:35.5#0": {
+   "qid": "37:35.5#0",
+   "q": "יצחק לא התאבל כי ידע שיוסף",
+   "options": [
+    "חי",
+    "צדיק",
+    "בשמים"
+   ],
+   "en": {
+    "q": "Isaac didn't mourn knowing Joseph was",
+    "o": [
+     "alive",
+     "righteous",
+     "in heaven"
+    ]
+   }
+  },
+  "37:36.1#0": {
+   "qid": "37:36.1#0",
+   "q": "\"שר הטבחים\" שוחט",
+   "options": [
+    "בהמות",
+    "אסירים",
+    "אויבים"
+   ],
+   "en": {
+    "q": "\"Chief butcher\" slaughters",
+    "o": [
+     "animals",
+     "prisoners",
+     "enemies"
+    ]
+   }
+  },
+  "38:1.1#0": {
+   "qid": "38:1.1#0",
+   "q": "האחים טענו שיהודה היה צריך לייעץ",
+   "options": [
+    "להשיבו",
+    "להרגו",
+    "להסתירו"
+   ],
+   "en": {
+    "q": "Brothers claimed Judah should have advised",
+    "o": [
+     "returning him",
+     "killing him",
+     "hiding him"
+    ]
+   }
+  },
+  "38:1.2#0": {
+   "qid": "38:1.2#0",
+   "q": "ממי נטה יהודה כש\"ויט\"?",
+   "options": [
+    "מאחיו",
+    "מאביו",
+    "מאשתו"
+   ],
+   "en": {
+    "q": "From whom did Judah turn when \"vayeit\"?",
+    "o": [
+     "his brothers",
+     "his father",
+     "his wife"
+    ]
+   }
+  },
+  "38:1.3#0": {
+   "qid": "38:1.3#0",
+   "q": "יהודה וחירה העדולמי היו",
+   "options": [
+    "שותפים",
+    "שכנים",
+    "קרובים"
+   ],
+   "en": {
+    "q": "Judah and Chirah were",
+    "o": [
+     "partners",
+     "neighbors",
+     "relatives"
+    ]
+   }
+  },
+  "38:2.1#0": {
+   "qid": "38:2.1#0",
+   "q": "\"כנעני\" כאן פירושו",
+   "options": [
+    "סוחר",
+    "יליד הארץ",
+    "חקלאי"
+   ],
+   "en": {
+    "q": "\"Canaanite\" here means",
+    "o": [
+     "merchant",
+     "native",
+     "farmer"
+    ]
+   }
+  },
+  "38:5.1#0": {
+   "qid": "38:5.1#0",
+   "q": "\"כזיב\" נקרא כי האשה פסקה שם מ",
+   "options": [
+    "לדת",
+    "לבכות",
+    "לנדוד"
+   ],
+   "en": {
+    "q": "\"Cheziv\" named because she stopped",
+    "o": [
+     "bearing",
+     "crying",
+     "wandering"
+    ]
+   }
+  },
+  "38:7.1#0": {
+   "qid": "38:7.1#0",
+   "q": "ער השחית זרעו שלא יכחיש",
+   "options": [
+    "יופיה",
+    "עושרו",
+    "כבודו"
+   ],
+   "en": {
+    "q": "Er wasted seed to not diminish her",
+    "o": [
+     "beauty",
+     "wealth",
+     "honor"
+    ]
+   }
+  }
+ },
+ "kept": {}
+}

@@ -1,0 +1,209 @@
+{
+ "good": {
+  "32:4.1#0": {
+   "qid": "32:4.1#0",
+   "q": "\"מלאכים\" ששלח יעקב היו?",
+   "options": [
+    "מלאכי שמים",
+    "שליחים אנושיים",
+    "בני משפחה"
+   ],
+   "en": {
+    "q": "The 'messengers' Jacob sent were?",
+    "o": [
+     "Actual angels",
+     "Human envoys",
+     "Family members"
+    ]
+   }
+  },
+  "32:4.2#0": {
+   "qid": "32:4.2#0",
+   "q": "ה\"א בסוף \"ארצה\" מחליפה?",
+   "options": [
+    "ל' בתחילה",
+    "ב' בתחילה",
+    "מ' בתחילה"
+   ],
+   "en": {
+    "q": "The ה at the end of 'ארצה' replaces?",
+    "o": [
+     "Leading ל",
+     "Leading ב",
+     "Leading מ"
+    ]
+   }
+  },
+  "32:5.1#0": {
+   "qid": "32:5.1#0",
+   "q": "\"גרתי\" רומז שלא נתקיימה בו ברכת?",
+   "options": [
+    "הגבירות",
+    "הבכורה",
+    "הארץ"
+   ],
+   "en": {
+    "q": "'גרתי' hints that the blessing of ___ wasn't fulfilled?",
+    "o": [
+     "Lordship",
+     "Firstborn",
+     "Land"
+    ]
+   }
+  },
+  "32:5.1#1": {
+   "qid": "32:5.1#1",
+   "q": "\"גרתי\" בגימטריא שווה ל?",
+   "options": [
+    "תרי\"ג",
+    "שס\"ה",
+    "רמ\"ח"
+   ],
+   "en": {
+    "q": "'גרתי' in gematria equals?",
+    "o": [
+     "613",
+     "365",
+     "248"
+    ]
+   }
+  },
+  "32:6.1#0": {
+   "qid": "32:6.1#0",
+   "q": "\"שור וחמור\" אינם מברכת?",
+   "options": [
+    "אביו",
+    "לבן",
+    "אמו"
+   ],
+   "en": {
+    "q": "'Ox and donkey' aren't from the blessing of?",
+    "o": [
+     "His father",
+     "Laban",
+     "His mother"
+    ]
+   }
+  },
+  "32:6.2#0": {
+   "qid": "32:6.2#0",
+   "q": "\"שור\" בלשון יחיד על רבים מפני?",
+   "options": [
+    "דרך ארץ",
+    "ענווה",
+    "קיצור"
+   ],
+   "en": {
+    "q": "'Ox' singular for plural because of?",
+    "o": [
+     "Common usage",
+     "Humility",
+     "Brevity"
+    ]
+   }
+  },
+  "32:6.3#0": {
+   "qid": "32:6.3#0",
+   "q": "\"ואשלחה להגיד\" — להודיע על?",
+   "options": [
+    "בואו",
+    "שלומו",
+    "רכושו"
+   ],
+   "en": {
+    "q": "'I sent to tell' — to inform about his?",
+    "o": [
+     "Arrival",
+     "Wellbeing",
+     "Wealth"
+    ]
+   }
+  },
+  "32:6.4#0": {
+   "qid": "32:6.4#0",
+   "q": "\"למצא חן\" — יעקב מבקש מעשו?",
+   "options": [
+    "אהבה",
+    "רכוש",
+    "שטח"
+   ],
+   "en": {
+    "q": "'To find favor' — Jacob seeks from Esau?",
+    "o": [
+     "Love",
+     "Wealth",
+     "Territory"
+    ]
+   }
+  },
+  "32:7.1#0": {
+   "qid": "32:7.1#0",
+   "q": "\"אל אחיך אל עשו\" — עשו עודנו ב?",
+   "options": [
+    "שנאתו",
+    "אהבתו",
+    "פחדו"
+   ],
+   "en": {
+    "q": "'To your brother, to Esau' — Esau persists in?",
+    "o": [
+     "Hatred",
+     "Love",
+     "Fear"
+    ]
+   }
+  },
+  "32:8.1#0": {
+   "qid": "32:8.1#0",
+   "q": "\"ויירא\" — שייהרג; \"ויצר לו\" — שמא?",
+   "options": [
+    "יהרוג אחרים",
+    "יאבד רכושו",
+    "יגלה שנית"
+   ],
+   "en": {
+    "q": "'Feared' — being killed; 'distressed' — lest?",
+    "o": [
+     "Kill others",
+     "Lose wealth",
+     "Be exiled"
+    ]
+   }
+  },
+  "32:9.1#0": {
+   "qid": "32:9.1#0",
+   "q": "\"מחנה\" משמשת בלשון?",
+   "options": [
+    "זכר ונקבה",
+    "זכר בלבד",
+    "נקבה בלבד"
+   ],
+   "en": {
+    "q": "'מחנה' is used in?",
+    "o": [
+     "Both genders",
+     "Masculine only",
+     "Feminine only"
+    ]
+   }
+  },
+  "32:9.2#0": {
+   "qid": "32:9.2#0",
+   "q": "יעקב התקין עצמו לשלושה דברים:",
+   "options": [
+    "דורון תפילה ומלחמה",
+    "צום תפילה וצדקה",
+    "בריחה תפילה ופיוס"
+   ],
+   "en": {
+    "q": "Jacob prepared for three things:",
+    "o": [
+     "Gift prayer war",
+     "Fast prayer charity",
+     "Flight prayer appeasement"
+    ]
+   }
+  }
+ },
+ "kept": {}
+}

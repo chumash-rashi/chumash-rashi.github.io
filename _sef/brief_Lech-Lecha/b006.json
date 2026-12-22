@@ -1,0 +1,209 @@
+{
+ "good": {
+  "14:3.1#0": {
+   "qid": "14:3.1#0",
+   "q": "למה נקרא \"עמק השדים\"?",
+   "options": [
+    "שדות רבות",
+    "שדים ומזיקים",
+    "מעיינות רבים"
+   ],
+   "en": {
+    "q": "Why was it called 'Valley of Sidim'?",
+    "o": [
+     "Many fields",
+     "Demons",
+     "Many springs"
+    ]
+   }
+  },
+  "14:3.2#0": {
+   "qid": "14:3.2#0",
+   "q": "כיצד נעשה העמק לים המלח?",
+   "options": [
+    "הים נמשך לתוכו",
+    "היה ים מלכתחילה",
+    "המלכים חפרו והציפו"
+   ],
+   "en": {
+    "q": "How did the valley become the Dead Sea?",
+    "o": [
+     "Sea flowed into it",
+     "Was always a sea",
+     "Kings dug and flooded"
+    ]
+   }
+  },
+  "14:4.1#0": {
+   "qid": "14:4.1#0",
+   "q": "מי עבדו את כדרלעמר?",
+   "options": [
+    "חמשת המלכים",
+    "שלושת המלכים",
+    "תושבי העמק"
+   ],
+   "en": {
+    "q": "Who served Chedorlaomer?",
+    "o": [
+     "Five kings",
+     "Three kings",
+     "Valley residents"
+    ]
+   }
+  },
+  "14:5.1#0": {
+   "qid": "14:5.1#0",
+   "q": "\"ובארבע עשרה שנה\" נמנות מאימתי?",
+   "options": [
+    "מתחילת עבודתם",
+    "מתחילת מלכותו",
+    "מבוא אברם לארץ"
+   ],
+   "en": {
+    "q": "'In the fourteenth year' counted from when?",
+    "o": [
+     "Start of servitude",
+     "Start of his reign",
+     "Abram's arrival"
+    ]
+   }
+  },
+  "14:5.2#0": {
+   "qid": "14:5.2#0",
+   "q": "למה הוזכר כדרלעמר ראשון?",
+   "options": [
+    "בעל המעשה",
+    "הגדול שבמלכים",
+    "היחיד שנלחם"
+   ],
+   "en": {
+    "q": "Why is Chedorlaomer mentioned first?",
+    "o": [
+     "Principal party",
+     "Greatest king",
+     "Only one fighting"
+    ]
+   }
+  },
+  "14:5.3#0": {
+   "qid": "14:5.3#0",
+   "q": "כמה מלכים באו עם כדרלעמר?",
+   "options": [
+    "שלושה",
+    "חמישה",
+    "שבעה"
+   ],
+   "en": {
+    "q": "How many kings came with Chedorlaomer?",
+    "o": [
+     "Three",
+     "Five",
+     "Seven"
+    ]
+   }
+  },
+  "14:5.4#0": {
+   "qid": "14:5.4#0",
+   "q": "מי הם \"הזוזים\"?",
+   "options": [
+    "זמזמים",
+    "רועים נודדים",
+    "שכירי סדום"
+   ],
+   "en": {
+    "q": "Who are the 'Zuzim'?",
+    "o": [
+     "Zamzummim",
+     "Nomadic shepherds",
+     "Sodom's mercenaries"
+    ]
+   }
+  },
+  "14:6.1#0": {
+   "qid": "14:6.1#0",
+   "q": "מה פירוש \"בהררם\"?",
+   "options": [
+    "בהר שלהם",
+    "בהרים רבים",
+    "בחמתם"
+   ],
+   "en": {
+    "q": "What does 'behararam' mean?",
+    "o": [
+     "In their mountain",
+     "In many mountains",
+     "In their fury"
+    ]
+   }
+  },
+  "14:6.2#0": {
+   "qid": "14:6.2#0",
+   "q": "מהי המילה \"איל\" ב\"איל פארן\"?",
+   "options": [
+    "שם המישור",
+    "מילה למישור",
+    "עץ גדול"
+   ],
+   "en": {
+    "q": "What is 'Eil' in 'Eil Paran'?",
+    "o": [
+     "Name of the plain",
+     "Word for plain",
+     "A large tree"
+    ]
+   }
+  },
+  "14:6.3#0": {
+   "qid": "14:6.3#0",
+   "q": "מה פירוש \"על המדבר\"?",
+   "options": [
+    "אצל המדבר",
+    "מעל המדבר",
+    "בתוך המדבר"
+   ],
+   "en": {
+    "q": "What does 'al hamidbar' mean?",
+    "o": [
+     "Near the desert",
+     "Above the desert",
+     "Inside the desert"
+    ]
+   }
+  },
+  "14:7.1#1": {
+   "qid": "14:7.1#1",
+   "q": "כיצד פירש אונקלוס \"עין משפט\"?",
+   "options": [
+    "מקום התקבצות למשפט",
+    "משפט משה ואהרן",
+    "מעיין לבדיקה"
+   ],
+   "en": {
+    "q": "How did Onkelos explain 'Ein Mishpat'?",
+    "o": [
+     "Gathering for judgment",
+     "Moses and Aaron's trial",
+     "Spring for testing"
+    ]
+   }
+  },
+  "14:7.1#0": {
+   "qid": "14:7.1#0",
+   "q": "\"עין משפט\" נקרא על שם מי?",
+   "options": [
+    "משה ואהרן",
+    "אברהם ולוט",
+    "סדום ועמורה"
+   ],
+   "en": {
+    "q": "'Ein Mishpat' is named after whom?",
+    "o": [
+     "Moses & Aaron",
+     "Abraham & Lot",
+     "Sodom & Gomorrah"
+    ]
+   }
+  }
+ },
+ "kept": {}
+}

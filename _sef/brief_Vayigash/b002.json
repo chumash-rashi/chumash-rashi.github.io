@@ -1,0 +1,209 @@
+{
+ "good": {
+  "45:12.1#0": {
+   "qid": "45:12.1#0",
+   "q": "מה הראיות שיוסף אחיהם?",
+   "options": [
+    "מילה ולשון הקודש",
+    "שם אביו ואמו",
+    "תיאור בית אביהם"
+   ],
+   "en": {
+    "q": "What proof did Yosef give that he's their brother?",
+    "o": [
+     "Circumcision and Hebrew",
+     "Parents' names",
+     "Description of home"
+    ]
+   }
+  },
+  "45:12.2#0": {
+   "qid": "45:12.2#0",
+   "q": "למה הזכיר יוסף את בנימין?",
+   "options": [
+    "אין שנאה",
+    "לכבדו",
+    "עד ראייה"
+   ],
+   "en": {
+    "q": "Why did Yosef mention Binyamin?",
+    "o": [
+     "No hatred",
+     "To honor him",
+     "Eyewitness"
+    ]
+   }
+  },
+  "45:14.1#0": {
+   "qid": "45:14.1#0",
+   "q": "על מה בכה יוסף על צוארי בנימין?",
+   "options": [
+    "שני מקדשות",
+    "משכן שילה",
+    "פרידת האחים"
+   ],
+   "en": {
+    "q": "Why did Yosef cry on Binyamin's neck?",
+    "o": [
+     "Two Temples",
+     "Shilo Tabernacle",
+     "Brothers' parting"
+    ]
+   }
+  },
+  "45:14.2#0": {
+   "qid": "45:14.2#0",
+   "q": "על מה בכה בנימין על צוארי יוסף?",
+   "options": [
+    "משכן שילה",
+    "שני מקדשות",
+    "גלות השבטים"
+   ],
+   "en": {
+    "q": "Why did Binyamin cry on Yosef's neck?",
+    "o": [
+     "Shilo Tabernacle",
+     "Two Temples",
+     "Tribes' exile"
+    ]
+   }
+  },
+  "45:15.1#0": {
+   "qid": "45:15.1#0",
+   "q": "למה לא דיברו האחים עם יוסף תחילה?",
+   "options": [
+    "התביישו",
+    "לא הכירוהו",
+    "כעסו"
+   ],
+   "en": {
+    "q": "Why didn't the brothers speak to Yosef at first?",
+    "o": [
+     "Ashamed",
+     "Didn't recognize him",
+     "Angry"
+    ]
+   }
+  },
+  "45:16.1#0": {
+   "qid": "45:16.1#0",
+   "q": "מהו \"בית פרעה\" לפי רש״י?",
+   "options": [
+    "בבית ממש",
+    "משפחתו",
+    "חצרו"
+   ],
+   "en": {
+    "q": "What does \"beit Pharaoh\" mean per Rashi?",
+    "o": [
+     "Actual house",
+     "His family",
+     "His courtyard"
+    ]
+   }
+  },
+  "45:17.1#0": {
+   "qid": "45:17.1#0",
+   "q": "מה טענו על הבעיר?",
+   "options": [
+    "תבואה",
+    "כלים",
+    "מתנות"
+   ],
+   "en": {
+    "q": "What was loaded on the animals?",
+    "o": [
+     "Grain",
+     "Vessels",
+     "Gifts"
+    ]
+   }
+  },
+  "45:18.1#0": {
+   "qid": "45:18.1#0",
+   "q": "מהי \"טוב ארץ מצרים\"?",
+   "options": [
+    "ארץ גושן",
+    "בירת מצרים",
+    "גדות הנילוס"
+   ],
+   "en": {
+    "q": "What is \"the best of Egypt\"?",
+    "o": [
+     "Land of Goshen",
+     "Capital of Egypt",
+     "Nile banks"
+    ]
+   }
+  },
+  "45:18.1#1": {
+   "qid": "45:18.1#1",
+   "q": "מה נבא פרעה בלי לדעת?",
+   "options": [
+    "שתיחרב מצרים",
+    "שגושן תשגשג",
+    "שישראל ימלכו"
+   ],
+   "en": {
+    "q": "What did Pharaoh prophesy unknowingly?",
+    "o": [
+     "Egypt's destruction",
+     "Goshen's prosperity",
+     "Israel's reign"
+    ]
+   }
+  },
+  "45:18.2#0": {
+   "qid": "45:18.2#0",
+   "q": "מה פירוש \"חלב\" בפסוק?",
+   "options": [
+    "מיטב",
+    "שומן",
+    "שפע"
+   ],
+   "en": {
+    "q": "What does \"chelev\" mean here?",
+    "o": [
+     "Best",
+     "Fat",
+     "Abundance"
+    ]
+   }
+  },
+  "45:19.1#0": {
+   "qid": "45:19.1#0",
+   "q": "מי מצווה את יוסף?",
+   "options": [
+    "פרעה",
+    "הקב\"ה",
+    "יעקב"
+   ],
+   "en": {
+    "q": "Who commands Yosef?",
+    "o": [
+     "Pharaoh",
+     "God",
+     "Yaakov"
+    ]
+   }
+  },
+  "45:19.2#0": {
+   "qid": "45:19.2#0",
+   "q": "מה פירוש \"זאת עשו\"?",
+   "options": [
+    "ברשותי",
+    "מצוה",
+    "עצה"
+   ],
+   "en": {
+    "q": "What does \"do this\" mean per Rashi?",
+    "o": [
+     "By my authority",
+     "A commandment",
+     "Good advice"
+    ]
+   }
+  }
+ },
+ "kept": {}
+}

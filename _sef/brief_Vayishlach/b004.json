@@ -1,0 +1,209 @@
+{
+ "good": {
+  "32:29.1#1": {
+   "qid": "32:29.1#1",
+   "q": "שינוי השם לישראל מסמל ברכות בדרך של:",
+   "options": [
+    "שררה",
+    "מלחמה",
+    "תפילה"
+   ],
+   "en": {
+    "q": "The name Israel symbolizes blessings through:",
+    "o": [
+     "authority",
+     "war",
+     "prayer"
+    ]
+   }
+  },
+  "32:29.2#0": {
+   "qid": "32:29.2#0",
+   "q": "מיהם \"אנשים\" שיעקב שרה עמם?",
+   "options": [
+    "עשו ולבן",
+    "עשו ויצחק",
+    "לבן ופרעה"
+   ],
+   "en": {
+    "q": "Who are the 'men' Jacob struggled with?",
+    "o": [
+     "Esau and Laban",
+     "Esau and Isaac",
+     "Laban and Pharaoh"
+    ]
+   }
+  },
+  "32:29.3#0": {
+   "qid": "32:29.3#0",
+   "q": "\"ותוכל\" — ותוכל למי?",
+   "options": [
+    "להם",
+    "לאלהים",
+    "לעצמו"
+   ],
+   "en": {
+    "q": "'Vatuchal' — prevailed over whom?",
+    "o": [
+     "them",
+     "God",
+     "himself"
+    ]
+   }
+  },
+  "32:32.1#0": {
+   "qid": "32:32.1#0",
+   "q": "לפי המדרש, השמש זרחה ליעקב כדי:",
+   "options": [
+    "לרפאותו",
+    "להאיר דרכו",
+    "לסמן נצחונו"
+   ],
+   "en": {
+    "q": "Per the Midrash, the sun rose for Jacob to:",
+    "o": [
+     "heal him",
+     "light his path",
+     "mark his victory"
+    ]
+   }
+  },
+  "32:33.1#0": {
+   "qid": "32:33.1#0",
+   "q": "\"גיד הנשה\" נקרא כך כי הגיד:",
+   "options": [
+    "קפץ ממקומו",
+    "נשכח",
+    "נשמט לארץ"
+   ],
+   "en": {
+    "q": "'Gid hanasheh' is named so because the sinew:",
+    "o": [
+     "jumped from its place",
+     "was forgotten",
+     "fell to the ground"
+    ]
+   }
+  },
+  "33:2.1#0": {
+   "qid": "33:2.1#0",
+   "q": "סדר הצבת הנשים מלמד ש:",
+   "options": [
+    "אחרון אחרון חביב",
+    "חזק אחרון",
+    "גדול ראשון"
+   ],
+   "en": {
+    "q": "The order of the wives teaches:",
+    "o": [
+     "last is most beloved",
+     "strongest last",
+     "oldest first"
+    ]
+   }
+  },
+  "33:4.1#0": {
+   "qid": "33:4.1#0",
+   "q": "מה עורר רחמי עשו לחבק יעקב?",
+   "options": [
+    "ההשתחוויות",
+    "המנחה",
+    "בכי הילדים"
+   ],
+   "en": {
+    "q": "What aroused Esau's mercy to embrace Jacob?",
+    "o": [
+     "the bowing",
+     "the gift",
+     "the children's crying"
+    ]
+   }
+  },
+  "32:30.1#0": {
+   "qid": "32:30.1#0",
+   "q": "מדוע למלאך אין שם לגלות?",
+   "options": [
+    "משתנה לפי שליחות",
+    "אסור לגלות",
+    "התבייש מכישלונו"
+   ],
+   "en": {
+    "q": "Why does the angel have no name to reveal?",
+    "o": [
+     "Changes per mission",
+     "Forbidden to reveal",
+     "Ashamed of defeat"
+    ]
+   }
+  },
+  "32:32.1#1": {
+   "qid": "32:32.1#1",
+   "q": "מה הקשר בין שקיעת השמש לזריחתה?",
+   "options": [
+    "מיהרה לשניהם",
+    "עונש ומחילה",
+    "תחילת וסוף מאבק"
+   ],
+   "en": {
+    "q": "What links the sunset to the sunrise?",
+    "o": [
+     "Hastened for both",
+     "Punishment and pardon",
+     "Battle start and end"
+    ]
+   }
+  },
+  "32:32.2#0": {
+   "qid": "32:32.2#0",
+   "q": "יעקב צלע רק כאשר:",
+   "options": [
+    "זרחה השמש",
+    "נגע המלאך",
+    "חצה הנהר"
+   ],
+   "en": {
+    "q": "Jacob limped only when:",
+    "o": [
+     "Sun rose",
+     "Angel touched",
+     "Crossed river"
+    ]
+   }
+  },
+  "33:3.1#0": {
+   "qid": "33:3.1#0",
+   "q": "מדוע עבר יעקב לפני משפחתו?",
+   "options": [
+    "שילחם בו תחילה",
+    "לכבד את עשו",
+    "להראות אומץ"
+   ],
+   "en": {
+    "q": "Why did Jacob walk ahead of his family?",
+    "o": [
+     "Fight him first",
+     "Honor Esau",
+     "Show courage"
+    ]
+   }
+  },
+  "33:4.2#0": {
+   "qid": "33:4.2#0",
+   "q": "המחלוקת על \"וישקהו\" היא האם נשקו",
+   "options": [
+    "בכל לבו",
+    "על מצחו",
+    "בהכנעה"
+   ],
+   "en": {
+    "q": "The dispute about \"and he kissed him\" is whether he kissed him",
+    "o": [
+     "wholeheartedly",
+     "on his forehead",
+     "in submission"
+    ]
+   }
+  }
+ },
+ "kept": {}
+}

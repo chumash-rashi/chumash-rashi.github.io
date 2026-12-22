@@ -1,0 +1,209 @@
+{
+ "good": {
+  "19:18.3#0": {
+   "qid": "19:18.3#0",
+   "q": "\"נא\" הוא לשון מה?",
+   "options": [
+    "בקשה",
+    "אזהרה",
+    "שבועה"
+   ],
+   "en": {
+    "q": "What does \"na\" express?",
+    "o": [
+     "Request",
+     "Warning",
+     "Oath"
+    ]
+   }
+  },
+  "19:19.1#0": {
+   "qid": "19:19.1#0",
+   "q": "ליד אברהם לוט ייראה כמי?",
+   "options": [
+    "רשע",
+    "צדיק",
+    "נביא"
+   ],
+   "en": {
+    "q": "Near Abraham, Lot would appear as?",
+    "o": [
+     "Wicked",
+     "Righteous",
+     "Prophet"
+    ]
+   }
+  },
+  "19:20.1#0": {
+   "qid": "19:20.1#0",
+   "q": "\"קרבה\" פירושה שנתיישבה מתי?",
+   "options": [
+    "לאחרונה",
+    "מקדם",
+    "בימי נח"
+   ],
+   "en": {
+    "q": "\"Close\" means it was settled when?",
+    "o": [
+     "Recently",
+     "Anciently",
+     "In Noah's days"
+    ]
+   }
+  },
+  "19:20.1#1": {
+   "qid": "19:20.1#1",
+   "q": "\"נא\" בגימטריא כמה?",
+   "options": [
+    "51",
+    "72",
+    "39"
+   ],
+   "en": {
+    "q": "\"Na\" in gematria equals?",
+    "o": [
+     "51",
+     "72",
+     "39"
+    ]
+   }
+  },
+  "19:20.2#0": {
+   "qid": "19:20.2#0",
+   "q": "\"מצער\" במדרש היינו שעוונותיה מה?",
+   "options": [
+    "מועטים",
+    "חמורים",
+    "נסתרים"
+   ],
+   "en": {
+    "q": "\"Small\" in Midrash means its sins are?",
+    "o": [
+     "Few",
+     "Severe",
+     "Hidden"
+    ]
+   }
+  },
+  "19:20.3#0": {
+   "qid": "19:20.3#0",
+   "q": "בפשט, \"מצער\" פירושו שהעיר מה?",
+   "options": [
+    "קטנה",
+    "רחוקה",
+    "חדשה"
+   ],
+   "en": {
+    "q": "In pshat, \"small\" means the city is?",
+    "o": [
+     "Small",
+     "Distant",
+     "New"
+    ]
+   }
+  },
+  "19:21.1#0": {
+   "qid": "19:21.1#0",
+   "q": "\"גם\" מלמד שבגלל לוט ניצלה גם מה?",
+   "options": [
+    "העיר",
+    "משפחתו",
+    "ארצו"
+   ],
+   "en": {
+    "q": "\"Also\" teaches that thanks to Lot, what else was saved?",
+    "o": [
+     "The city",
+     "His family",
+     "His land"
+    ]
+   }
+  },
+  "19:21.2#0": {
+   "qid": "19:21.2#0",
+   "q": "\"הפכי\" פירושו הופך מי?",
+   "options": [
+    "אני",
+    "אתה",
+    "הם"
+   ],
+   "en": {
+    "q": "\"Hafkhi\" means who overturns?",
+    "o": [
+     "I",
+     "You",
+     "They"
+    ]
+   }
+  },
+  "19:22.1#0": {
+   "qid": "19:22.1#0",
+   "q": "\"לא אוכל\" הוא עונש על מה?",
+   "options": [
+    "שתלו ההשחתה בעצמם",
+    "שאיחרו להציל",
+    "שנגלו לאנשי סדום"
+   ],
+   "en": {
+    "q": "\"I cannot\" is punishment for what?",
+    "o": [
+     "Self-attributing destruction",
+     "Delaying rescue",
+     "Revealing themselves"
+    ]
+   }
+  },
+  "19:22.2#0": {
+   "qid": "19:22.2#0",
+   "q": "לשון יחיד מלמד שאין שני מלאכים לשליחות מה?",
+   "options": [
+    "אחת",
+    "שונה",
+    "קטנה"
+   ],
+   "en": {
+    "q": "Singular teaches two angels aren't sent for how many missions?",
+    "o": [
+     "One",
+     "Different",
+     "Small"
+    ]
+   }
+  },
+  "19:22.3#0": {
+   "qid": "19:22.3#0",
+   "q": "\"צוער\" על שם שהעיר היתה מה?",
+   "options": [
+    "מצער",
+    "צועקת",
+    "מצרית"
+   ],
+   "en": {
+    "q": "\"Tzoar\" is named because the city was?",
+    "o": [
+     "Small",
+     "Crying",
+     "Egyptian"
+    ]
+   }
+  },
+  "19:24.1#0": {
+   "qid": "19:24.1#0",
+   "q": "\"וה'\" בכל מקום הוא ובית מה?",
+   "options": [
+    "דינו",
+    "מדרשו",
+    "מקדשו"
+   ],
+   "en": {
+    "q": "\"And Hashem\" everywhere means He and His?",
+    "o": [
+     "Court",
+     "Academy",
+     "Temple"
+    ]
+   }
+  }
+ },
+ "kept": {}
+}

@@ -1,0 +1,209 @@
+{
+ "good": {
+  "30:22.1#1": {
+   "qid": "30:22.1#1",
+   "q": "ממה חששה רחל בלא בנים?",
+   "options": [
+    "גירושין ונפילה לעשו",
+    "היות לאה הגבירה",
+    "עיכוב חזרה לארץ"
+   ],
+   "en": {
+    "q": "What did Rachel fear without children?",
+    "o": [
+     "Divorce and falling to Esau",
+     "Leah becoming mistress",
+     "Delay returning home"
+    ]
+   }
+  },
+  "30:23.1#0": {
+   "qid": "30:23.1#0",
+   "q": "מה פירוש \"אסף\" לפי רש\"י?",
+   "options": [
+    "הסתיר",
+    "קיבץ",
+    "הוסיף"
+   ],
+   "en": {
+    "q": "What does \"asaf\" mean per Rashi?",
+    "o": [
+     "Hid",
+     "Gathered",
+     "Added"
+    ]
+   }
+  },
+  "30:23.2#0": {
+   "qid": "30:23.2#0",
+   "q": "מה היתה \"חרפתי\" של רחל בפירוש הראשון?",
+   "options": [
+    "עקרות ונפילה לעשו",
+    "נישואי לאה לפניה",
+    "כעס יעקב עליה"
+   ],
+   "en": {
+    "q": "What was Rachel's 'disgrace' in the first explanation?",
+    "o": [
+     "Barrenness and falling to Esau",
+     "Leah marrying first",
+     "Jacob's anger at her"
+    ]
+   }
+  },
+  "30:23.2#1": {
+   "qid": "30:23.2#1",
+   "q": "לפי האגדה, כיצד הבן מסיר חרפת אמו?",
+   "options": [
+    "תולה בו קלקולים",
+    "מגן מדברי שכנים",
+    "מקנה לה ירושה"
+   ],
+   "en": {
+    "q": "Per the Aggadah, how does a son remove his mother's shame?",
+    "o": [
+     "She blames mishaps on him",
+     "Defends from neighbors",
+     "Grants her inheritance"
+    ]
+   }
+  },
+  "30:27.1#0": {
+   "qid": "30:27.1#0",
+   "q": "מנין שלא היו ללבן בנים כשבא יעקב?",
+   "options": [
+    "רחל רעתה הצאן",
+    "לבן ביקש עובד",
+    "לבן בא לבדו"
+   ],
+   "en": {
+    "q": "How does Rashi know Laban had no sons when Jacob came?",
+    "o": [
+     "Rachel shepherded the flock",
+     "Laban sought a worker",
+     "Laban came alone"
+    ]
+   }
+  },
+  "30:28.1#0": {
+   "qid": "30:28.1#0",
+   "q": "מה פירוש \"נקבה שכרך\"?",
+   "options": [
+    "פרש",
+    "קח נקבות",
+    "הפחת"
+   ],
+   "en": {
+    "q": "What does 'name your wages' mean?",
+    "o": [
+     "Specify",
+     "Take females",
+     "Reduce"
+    ]
+   }
+  },
+  "30:29.1#0": {
+   "qid": "30:29.1#0",
+   "q": "מה הזכיר יעקב במילים \"מקנך אתי\"?",
+   "options": [
+    "מיעוט המקנה בתחילה",
+    "שמירתו מחיות",
+    "שהמקנה שייך לו"
+   ],
+   "en": {
+    "q": "What did Jacob recall with 'your flocks with me'?",
+    "o": [
+     "How few they were initially",
+     "Guarding from beasts",
+     "That the flocks are his"
+    ]
+   }
+  },
+  "30:30.1#0": {
+   "qid": "30:30.1#0",
+   "q": "מה פירוש \"לרגלי\" לפי רש\"י?",
+   "options": [
+    "בזכות בואי",
+    "בכל מקום שהלכתי",
+    "בשכר עבודתי"
+   ],
+   "en": {
+    "q": "What does 'leragli' mean per Rashi?",
+    "o": [
+     "Thanks to my coming",
+     "Everywhere I walked",
+     "In reward for my labor"
+    ]
+   }
+  },
+  "30:24.1#0": {
+   "qid": "30:24.1#0",
+   "q": "מדוע רחל התפללה רק על בן אחד?",
+   "options": [
+    "שנים-עשר שבטים",
+    "תמות בלידה",
+    "קנאת לאה"
+   ],
+   "en": {
+    "q": "Why did Rachel pray for only one son?",
+    "o": [
+     "twelve tribes",
+     "death in childbirth",
+     "Leah's jealousy"
+    ]
+   }
+  },
+  "30:25.1#0": {
+   "qid": "30:25.1#0",
+   "q": "מדוע ביקש יעקב לשוב דווקא כשנולד יוסף?",
+   "options": [
+    "שטנו של עשו",
+    "בקשת רחל",
+    "גירוש לבן"
+   ],
+   "en": {
+    "q": "Why did Jacob ask to leave when Joseph was born?",
+    "o": [
+     "Esau's adversary",
+     "Rachel's request",
+     "Laban's expulsion"
+    ]
+   }
+  },
+  "30:26.1#0": {
+   "qid": "30:26.1#0",
+   "q": "למה ביקש יעקב \"תנה את נשי\"?",
+   "options": [
+    "לצאת ברשות",
+    "טרם נישואין",
+    "לקבל שכר"
+   ],
+   "en": {
+    "q": "Why did Jacob ask \"give me my wives\"?",
+    "o": [
+     "leave with permission",
+     "not yet married",
+     "receive wages"
+    ]
+   }
+  },
+  "30:30.2#0": {
+   "qid": "30:30.2#0",
+   "q": "מה מלמדת המילה \"גם\" ב\"גם אנכי\"?",
+   "options": [
+    "להצטרף לבניו",
+    "לדאוג כלבן",
+    "להתעשר כלבן"
+   ],
+   "en": {
+    "q": "What does \"gam\" (also) teach in \"gam anokhi\"?",
+    "o": [
+     "join his sons",
+     "care like Laban",
+     "enrich like Laban"
+    ]
+   }
+  }
+ },
+ "kept": {}
+}

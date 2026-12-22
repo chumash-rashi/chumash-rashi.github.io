@@ -1,0 +1,209 @@
+{
+ "good": {
+  "28:10.1#0": {
+   "qid": "28:10.1#0",
+   "q": "מדוע חזרה התורה לסיפור \"ויצא יעקב\"?",
+   "options": [
+    "הפסיקה לעשו",
+    "חזרה לאירוע שני",
+    "תיקנה סדר כרונולוגי"
+   ],
+   "en": {
+    "q": "Why does the Torah return to 'And Jacob left'?",
+    "o": [
+     "Interrupted for Esau",
+     "Second departure",
+     "Chronological correction"
+    ]
+   }
+  },
+  "28:10.2#1": {
+   "qid": "28:10.2#1",
+   "q": "מה קורה לעיר כשצדיק יוצא ממנה?",
+   "options": [
+    "פונה הודה",
+    "נענשים תושביה",
+    "נחרבת לגמרי"
+   ],
+   "en": {
+    "q": "What happens to a city when a righteous person leaves?",
+    "o": [
+     "Its glory departs",
+     "Residents punished",
+     "Completely destroyed"
+    ]
+   }
+  },
+  "28:10.3#0": {
+   "qid": "28:10.3#0",
+   "q": "מה פירוש \"וילך חרנה\" לפי רש\"י?",
+   "options": [
+    "יצא לדרך",
+    "הגיע לחרן",
+    "חזר לחרן"
+   ],
+   "en": {
+    "q": "What does 'and he went to Haran' mean per Rashi?",
+    "o": [
+     "Set out traveling",
+     "Arrived at Haran",
+     "Returned to Haran"
+    ]
+   }
+  },
+  "28:11.1#0": {
+   "qid": "28:11.1#0",
+   "q": "מהו \"המקום\" ב\"ויפגע במקום\"?",
+   "options": [
+    "הר המוריה",
+    "חרן",
+    "באר שבע"
+   ],
+   "en": {
+    "q": "What is 'the place' in 'and he encountered the place'?",
+    "o": [
+     "Mount Moriah",
+     "Haran",
+     "Beer Sheva"
+    ]
+   }
+  },
+  "28:11.2#0": {
+   "qid": "28:11.2#0",
+   "q": "מה לומדים מ\"ויפגע\" לפי רבותינו?",
+   "options": [
+    "תיקן תפילת ערבית",
+    "פגש מלאכים",
+    "נתקל באבן"
+   ],
+   "en": {
+    "q": "What do we learn from 'vayifga' per the Sages?",
+    "o": [
+     "Established evening prayer",
+     "Met angels",
+     "Stumbled on stone"
+    ]
+   }
+  },
+  "28:11.2#1": {
+   "qid": "28:11.2#1",
+   "q": "מדוע נכתב \"ויפגע\" ולא \"ויתפלל\"?",
+   "options": [
+    "קפצה לו הארץ",
+    "התפלל בלחש",
+    "תפילתו היתה קצרה"
+   ],
+   "en": {
+    "q": "Why was 'vayifga' written instead of 'vayitpalel'?",
+    "o": [
+     "Earth contracted",
+     "Prayed silently",
+     "Prayer was short"
+    ]
+   }
+  },
+  "28:11.3#0": {
+   "qid": "28:11.3#0",
+   "q": "מה מלמד \"כי בא השמש\" לפי רש\"י?",
+   "options": [
+    "שקעה שלא בעונתה",
+    "נהג לישון בשקיעה",
+    "פחד מחיות בלילה"
+   ],
+   "en": {
+    "q": "What does 'because the sun set' teach per Rashi?",
+    "o": [
+     "Set prematurely",
+     "Slept at sunset always",
+     "Feared nighttime animals"
+    ]
+   }
+  },
+  "28:11.4#0": {
+   "qid": "28:11.4#0",
+   "q": "למה סידר יעקב אבנים סביב ראשו?",
+   "options": [
+    "מפני חיות רעות",
+    "לנוחות שינה",
+    "לבניית מזבח"
+   ],
+   "en": {
+    "q": "Why did Jacob arrange stones around his head?",
+    "o": [
+     "Against wild animals",
+     "Sleeping comfort",
+     "Building altar"
+    ]
+   }
+  },
+  "28:10.2#0": {
+   "qid": "28:10.2#0",
+   "q": "יציאת צדיק מהמקום עושה —?",
+   "options": [
+    "רושם",
+    "ברכה",
+    "נס"
+   ],
+   "en": {
+    "q": "A righteous person's departure makes —?",
+    "o": [
+     "impression",
+     "blessing",
+     "miracle"
+    ]
+   }
+  },
+  "28:11.4#1": {
+   "qid": "28:11.4#1",
+   "q": "מה עשה ה' לאבנים שרבו?",
+   "options": [
+    "איחדן",
+    "פיזרן",
+    "הגדילן"
+   ],
+   "en": {
+    "q": "What did God do to the quarreling stones?",
+    "o": [
+     "united them",
+     "scattered them",
+     "enlarged them"
+    ]
+   }
+  },
+  "28:11.5#0": {
+   "qid": "28:11.5#0",
+   "q": "\"במקום ההוא\" הוא לשון —?",
+   "options": [
+    "מיעוט",
+    "חיבה",
+    "שבח"
+   ],
+   "en": {
+    "q": "\"In that place\" is an expression of —?",
+    "o": [
+     "exclusion",
+     "affection",
+     "praise"
+    ]
+   }
+  },
+  "28:12.1#0": {
+   "qid": "28:12.1#0",
+   "q": "מי עלו בסולם תחילה?",
+   "options": [
+    "מלאכי הארץ",
+    "מלאכי חרן",
+    "מלאכי מצרים"
+   ],
+   "en": {
+    "q": "Who ascended the ladder first?",
+    "o": [
+     "land's angels",
+     "Haran's angels",
+     "Egypt's angels"
+    ]
+   }
+  }
+ },
+ "kept": {}
+}

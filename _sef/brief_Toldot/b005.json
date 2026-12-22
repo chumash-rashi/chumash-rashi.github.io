@@ -1,0 +1,209 @@
+{
+ "good": {
+  "26:5.3#0": {
+   "qid": "26:5.3#0",
+   "q": "\"מצותי\" הן מצוות שאילו לא נכתבו היו ראויות ל...?",
+   "options": [
+    "הצטוות",
+    "ביטול",
+    "שכחה"
+   ],
+   "en": {
+    "q": "\"My commandments\" are laws that deserve to be...?",
+    "o": [
+     "Commanded",
+     "Abolished",
+     "Forgotten"
+    ]
+   }
+  },
+  "26:5.4#0": {
+   "qid": "26:5.4#0",
+   "q": "\"חקותי\" הן גזרות שאין בהן...?",
+   "options": [
+    "טעם",
+    "עונש",
+    "שכר"
+   ],
+   "en": {
+    "q": "\"My statutes\" are decrees with no apparent...?",
+    "o": [
+     "Reason",
+     "Punishment",
+     "Reward"
+    ]
+   }
+  },
+  "26:7.1#0": {
+   "qid": "26:7.1#0",
+   "q": "\"לאשתו\" פירושו שאלו את יצחק...?",
+   "options": [
+    "עליה",
+    "לגרשה",
+    "לברכה"
+   ],
+   "en": {
+    "q": "\"About his wife\" means they asked Isaac...?",
+    "o": [
+     "About her",
+     "To divorce her",
+     "To bless her"
+    ]
+   }
+  },
+  "26:8.2#0": {
+   "qid": "26:8.2#0",
+   "q": "מה ראה אבימלך שיצחק עושה עם רבקה?",
+   "options": [
+    "משמש מטתו",
+    "משחק בצחוק",
+    "מברך אותה"
+   ],
+   "en": {
+    "q": "What did Abimelech see Isaac doing with Rebecca?",
+    "o": [
+     "Marital intimacy",
+     "Playing jokingly",
+     "Blessing her"
+    ]
+   }
+  },
+  "26:10.1#0": {
+   "qid": "26:10.1#0",
+   "q": "\"אחד העם\" הוא המיוחד שבעם, דהיינו ה...?",
+   "options": [
+    "מלך",
+    "כהן",
+    "נביא"
+   ],
+   "en": {
+    "q": "\"One of the people\" means the distinguished one, i.e. the...?",
+    "o": [
+     "King",
+     "Priest",
+     "Prophet"
+    ]
+   }
+  },
+  "26:10.2#0": {
+   "qid": "26:10.2#0",
+   "q": "\"והבאת עלינו אשם\" מתייחס למצב שבו כבר...?",
+   "options": [
+    "שכב",
+    "נשבע",
+    "ברח"
+   ],
+   "en": {
+    "q": "\"You would have brought guilt\" refers to if someone already...?",
+    "o": [
+     "Slept with her",
+     "Swore falsely",
+     "Fled"
+    ]
+   }
+  },
+  "26:12.1#0": {
+   "qid": "26:12.1#0",
+   "q": "\"בארץ ההוא\" מדגיש שגרר אינה חשובה כארץ...?",
+   "options": [
+    "שבעה גויים",
+    "מצרים",
+    "אדום"
+   ],
+   "en": {
+    "q": "\"In that land\" stresses Gerar is not as important as the land of...?",
+    "o": [
+     "Seven nations",
+     "Egypt",
+     "Edom"
+    ]
+   }
+  },
+  "26:12.2#0": {
+   "qid": "26:12.2#0",
+   "q": "\"בשנה ההוא\" מדגיש שהייתה שנת...?",
+   "options": [
+    "רעבון",
+    "שמיטה",
+    "מלחמה"
+   ],
+   "en": {
+    "q": "\"In that year\" stresses it was a year of...?",
+    "o": [
+     "Famine",
+     "Sabbatical",
+     "War"
+    ]
+   }
+  },
+  "26:12.3#0": {
+   "qid": "26:12.3#0",
+   "q": "הכתוב מזכיר את שניהם ללמד ששניהם היו...?",
+   "options": [
+    "קשים",
+    "טובים",
+    "חדשים"
+   ],
+   "en": {
+    "q": "Both are mentioned to teach that both were...?",
+    "o": [
+     "Harsh",
+     "Good",
+     "New"
+    ]
+   }
+  },
+  "26:12.4#0": {
+   "qid": "26:12.4#0",
+   "q": "\"מאה שערים\" היינו פי מאה מה...?",
+   "options": [
+    "שאמדו",
+    "שזרע",
+    "שביקש"
+   ],
+   "en": {
+    "q": "\"A hundredfold\" means 100 times what was...?",
+    "o": [
+     "Estimated",
+     "Sown",
+     "Requested"
+    ]
+   }
+  },
+  "26:12.4#1": {
+   "qid": "26:12.4#1",
+   "q": "לפי חז\"ל, האומד היה לצורך...?",
+   "options": [
+    "מעשרות",
+    "מכירה",
+    "מס"
+   ],
+   "en": {
+    "q": "According to the Sages, the estimate was for...?",
+    "o": [
+     "Tithes",
+     "Sale",
+     "Tax"
+    ]
+   }
+  },
+  "26:5.5#0": {
+   "qid": "26:5.5#0",
+   "q": "\"ותורתי\" באה לרבות תורה שבעל פה -",
+   "options": [
+    "הלכה למשה מסיני",
+    "תקנות דרבנן",
+    "שבע מצוות נח"
+   ],
+   "en": {
+    "q": "\"And My Torah\" includes Oral Torah -",
+    "o": [
+     "Law from Sinai",
+     "Rabbinic decrees",
+     "Noahide laws"
+    ]
+   }
+  }
+ },
+ "kept": {}
+}

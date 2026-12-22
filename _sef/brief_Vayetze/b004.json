@@ -1,0 +1,209 @@
+{
+ "good": {
+  "29:11.1#1": {
+   "qid": "29:11.1#1",
+   "q": "מי נטל את ממון יעקב בדרך?",
+   "options": [
+    "אליפז",
+    "לבן",
+    "ישמעאל"
+   ],
+   "en": {
+    "q": "Who took Jacob's money on the way?",
+    "o": [
+     "Eliphaz",
+     "Laban",
+     "Ishmael"
+    ]
+   }
+  },
+  "29:12.1#0": {
+   "qid": "29:12.1#0",
+   "q": "\"אחי אביה\" בפשוטו – מה יעקב ללבן?",
+   "options": [
+    "קרובו",
+    "שכנו",
+    "עבדו"
+   ],
+   "en": {
+    "q": "\"Her father's brother\" simply – what is Jacob to Laban?",
+    "o": [
+     "His relative",
+     "His neighbor",
+     "His servant"
+    ]
+   }
+  },
+  "29:12.1#1": {
+   "qid": "29:12.1#1",
+   "q": "במדרש, \"אחי אביה\" רומז שיעקב שווה ללבן ב...",
+   "options": [
+    "רמאות",
+    "עושר",
+    "כוח"
+   ],
+   "en": {
+    "q": "In the Midrash, \"her father's brother\" hints Jacob equals Laban in...",
+    "o": [
+     "Deceit",
+     "Wealth",
+     "Strength"
+    ]
+   }
+  },
+  "29:12.2#0": {
+   "qid": "29:12.2#0",
+   "q": "מדוע סיפרה רחל לאביה ולא לאמה?",
+   "options": [
+    "מתה",
+    "נסעה",
+    "חלתה"
+   ],
+   "en": {
+    "q": "Why did Rachel tell her father and not her mother?",
+    "o": [
+     "Died",
+     "Traveled",
+     "Was ill"
+    ]
+   }
+  },
+  "29:13.1#0": {
+   "qid": "29:13.1#0",
+   "q": "מה חשב לבן שיעקב נושא עמו?",
+   "options": [
+    "ממון",
+    "נשק",
+    "מכתבים"
+   ],
+   "en": {
+    "q": "What did Laban think Jacob was carrying?",
+    "o": [
+     "Money",
+     "Weapons",
+     "Letters"
+    ]
+   }
+  },
+  "29:13.2#0": {
+   "qid": "29:13.2#0",
+   "q": "מה חיפש לבן בחיבוקו את יעקב?",
+   "options": [
+    "זהובים",
+    "מגילות",
+    "חרבות"
+   ],
+   "en": {
+    "q": "What did Laban seek when hugging Jacob?",
+    "o": [
+     "Gold coins",
+     "Scrolls",
+     "Swords"
+    ]
+   }
+  },
+  "29:13.3#0": {
+   "qid": "29:13.3#0",
+   "q": "מה חיפש לבן בנשיקתו את יעקב?",
+   "options": [
+    "מרגליות",
+    "מפתחות",
+    "תבלינים"
+   ],
+   "en": {
+    "q": "What did Laban seek when kissing Jacob?",
+    "o": [
+     "Pearls",
+     "Keys",
+     "Spices"
+    ]
+   }
+  },
+  "29:13.4#0": {
+   "qid": "29:13.4#0",
+   "q": "מה סיפר יעקב ללבן על סיבת בואו?",
+   "options": [
+    "אונס אחיו",
+    "חלום הסולם",
+    "רעב בארץ"
+   ],
+   "en": {
+    "q": "What did Jacob tell Laban about why he came?",
+    "o": [
+     "Brother's threat",
+     "Ladder dream",
+     "Famine in land"
+    ]
+   }
+  },
+  "29:14.1#0": {
+   "qid": "29:14.1#0",
+   "q": "מדוע הסכים לבן לארח את יעקב חודש?",
+   "options": [
+    "קרבה",
+    "ממון",
+    "רחמים"
+   ],
+   "en": {
+    "q": "Why did Laban agree to host Jacob a month?",
+    "o": [
+     "Kinship",
+     "Money",
+     "Pity"
+    ]
+   }
+  },
+  "29:14.1#1": {
+   "qid": "29:14.1#1",
+   "q": "מה עשה יעקב תמורת אירוח לבן?",
+   "options": [
+    "רעה צאנו",
+    "בנה ביתו",
+    "שמר שדותיו"
+   ],
+   "en": {
+    "q": "What did Jacob do in return for Laban's hosting?",
+    "o": [
+     "Herded his flock",
+     "Built his house",
+     "Guarded his fields"
+    ]
+   }
+  },
+  "29:15.1#0": {
+   "qid": "29:15.1#0",
+   "q": "\"הכי אחי אתה\" – מה סגנון הדיבור?",
+   "options": [
+    "תמיהה",
+    "ברכה",
+    "איום"
+   ],
+   "en": {
+    "q": "\"Are you my brother\" – what tone of speech?",
+    "o": [
+     "Astonishment",
+     "Blessing",
+     "Threat"
+    ]
+   }
+  },
+  "29:15.2#0": {
+   "qid": "29:15.2#0",
+   "q": "\"ועבדתני\" – באיזה זמן?",
+   "options": [
+    "עתיד",
+    "עבר",
+    "הווה"
+   ],
+   "en": {
+    "q": "\"Ve'avadtani\" – in what tense?",
+    "o": [
+     "Future",
+     "Past",
+     "Present"
+    ]
+   }
+  }
+ },
+ "kept": {}
+}

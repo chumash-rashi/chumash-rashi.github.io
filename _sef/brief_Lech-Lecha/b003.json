@@ -1,0 +1,209 @@
+{
+ "good": {
+  "13:3.1#0": {
+   "qid": "13:3.1#0",
+   "q": "מה לומד רש\"י מ\"וילך למסעיו\"?",
+   "options": [
+    "לא ישנה אכסניה",
+    "לא ישנה דרך",
+    "לא ישנה מנהג"
+   ],
+   "en": {
+    "q": "What does Rashi learn from \"to his journeys\"?",
+    "o": [
+     "Don't change lodging",
+     "Don't change route",
+     "Don't change custom"
+    ]
+   }
+  },
+  "13:3.1#1": {
+   "qid": "13:3.1#1",
+   "q": "מה עשה אברם בחזרתו לפי הפירוש השני?",
+   "options": [
+    "פרע הקפותיו",
+    "בנה מזבחות",
+    "חפר בארות"
+   ],
+   "en": {
+    "q": "What did Abram do on return per the second interpretation?",
+    "o": [
+     "Paid debts",
+     "Built altars",
+     "Dug wells"
+    ]
+   }
+  },
+  "13:3.2#0": {
+   "qid": "13:3.2#0",
+   "q": "\"מנגב\" בפסוק זה היא ארץ:",
+   "options": [
+    "מצרים",
+    "כנען",
+    "אדום"
+   ],
+   "en": {
+    "q": "\"From the south\" in this verse refers to:",
+    "o": [
+     "Egypt",
+     "Canaan",
+     "Edom"
+    ]
+   }
+  },
+  "13:4.1#0": {
+   "qid": "13:4.1#0",
+   "q": "\"ויקרא שם אברם\" מתייחס לקריאה:",
+   "options": [
+    "בעבר או עכשיו",
+    "בעתיד",
+    "של אחרים"
+   ],
+   "en": {
+    "q": "\"Abram called there\" refers to calling:",
+    "o": [
+     "Past or present",
+     "Future",
+     "By others"
+    ]
+   }
+  },
+  "13:5.1#0": {
+   "qid": "13:5.1#0",
+   "q": "מה גרם ללוט להתעשר?",
+   "options": [
+    "הליכתו עם אברם",
+    "ירושת אביו",
+    "מסחר במצרים"
+   ],
+   "en": {
+    "q": "What caused Lot to become wealthy?",
+    "o": [
+     "Walking with Abram",
+     "Father's inheritance",
+     "Trade in Egypt"
+    ]
+   }
+  },
+  "13:6.1#0": {
+   "qid": "13:6.1#0",
+   "q": "\"ולא נשא אתם הארץ\" - לא הספיקה:",
+   "options": [
+    "מרעה",
+    "קרקע",
+    "מים"
+   ],
+   "en": {
+    "q": "\"The land could not bear them\" — not enough:",
+    "o": [
+     "Pasture",
+     "Land",
+     "Water"
+    ]
+   }
+  },
+  "13:6.1#1": {
+   "qid": "13:6.1#1",
+   "q": "\"נשא\" בלשון זכר כי הכוונה ל:",
+   "options": [
+    "מרעה",
+    "רכוש",
+    "מקנה"
+   ],
+   "en": {
+    "q": "\"Bore\" is masculine because it refers to:",
+    "o": [
+     "Pasture",
+     "Property",
+     "Livestock"
+    ]
+   }
+  },
+  "13:7.1#0": {
+   "qid": "13:7.1#0",
+   "q": "הריב היה כי רועי לוט:",
+   "options": [
+    "רעו בשדות אחרים",
+    "חפרו בארות אברם",
+    "מכרו מקנה אברם"
+   ],
+   "en": {
+    "q": "The quarrel was because Lot's shepherds:",
+    "o": [
+     "Grazed others' fields",
+     "Dug Abram's wells",
+     "Sold Abram's cattle"
+    ]
+   }
+  },
+  "13:7.1#1": {
+   "qid": "13:7.1#1",
+   "q": "\"והכנעני והפרזי אז ישב\" מלמד שאברם:",
+   "options": [
+    "לא זכה בארץ",
+    "היה מיעוט",
+    "נאלץ להסתתר"
+   ],
+   "en": {
+    "q": "\"The Canaanite then dwelt\" teaches Abram:",
+    "o": [
+     "Hadn't acquired land",
+     "Was a minority",
+     "Had to hide"
+    ]
+   }
+  },
+  "13:8.1#0": {
+   "qid": "13:8.1#0",
+   "q": "\"אנשים אחים\" פירושו:",
+   "options": [
+    "קרובים",
+    "אחים ממש",
+    "בני אדם"
+   ],
+   "en": {
+    "q": "\"Men who are brothers\" means:",
+    "o": [
+     "Relatives",
+     "Actual brothers",
+     "All humans"
+    ]
+   }
+  },
+  "13:9.1#0": {
+   "qid": "13:9.1#0",
+   "q": "מה הבטיח אברם ללוט בכל מקום שילך?",
+   "options": [
+    "הגנה",
+    "שתיקה",
+    "ממון"
+   ],
+   "en": {
+    "q": "What did Abram promise Lot wherever he'd go?",
+    "o": [
+     "Protection",
+     "Silence",
+     "Money"
+    ]
+   }
+  },
+  "13:9.2#0": {
+   "qid": "13:9.2#0",
+   "q": "\"ואימנה\" פירושו אפנה את עצמי ל:",
+   "options": [
+    "ימין",
+    "אמונה",
+    "דרום"
+   ],
+   "en": {
+    "q": "\"Va'iminah\" means I will turn myself to the:",
+    "o": [
+     "Right",
+     "Faith",
+     "South"
+    ]
+   }
+  }
+ },
+ "kept": {}
+}

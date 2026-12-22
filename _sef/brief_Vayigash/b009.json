@@ -1,0 +1,39 @@
+{
+ "good": {
+  "47:27.1#0": {
+   "qid": "47:27.1#0",
+   "q": "מה גשן ביחס למצרים?",
+   "options": [
+    "חלק ממנה",
+    "מחוצה לה",
+    "מדינה נפרדת"
+   ],
+   "en": {
+    "q": "What is Goshen in relation to Egypt?",
+    "o": [
+     "Part of it",
+     "Outside it",
+     "Separate country"
+    ]
+   }
+  },
+  "47:27.2#0": {
+   "qid": "47:27.2#0",
+   "q": "\"ויאחזו בה\" לשון מה?",
+   "options": [
+    "אחוזה",
+    "אחדות",
+    "עבודה"
+   ],
+   "en": {
+    "q": "\"Vaye'achazu\" is an expression of what?",
+    "o": [
+     "Property",
+     "Unity",
+     "Labor"
+    ]
+   }
+  }
+ },
+ "kept": {}
+}

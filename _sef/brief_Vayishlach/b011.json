@@ -1,0 +1,209 @@
+{
+ "good": {
+  "35:8.3#0": {
+   "qid": "35:8.3#0",
+   "q": "מהו ה״אבל שני״ שנתבשר בו יעקב?",
+   "options": [
+    "מות רבקה",
+    "מות יצחק",
+    "צרת בני ביתו"
+   ],
+   "en": {
+    "q": "What was the 'second mourning' Jacob learned of?",
+    "o": [
+     "Rebecca's death",
+     "Isaac's death",
+     "Family calamity"
+    ]
+   }
+  },
+  "35:9.2#0": {
+   "qid": "35:9.2#0",
+   "q": "איזו ברכה בירך הקב״ה את יעקב כאן?",
+   "options": [
+    "ברכת אבלים",
+    "ברכת הדרך",
+    "ברכת פרו ורבו"
+   ],
+   "en": {
+    "q": "What blessing did God give Jacob here?",
+    "o": [
+     "Mourner's blessing",
+     "Traveler's blessing",
+     "Fertility blessing"
+    ]
+   }
+  },
+  "35:10.1#0": {
+   "qid": "35:10.1#0",
+   "q": "מה משמעות 'יעקב' שבגללה הוחלף?",
+   "options": [
+    "מארב ועקבה",
+    "עקב ורגל",
+    "עקיבה ומעקב"
+   ],
+   "en": {
+    "q": "What meaning of 'Jacob' warranted the name change?",
+    "o": [
+     "Ambush and cunning",
+     "Heel and foot",
+     "Tracking and pursuit"
+    ]
+   }
+  },
+  "35:11.1#0": {
+   "qid": "35:11.1#0",
+   "q": "מדוע הקדים הקב״ה 'אני אל שדי' לברכה?",
+   "options": [
+    "בכוחו לברך",
+    "להזכיר ברית אברהם",
+    "להבטיח הגנה"
+   ],
+   "en": {
+    "q": "Why did God preface with 'I am El Shaddai'?",
+    "o": [
+     "He has power to bless",
+     "To recall Abraham's covenant",
+     "To promise protection"
+    ]
+   }
+  },
+  "35:11.3#0": {
+   "qid": "35:11.3#0",
+   "q": "למי מתייחסת המילה \"גוי\" לפי רש״י?",
+   "options": [
+    "בנימין",
+    "יוסף",
+    "כלל בניו"
+   ],
+   "en": {
+    "q": "Who does 'goy' refer to per Rashi?",
+    "o": [
+     "Benjamin",
+     "Joseph",
+     "All his sons"
+    ]
+   }
+  },
+  "35:7.1#0": {
+   "qid": "35:7.1#0",
+   "q": "איזו אות חסרה ב\"בית אל\" לפי רש\"י?",
+   "options": [
+    "ב'",
+    "ה'",
+    "ל'"
+   ],
+   "en": {
+    "q": "Which letter is missing from \"Beit El\" according to Rashi?",
+    "o": [
+     "Bet",
+     "Heh",
+     "Lamed"
+    ]
+   }
+  },
+  "35:7.2#0": {
+   "qid": "35:7.2#0",
+   "q": "\"נגלו\" ברבים כי שמות אלהות מורים על?",
+   "options": [
+    "שררה",
+    "קדושה",
+    "רחמים"
+   ],
+   "en": {
+    "q": "\"Niglu\" is plural because names of God denote?",
+    "o": [
+     "Authority",
+     "Holiness",
+     "Mercy"
+    ]
+   }
+  },
+  "35:8.1#0": {
+   "qid": "35:8.1#0",
+   "q": "מי שלחה את דבורה ליעקב לפדן ארם?",
+   "options": [
+    "רבקה",
+    "לאה",
+    "שרה"
+   ],
+   "en": {
+    "q": "Who sent Devorah to Yaakov in Padan Aram?",
+    "o": [
+     "Rivka",
+     "Leah",
+     "Sarah"
+    ]
+   }
+  },
+  "35:8.2#0": {
+   "qid": "35:8.2#0",
+   "q": "היכן נקברה דבורה ביחס להר?",
+   "options": [
+    "ברגליו",
+    "בראשו",
+    "באמצעו"
+   ],
+   "en": {
+    "q": "Where was Devorah buried relative to the mountain?",
+    "o": [
+     "At its foot",
+     "At its top",
+     "In its middle"
+    ]
+   }
+  },
+  "35:8.3#1": {
+   "qid": "35:8.3#1",
+   "q": "העלימו מות רבקה שלא יקללו יולדת מי?",
+   "options": [
+    "עשו",
+    "ישמעאל",
+    "קין"
+   ],
+   "en": {
+    "q": "They concealed Rivka's death lest people curse the mother of?",
+    "o": [
+     "Esav",
+     "Yishmael",
+     "Cain"
+    ]
+   }
+  },
+  "35:9.1#0": {
+   "qid": "35:9.1#0",
+   "q": "כמה פעמים נגלה ה' ליעקב במקום זה?",
+   "options": [
+    "פעמיים",
+    "שלוש",
+    "אחת"
+   ],
+   "en": {
+    "q": "How many times did God appear to Yaakov at this place?",
+    "o": [
+     "Twice",
+     "Three",
+     "Once"
+    ]
+   }
+  },
+  "35:11.2#0": {
+   "qid": "35:11.2#0",
+   "q": "מי עדיין לא נולד בזמן ברכת \"פרה ורבה\"?",
+   "options": [
+    "בנימין",
+    "יוסף",
+    "דן"
+   ],
+   "en": {
+    "q": "Who was not yet born at the time of \"be fruitful\"?",
+    "o": [
+     "Binyamin",
+     "Yosef",
+     "Dan"
+    ]
+   }
+  }
+ },
+ "kept": {}
+}

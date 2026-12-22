@@ -1,0 +1,209 @@
+{
+ "good": {
+  "22:9.1#0": {
+   "qid": "22:9.1#0",
+   "q": "\"ויעקד\" - ידיו ורגליו נקשרו היכן?",
+   "options": [
+    "מאחוריו",
+    "מלפניו",
+    "מצדדיו"
+   ],
+   "en": {
+    "q": "\"And he bound\" – where were limbs tied?",
+    "o": [
+     "behind him",
+     "in front",
+     "sideways"
+    ]
+   }
+  },
+  "22:11.1#0": {
+   "qid": "22:11.1#0",
+   "q": "כפילת \"אברהם אברהם\" מביעה מה?",
+   "options": [
+    "חיבה",
+    "כעס",
+    "פחד"
+   ],
+   "en": {
+    "q": "What does doubling \"Abraham\" express?",
+    "o": [
+     "affection",
+     "anger",
+     "fear"
+    ]
+   }
+  },
+  "22:12.1#0": {
+   "qid": "22:12.1#0",
+   "q": "\"אל תעש לו מאומה\" מוסיף איסור מה?",
+   "options": [
+    "מום",
+    "שריפה",
+    "קללה"
+   ],
+   "en": {
+    "q": "\"Do not do anything\" adds a ban on what?",
+    "o": [
+     "blemish",
+     "burning",
+     "cursing"
+    ]
+   }
+  },
+  "22:12.2#0": {
+   "qid": "22:12.2#0",
+   "q": "לפי ה', \"קח\" משמעו לא לשחוט אלא מה?",
+   "options": [
+    "להעלות",
+    "לקבור",
+    "להגלות"
+   ],
+   "en": {
+    "q": "Per God, \"take\" meant not slaughter but what?",
+    "o": [
+     "bring up",
+     "bury",
+     "exile"
+    ]
+   }
+  },
+  "22:12.3#0": {
+   "qid": "22:12.3#0",
+   "q": "\"עתה ידעתי\" - פתחון פה כלפי השטן ומי?",
+   "options": [
+    "האומות",
+    "המלאכים",
+    "האבות"
+   ],
+   "en": {
+    "q": "\"Now I know\" – answer to Satan and whom?",
+    "o": [
+     "the nations",
+     "the angels",
+     "the patriarchs"
+    ]
+   }
+  },
+  "22:13.1#0": {
+   "qid": "22:13.1#0",
+   "q": "האיל הוכן מתקופת מה?",
+   "options": [
+    "הבריאה",
+    "העקידה",
+    "המבול"
+   ],
+   "en": {
+    "q": "The ram was prepared since when?",
+    "o": [
+     "Creation",
+     "the Binding",
+     "the Flood"
+    ]
+   }
+  },
+  "22:13.2#0": {
+   "qid": "22:13.2#0",
+   "q": "\"אחר\" - אחרי דברי מי?",
+   "options": [
+    "המלאך",
+    "אברהם",
+    "יצחק"
+   ],
+   "en": {
+    "q": "\"After\" – after whose words?",
+    "o": [
+     "the angel",
+     "Abraham",
+     "Isaac"
+    ]
+   }
+  },
+  "22:13.3#0": {
+   "qid": "22:13.3#0",
+   "q": "מהו \"סבך\"?",
+   "options": [
+    "אילן",
+    "בור",
+    "גדר"
+   ],
+   "en": {
+    "q": "What is \"thicket\"?",
+    "o": [
+     "tree",
+     "pit",
+     "fence"
+    ]
+   }
+  },
+  "22:13.4#0": {
+   "qid": "22:13.4#0",
+   "q": "מי סיבך את האיל בסבך?",
+   "options": [
+    "השטן",
+    "אברהם",
+    "המלאך"
+   ],
+   "en": {
+    "q": "Who entangled the ram in the thicket?",
+    "o": [
+     "Satan",
+     "Abraham",
+     "the angel"
+    ]
+   }
+  },
+  "22:13.5#0": {
+   "qid": "22:13.5#0",
+   "q": "מה עשה אברהם בכל עבודת האיל?",
+   "options": [
+    "התפלל",
+    "שתק",
+    "בכה"
+   ],
+   "en": {
+    "q": "What did Abraham do during each rite of the ram?",
+    "o": [
+     "prayed",
+     "was silent",
+     "wept"
+    ]
+   }
+  },
+  "22:14.1#0": {
+   "qid": "22:14.1#0",
+   "q": "\"ה' יראה\" - ה' יבחר מקום להשראת מה?",
+   "options": [
+    "שכינה",
+    "מלכות",
+    "תורה"
+   ],
+   "en": {
+    "q": "\"God will see\" – God chose a place for what?",
+    "o": [
+     "Divine Presence",
+     "kingdom",
+     "Torah"
+    ]
+   }
+  },
+  "22:14.2#0": {
+   "qid": "22:14.2#0",
+   "q": "מי יאמרו \"בהר ה' יראה\"?",
+   "options": [
+    "הדורות",
+    "הנערים",
+    "המלאכים"
+   ],
+   "en": {
+    "q": "Who will say \"on God's mountain He is seen\"?",
+    "o": [
+     "future generations",
+     "the servants",
+     "the angels"
+    ]
+   }
+  }
+ },
+ "kept": {}
+}

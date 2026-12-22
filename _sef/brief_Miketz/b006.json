@@ -1,0 +1,209 @@
+{
+ "good": {
+  "41:35.1#2": {
+   "qid": "41:35.1#2",
+   "q": "רש\"י מדגים \"אכל\" כפועל מפסוק \"כי כל אכל...\"?",
+   "options": [
+    "חלב",
+    "עשב",
+    "בשר"
+   ],
+   "en": {
+    "q": "Rashi exemplifies 'okhel' as verb from 'ki kol okhel...'?",
+    "o": [
+     "fat",
+     "grass",
+     "meat"
+    ]
+   }
+  },
+  "41:35.1#3": {
+   "qid": "41:35.1#3",
+   "q": "הטעם ב\"אכל\" כפועל נופל על?",
+   "options": [
+    "הכ\"ף",
+    "האל\"ף",
+    "הלמ\"ד"
+   ],
+   "en": {
+    "q": "Stress in 'okhel' as verb falls on?",
+    "o": [
+     "the kaf",
+     "the alef",
+     "the lamed"
+    ]
+   }
+  },
+  "41:35.1#4": {
+   "qid": "41:35.1#4",
+   "q": "ניקוד \"אכל\" כפועל לפי רש\"י?",
+   "options": [
+    "קמץ קטן",
+    "פתח קטן",
+    "צירי"
+   ],
+   "en": {
+    "q": "Vowel of 'okhel' as verb per Rashi?",
+    "o": [
+     "small kamatz",
+     "small patach",
+     "tzeirei"
+    ]
+   }
+  },
+  "41:35.2#0": {
+   "qid": "41:35.2#0",
+   "q": "\"תחת יד פרעה\" פירושו?",
+   "options": [
+    "ברשותו",
+    "בארמונו",
+    "בשדותיו"
+   ],
+   "en": {
+    "q": "'Under Pharaoh's hand' means?",
+    "o": [
+     "in his domain",
+     "in his palace",
+     "in his fields"
+    ]
+   }
+  },
+  "41:36.1#0": {
+   "qid": "41:36.1#0",
+   "q": "האוכל הצבור משמש לפי רש\"י כ?",
+   "options": [
+    "פקדון גנוז",
+    "מתנה לעניים",
+    "סחורה למכירה"
+   ],
+   "en": {
+    "q": "The stored food serves per Rashi as?",
+    "o": [
+     "hidden deposit",
+     "gift for poor",
+     "goods for sale"
+    ]
+   }
+  },
+  "41:38.1#0": {
+   "qid": "41:38.1#0",
+   "q": "\"הנמצא\" היא לשון?",
+   "options": [
+    "תמיהה",
+    "ציווי",
+    "קביעה"
+   ],
+   "en": {
+    "q": "'Hanimtza' is an expression of?",
+    "o": [
+     "wonder",
+     "command",
+     "statement"
+    ]
+   }
+  },
+  "41:38.1#1": {
+   "qid": "41:38.1#1",
+   "q": "ה\"א בחטף פתח בראש מילה מורה על?",
+   "options": [
+    "תמיהה",
+    "ציווי",
+    "שלילה"
+   ],
+   "en": {
+    "q": "He with hataf patach at word start indicates?",
+    "o": [
+     "wonder",
+     "command",
+     "negation"
+    ]
+   }
+  },
+  "41:38.1#2": {
+   "qid": "41:38.1#2",
+   "q": "רש\"י פותח פירוש \"הנמצא כזה\" ב?",
+   "options": [
+    "הנשכח כדין",
+    "הנעזוב אותו",
+    "הנסתיר ממנו"
+   ],
+   "en": {
+    "q": "Rashi opens explanation of 'hanimtza kazeh' with?",
+    "o": [
+     "shall we forget him",
+     "shall we leave him",
+     "shall we hide from him"
+    ]
+   }
+  },
+  "41:39.1#0": {
+   "qid": "41:39.1#0",
+   "q": "האיש הנבון שיוסף הציע הוא לפי פרעה?",
+   "options": [
+    "יוסף עצמו",
+    "שר החרטומים",
+    "שר המשקים"
+   ],
+   "en": {
+    "q": "The wise man Joseph proposed is per Pharaoh?",
+    "o": [
+     "Joseph himself",
+     "chief magician",
+     "chief cupbearer"
+    ]
+   }
+  },
+  "41:40.1#0": {
+   "qid": "41:40.1#0",
+   "q": "\"ישק\" פירושו לפי רש\"י?",
+   "options": [
+    "יתפרנס",
+    "ישמע",
+    "ינשק"
+   ],
+   "en": {
+    "q": "'Yishak' means per Rashi?",
+    "o": [
+     "be sustained",
+     "obey",
+     "kiss"
+    ]
+   }
+  },
+  "41:40.1#1": {
+   "qid": "41:40.1#1",
+   "q": "רש\"י מוכיח ש\"ישק\" לשון פרנסה מ?",
+   "options": [
+    "נשקו בר",
+    "וישק יעקב",
+    "ישקהו מנשיקות"
+   ],
+   "en": {
+    "q": "Rashi proves 'yishak' means sustenance from?",
+    "o": [
+     "nashku var",
+     "vayishak Yaakov",
+     "yishakehu minshikot"
+    ]
+   }
+  },
+  "41:40.2#0": {
+   "qid": "41:40.2#0",
+   "q": "מה שמר פרעה לעצמו במינוי יוסף?",
+   "options": [
+    "תואר מלך",
+    "שליטת הצבא",
+    "גביית מיסים"
+   ],
+   "en": {
+    "q": "What did Pharaoh keep for himself appointing Joseph?",
+    "o": [
+     "title of king",
+     "army control",
+     "tax collection"
+    ]
+   }
+  }
+ },
+ "kept": {}
+}

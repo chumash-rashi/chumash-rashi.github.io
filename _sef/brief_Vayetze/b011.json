@@ -1,0 +1,209 @@
+{
+ "good": {
+  "30:36.1#0": {
+   "qid": "30:36.1#0",
+   "q": "מה הן \"הנותרת\" שמסר לבן ליעקב?",
+   "options": [
+    "רעועות",
+    "חזקות",
+    "בכורות"
+   ],
+   "en": {
+    "q": "What were the 'remaining' sheep Laban gave Jacob?",
+    "o": [
+     "Sickly",
+     "Strong",
+     "Firstborn"
+    ]
+   }
+  },
+  "30:37.1#0": {
+   "qid": "30:37.1#0",
+   "q": "מהי \"לבנה\" ב\"מקל לבנה\"?",
+   "options": [
+    "שם עץ",
+    "צבע המקל",
+    "שם מקום"
+   ],
+   "en": {
+    "q": "What is 'livneh' in 'makal livneh'?",
+    "o": [
+     "Tree name",
+     "Stick color",
+     "Place name"
+    ]
+   }
+  },
+  "30:37.2#0": {
+   "qid": "30:37.2#0",
+   "q": "מה פירוש \"לח\" בפסוק?",
+   "options": [
+    "רטוב",
+    "שם עץ",
+    "דק"
+   ],
+   "en": {
+    "q": "What does 'lach' mean in the verse?",
+    "o": [
+     "Moist",
+     "Tree name",
+     "Thin"
+    ]
+   }
+  },
+  "30:37.3#0": {
+   "qid": "30:37.3#0",
+   "q": "מה גדל בעץ הלוז?",
+   "options": [
+    "אגוזים דקים",
+    "תפוחים",
+    "ערמונים"
+   ],
+   "en": {
+    "q": "What grows on the 'luz' tree?",
+    "o": [
+     "Small nuts",
+     "Apples",
+     "Chestnuts"
+    ]
+   }
+  },
+  "30:37.4#0": {
+   "qid": "30:37.4#0",
+   "q": "מהו \"ערמון\" לפי רש\"י?",
+   "options": [
+    "ערמונים",
+    "דולב",
+    "אלון"
+   ],
+   "en": {
+    "q": "What is 'armon' according to Rashi?",
+    "o": [
+     "Chestnut",
+     "Plane tree",
+     "Oak"
+    ]
+   }
+  },
+  "30:37.5#0": {
+   "qid": "30:37.5#0",
+   "q": "מה הן \"פצלות\" שעשה יעקב?",
+   "options": [
+    "קילופים מנומרים",
+    "חריצים עמוקים",
+    "ענפים קטומים"
+   ],
+   "en": {
+    "q": "What are the 'petzalot' Jacob made?",
+    "o": [
+     "Spotted peelings",
+     "Deep grooves",
+     "Trimmed branches"
+    ]
+   }
+  },
+  "30:37.6#0": {
+   "qid": "30:37.6#0",
+   "q": "מהו \"מחשף הלבן\" במקלות?",
+   "options": [
+    "גילוי הלובן בקילוף",
+    "צבע שנמרח",
+    "ענפים לבנים"
+   ],
+   "en": {
+    "q": "What is 'machsof halavan' on the sticks?",
+    "o": [
+     "Exposed white from peeling",
+     "Applied paint",
+     "White branches"
+    ]
+   }
+  },
+  "30:38.1#0": {
+   "qid": "30:38.1#0",
+   "q": "מה פירוש \"ויצג\" לפי רש\"י?",
+   "options": [
+    "נעץ",
+    "הניח",
+    "קשר"
+   ],
+   "en": {
+    "q": "What does 'vayatzeg' mean per Rashi?",
+    "o": [
+     "Stuck in",
+     "Laid down",
+     "Tied"
+    ]
+   }
+  },
+  "30:38.2#0": {
+   "qid": "30:38.2#0",
+   "q": "מה הם \"רהטים\" לפי רש\"י?",
+   "options": [
+    "תעלות מים",
+    "כלי האכלה",
+    "גדרות עץ"
+   ],
+   "en": {
+    "q": "What are 'rehatim' according to Rashi?",
+    "o": [
+     "Water channels",
+     "Feeding troughs",
+     "Wooden fences"
+    ]
+   }
+  },
+  "30:38.3#0": {
+   "qid": "30:38.3#0",
+   "q": "היכן הציג יעקב את המקלות?",
+   "options": [
+    "ברהטים מול הצאן",
+    "בפתח הדיר",
+    "בשדה המרעה"
+   ],
+   "en": {
+    "q": "Where did Jacob place the sticks?",
+    "o": [
+     "In channels facing flock",
+     "At pen entrance",
+     "In pasture field"
+    ]
+   }
+  },
+  "30:38.4#0": {
+   "qid": "30:38.4#0",
+   "q": "כיצד גרמו המקלות להריון לפי הפירוש הראשון?",
+   "options": [
+    "נרתעה והזכר רבעה",
+    "שינו טעם המים",
+    "צבעו את הצאן"
+   ],
+   "en": {
+    "q": "How did sticks cause conception per first explanation?",
+    "o": [
+     "Recoiled, male mounted",
+     "Changed water taste",
+     "Colored the sheep"
+    ]
+   }
+  },
+  "30:38.4#1": {
+   "qid": "30:38.4#1",
+   "q": "מה חידש רבי הושעיה על \"ויחמנה\"?",
+   "options": [
+    "המים נעשו זרע",
+    "הזכרים התחממו",
+    "רק חזקות שתו"
+   ],
+   "en": {
+    "q": "What did R. Hoshaya teach about 'vayechamenah'?",
+    "o": [
+     "Water became seed",
+     "Males heated up",
+     "Only strong drank"
+    ]
+   }
+  }
+ },
+ "kept": {}
+}

@@ -1,0 +1,209 @@
+{
+ "good": {
+  "18:20.2#0": {
+   "qid": "18:20.2#0",
+   "q": "הטעם ב\"רבה\" למעלה מלמד שהזעקה:",
+   "options": [
+    "כבר גדלה",
+    "הולכת וגדלה",
+    "עתידה לגדול"
+   ],
+   "en": {
+    "q": "The accent on \"rabah\" being on top teaches the cry:",
+    "o": [
+     "already grew",
+     "keeps growing",
+     "will grow"
+    ]
+   }
+  },
+  "18:21.1#0": {
+   "qid": "18:21.1#0",
+   "q": "\"ארדהנא\" מלמד דיינים לא לפסוק דיני נפשות בלי:",
+   "options": [
+    "ראייה",
+    "עדים",
+    "התראה"
+   ],
+   "en": {
+    "q": "\"I will go down\" teaches judges not to judge capital cases without:",
+    "o": [
+     "seeing",
+     "witnesses",
+     "warning"
+    ]
+   }
+  },
+  "18:21.1#1": {
+   "qid": "18:21.1#1",
+   "q": "בפירוש השני, \"ארדהנא\" פירושו לבחון:",
+   "options": [
+    "סוף מעשיהם",
+    "תחילת חטאם",
+    "כוונת ליבם"
+   ],
+   "en": {
+    "q": "In the second interpretation, \"I will go down\" means to examine:",
+    "o": [
+     "their final deeds",
+     "their first sin",
+     "their intention"
+    ]
+   }
+  },
+  "18:21.2#0": {
+   "qid": "18:21.2#0",
+   "q": "\"הכצעקתה\" היא צעקת:",
+   "options": [
+    "המדינה",
+    "שרה",
+    "אברהם"
+   ],
+   "en": {
+    "q": "\"Its cry\" is the cry of:",
+    "o": [
+     "the city",
+     "Sarah",
+     "Abraham"
+    ]
+   }
+  },
+  "18:21.3#0": {
+   "qid": "18:21.3#0",
+   "q": "אם לא ימשיכו במרדם, ה' יפרע מהם ב:",
+   "options": [
+    "יסורים",
+    "סליחה",
+    "גלות"
+   ],
+   "en": {
+    "q": "If they stop rebelling, God will punish them with:",
+    "o": [
+     "suffering",
+     "forgiveness",
+     "exile"
+    ]
+   }
+  },
+  "18:21.3#1": {
+   "qid": "18:21.3#1",
+   "q": "לפי חז\"ל, \"הכצעקתה\" היא צעקת נערה שהומתה על שנתנה:",
+   "options": [
+    "מזון לעני",
+    "מים לזקן",
+    "כסף לגר"
+   ],
+   "en": {
+    "q": "Per Chazal, \"its cry\" is of a girl killed for giving:",
+    "o": [
+     "food to a poor person",
+     "water to an elder",
+     "money to a stranger"
+    ]
+   }
+  },
+  "18:22.1#0": {
+   "qid": "18:22.1#0",
+   "q": "האנשים פנו מהמקום שאברהם:",
+   "options": [
+    "ליווה אותם",
+    "אירח אותם",
+    "פגש אותם"
+   ],
+   "en": {
+    "q": "The men turned from the place Abraham:",
+    "o": [
+     "escorted them",
+     "hosted them",
+     "met them"
+    ]
+   }
+  },
+  "18:22.2#0": {
+   "qid": "18:22.2#0",
+   "q": "רש\"י מקשה: היה צריך לכתוב שמי עומד לפני מי?",
+   "options": [
+    "ה' לפני אברהם",
+    "אברהם לפני ה'",
+    "המלאכים לפני אברהם"
+   ],
+   "en": {
+    "q": "Rashi asks: it should say who stands before whom?",
+    "o": [
+     "God before Abraham",
+     "Abraham before God",
+     "angels before Abraham"
+    ]
+   }
+  },
+  "18:23.1#0": {
+   "qid": "18:23.1#0",
+   "q": "\"ויגש אברהם\" כולל דיבור קשות, פיוס, וגם:",
+   "options": [
+    "תפילה",
+    "מלחמה",
+    "בכי"
+   ],
+   "en": {
+    "q": "\"Abraham approached\" includes harsh words, appeasement, and:",
+    "o": [
+     "prayer",
+     "war",
+     "crying"
+    ]
+   }
+  },
+  "18:23.2#0": {
+   "qid": "18:23.2#0",
+   "q": "בפירוש הראשון, \"האף\" פירושו:",
+   "options": [
+    "הגם",
+    "בכעס",
+    "באמת"
+   ],
+   "en": {
+    "q": "In the first interpretation, \"ha'af\" means:",
+    "o": [
+     "also",
+     "in anger",
+     "truly"
+    ]
+   }
+  },
+  "18:23.2#1": {
+   "qid": "18:23.2#1",
+   "q": "לפי אונקלוס, \"האף\" הוא לשון:",
+   "options": [
+    "רוגז",
+    "תוספת",
+    "ודאות"
+   ],
+   "en": {
+    "q": "Per Onkelos, \"ha'af\" is an expression of:",
+    "o": [
+     "anger",
+     "addition",
+     "certainty"
+    ]
+   }
+  },
+  "18:24.1#0": {
+   "qid": "18:24.1#0",
+   "q": "חמישים צדיקים כי יש חמש ערים ולכל עיר:",
+   "options": [
+    "עשרה",
+    "חמישה",
+    "עשרים"
+   ],
+   "en": {
+    "q": "Fifty righteous because there are five cities, each needing:",
+    "o": [
+     "ten",
+     "five",
+     "twenty"
+    ]
+   }
+  }
+ },
+ "kept": {}
+}

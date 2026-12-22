@@ -1,0 +1,209 @@
+{
+ "good": {
+  "35:22.1#0": {
+   "qid": "35:22.1#0",
+   "q": "\"בשכן ישראל\" — לפני שהגיע לאיזו עיר?",
+   "options": [
+    "חברון",
+    "שכם",
+    "חרן"
+   ],
+   "en": {
+    "q": "\"When Israel dwelt\" — before reaching which city?",
+    "o": [
+     "Hebron",
+     "Shechem",
+     "Haran"
+    ]
+   }
+  },
+  "35:22.2#0": {
+   "qid": "35:22.2#0",
+   "q": "מה עשה ראובן בפועל לפי רש״י?",
+   "options": [
+    "בלבל יצועי אביו",
+    "הכה את בלהה",
+    "גירש את זלפה"
+   ],
+   "en": {
+    "q": "What did Reuben actually do per Rashi?",
+    "o": [
+     "Disturbed father's bedding",
+     "Struck Bilhah",
+     "Expelled Zilpah"
+    ]
+   }
+  },
+  "35:22.2#1": {
+   "qid": "35:22.2#1",
+   "q": "מדוע בלבל ראובן את היצועים?",
+   "options": [
+    "עלבון אמו",
+    "כבוד רחל",
+    "שנאת בלהה"
+   ],
+   "en": {
+    "q": "Why did Reuben disturb the bedding?",
+    "o": [
+     "Mother's insult",
+     "Rachel's honor",
+     "Hatred of Bilhah"
+    ]
+   }
+  },
+  "35:22.3#0": {
+   "qid": "35:22.3#0",
+   "q": "דרשת חז״ל על מניין הבנים מלמדת ש—",
+   "options": [
+    "כולם צדיקים",
+    "כולם בכורים",
+    "כולם נביאים"
+   ],
+   "en": {
+    "q": "The Sages' teaching about counting the sons shows—",
+    "o": [
+     "All righteous",
+     "All firstborns",
+     "All prophets"
+    ]
+   }
+  },
+  "35:22.3#1": {
+   "qid": "35:22.3#1",
+   "q": "לפי הפשט, מדוע נמנו הבנים כאן?",
+   "options": [
+    "המטה נשלמה",
+    "הפרשה נגמרה",
+    "הברית נכרתה"
+   ],
+   "en": {
+    "q": "Per the plain meaning, why count sons here?",
+    "o": [
+     "Tribe completed",
+     "Portion ended",
+     "Covenant made"
+    ]
+   }
+  },
+  "35:23.1#0": {
+   "qid": "35:23.1#0",
+   "q": "\"בכור יעקב\" נאמר אפילו בשעת—",
+   "options": [
+    "קלקלה",
+    "ברכה",
+    "מלחמה"
+   ],
+   "en": {
+    "q": "\"Jacob's firstborn\" is said even at time of—",
+    "o": [
+     "Wrongdoing",
+     "Blessing",
+     "War"
+    ]
+   }
+  },
+  "35:23.2#0": {
+   "qid": "35:23.2#0",
+   "q": "בכורת ראובן נשארה לנחלה, למניין ול—",
+   "options": [
+    "עבודה",
+    "מלכות",
+    "ברכה"
+   ],
+   "en": {
+    "q": "Reuben's birthright remained for inheritance, counting, and—",
+    "o": [
+     "Service",
+     "Kingship",
+     "Blessing"
+    ]
+   }
+  },
+  "35:27.1#0": {
+   "qid": "35:27.1#0",
+   "q": "\"ממרא\" הוא שם ה—",
+   "options": [
+    "מישור",
+    "אדם",
+    "עיר"
+   ],
+   "en": {
+    "q": "\"Mamre\" is the name of the—",
+    "o": [
+     "Plain",
+     "Person",
+     "City"
+    ]
+   }
+  },
+  "35:27.2#0": {
+   "qid": "35:27.2#0",
+   "q": "\"קרית הארבע\" הוא שם ה—",
+   "options": [
+    "עיר",
+    "מישור",
+    "הר"
+   ],
+   "en": {
+    "q": "\"Kiryat Ha'arba\" is the name of the—",
+    "o": [
+     "City",
+     "Plain",
+     "Mountain"
+    ]
+   }
+  },
+  "35:27.3#0": {
+   "qid": "35:27.3#0",
+   "q": "בשם כפול, ה\"א הידיעה באה בראש התיבה ה—",
+   "options": [
+    "שניה",
+    "ראשונה",
+    "שלישית"
+   ],
+   "en": {
+    "q": "In a double name, the definite article goes on the word—",
+    "o": [
+     "Second",
+     "First",
+     "Third"
+    ]
+   }
+  },
+  "35:29.1#0": {
+   "qid": "35:29.1#0",
+   "q": "מכירת יוסף קדמה למיתת יצחק בכמה שנים?",
+   "options": [
+    "שתים-עשרה",
+    "עשרים",
+    "שבע"
+   ],
+   "en": {
+    "q": "Joseph's sale preceded Isaac's death by how many years?",
+    "o": [
+     "Twelve",
+     "Twenty",
+     "Seven"
+    ]
+   }
+  },
+  "36:2.1#0": {
+   "qid": "36:2.1#0",
+   "q": "עדה נקראה \"בשמת\" כי הקטירה בשמים ל—",
+   "options": [
+    "עבודה זרה",
+    "שבת קודש",
+    "כבוד אביה"
+   ],
+   "en": {
+    "q": "Adah was called \"Basmat\" because she burned incense to—",
+    "o": [
+     "Idolatry",
+     "Holy Sabbath",
+     "Her father's honor"
+    ]
+   }
+  }
+ },
+ "kept": {}
+}
